@@ -1,0 +1,10 @@
+---
+import ReadingLayout from '../layouts/ReadingLayout.astro';
+import { readingPages } from '../lib/contents';
+import { publicationCredit, renderLegal } from '../lib/publication-policy';
+import { activeConfig } from '../lib/site-config';
+const html=renderLegal(publicationCredit(),activeConfig().basePath);
+---
+<ReadingLayout {...readingPages['/legal/']} route="/legal/">
+  <article class="article shell"><h1>Rights and reuse</h1><div class="prose" data-legal set:html={html} /></article>
+</ReadingLayout>

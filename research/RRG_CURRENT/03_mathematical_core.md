@@ -1,4 +1,4 @@
-# RRG v0.2 — Candidate Mathematics and First Experiments
+# RRG v0.4.0 — Candidate Mathematics and First Experiments
 
 > **NON-NORMATIVE:** every equation in this document is a candidate implementation/test of the locked core, not a definition of RRG.
 
@@ -133,7 +133,7 @@ where:
 - \(\gamma_x\) = damping,
 - \(\boldsymbol\xi_i\) = optional noise/perturbation.
 
-For the first simulation an overdamped model may be simpler:
+One option for the first simulation is an overdamped model:
 
 \[
 \boxed{
@@ -639,12 +639,12 @@ Define schematically:
 =
 -\alpha\|\dot G-\mathcal F_G(M,G)\|^2
 -\beta\|\dot M-\mathcal F_M(G,M)\|^2
--\gamma E_{\text{escape}}
++\gamma E_{\text{escape}}
 +\delta P_{\text{return}}
 }
 \]
 
-High \(\mathcal Q\) means:
+Here \(E_{\text{escape}}\) is the energy barrier to escape and \(\gamma>0\). High \(\mathcal Q\) means:
 
 - geometry evolves consistently with the mode,
 - mode evolves consistently with geometry,
@@ -910,21 +910,21 @@ Coarse-grain stable cluster:
 R_{n+1}=\mathcal R(\{R_n\}).
 \]
 
-Optional strong recursive-closure test:
+For the optional closure test in §13, let \(X\) be a lower-level state. Let \(\Phi_t\) and \(\Phi'_t\) evolve the lower and higher levels over the same time interval. The time step may differ between levels. Compare the following two routes.
 
 \[
 \boxed{
-\mathcal R\circ F_{\lambda_n}
+\mathcal R(\Phi_t(X))
 \approx
-F_{\lambda_{n+1}}\circ\mathcal R.
+\Phi'_t(\mathcal R(X)).
 }
 \]
 
+Evolve first and then reduce, or reduce first and then evolve. Specify the states, time interval, observable and error tolerance before comparing them. The rate \(F\) above gives a time derivative. The map \(\mathcal R\) here acts on states.
+
 This condition is a strong mathematical test, not the definition of RRG. The locked heart remains \(R=(G,M)\) with \(G\leftrightarrow M\), plus higher-level formation from lower resonant geometries.
 
-If it survives nontrivial simulations and known physical constraints, the framework becomes much more than an analogy.
-
-If it does not, we revise or reject the universal-recursion claim.
+Failure of this test rejects the tested closure model. It leaves the wider RRG proposal open.
 
 ---
 
@@ -990,46 +990,37 @@ The first gives the allowed state/mode on the current geometry. The second gives
 
 ## 28. Force and frequency emerge from the same effective action
 
-Let \(q\) be a collective geometric coordinate. Then:
+Assume the model admits a static effective potential for independent collective coordinates \(q\). In this section \(\Gamma_k(q)\) denotes that potential energy. A general time-dependent action requires its own equations of motion (04 §24). For a conservative system the generalized force is
 
 \[
-\boxed{F_q=-\frac{\partial\Gamma_k}{\partial q}}
+\boxed{F_q=-\nabla_q\Gamma_k(q)}.
 \]
 
-A stable geometry satisfies:
+An interior equilibrium \(q_*\) satisfies
 
 \[
-\boxed{\frac{\partial\Gamma_k}{\partial q}=0}
+\boxed{\nabla_q\Gamma_k(q_*)=0}.
 \]
 
-Near a stable state:
+Stationarity alone leaves stability open. For a smooth potential, let \(\delta q=q-q_*\) and \(H_k=\nabla_q^2\Gamma_k(q_*)\). Then
 
 \[
-\Gamma_k(q)\approx\Gamma_k(q_*)+\frac12(q-q_*)^T H_k(q-q_*)
+\Gamma_k(q)=\Gamma_k(q_*)+\tfrac12\delta q^T H_k\,\delta q+O(\|\delta q\|^3).
 \]
 
-with:
+Assume the quadratic kinetic energy is \(\tfrac12\dot q^{\,T}M_q\dot q\), with \(M_q\) symmetric and positive definite at equilibrium. In the absence of driving, damping and velocity-dependent forces, the linearized equation and the normal-mode problem are
 
 \[
-\boxed{H_k=\frac{\partial^2\Gamma_k}{\partial q^2}}
+M_q\delta\ddot q+H_k\delta q=0,\qquad
+\boxed{H_k u_j=\omega_j^2 M_q u_j}.
 \]
 
-Normal modes satisfy:
+Positive curvature in every independent direction after removing symmetry modes gives a strict local minimum in the reduced coordinates. A negative curvature direction gives a linear instability. Additional zero modes need further analysis. Conservative stability here allows sustained oscillations without decay.
+
+With this kinetic term understood, the potential relates equilibrium geometry, force and small-oscillation frequencies.
 
 \[
-\boxed{H_k u_n=\lambda_n u_n}
-\]
-
-After accounting for the kinetic metric/mass matrix \(M_q\):
-
-\[
-\boxed{\omega_n^2=\operatorname{eig}(M_q^{-1}H_k)}
-\]
-
-Therefore stable geometry, restoring interaction, and resonant frequencies are three properties of the same local effective-action landscape:
-
-\[
-\boxed{\Gamma_k\Rightarrow\{G_k,F_k,\Omega_k\}}
+\boxed{(\Gamma_k,M_q)\Rightarrow\{G_k,F_k,\Omega_k\}}
 \]
 
 ## 29. Latent interaction channels
@@ -1054,43 +1045,31 @@ This mathematically captures the intuition that an interaction may be “availab
 
 ## 30. When a new geometry appears
 
-A new collective structure often appears when a fluctuation channel becomes soft/unstable.
-
-Let \(\Gamma_k^{(2)}\) be the second functional derivative. In channel \(\alpha\), suppose:
+Consider the static potential and conservative dynamics of §28. Track a stationary branch as a control parameter varies. Let \(\lambda_{\min}^{(\alpha)}\) denote the lowest generalized eigenvalue \(\omega_j^2\) in an independent channel \(\alpha\), after removing symmetry modes. Suppose
 
 \[
 \boxed{\lambda_{\min}^{(\alpha)}(k)\rightarrow0}
 \]
 
-Then fluctuations in that mode become large. If the eigenvalue changes sign:
+The restoring frequency approaches zero from the stable side. If the eigenvalue crosses zero so that
 
 \[
 \lambda_{\min}^{(\alpha)}<0
 \]
 
-the old state is unstable and the system reorganizes. A new order parameter/composite field can acquire:
+the original state is linearly unstable in this model. A possible outcome is a new branch with a nonzero order parameter,
 
 \[
 \boxed{\langle\Phi_\alpha\rangle\neq0}
 \]
 
-This is the mathematical version of:
+Find that branch from the nonlinear equations and check its stability separately. For example, consider a unit mass with potential \(V(x)=a x^2/2+b x^4/4\), where \(b>0\). For \(a<0\), the origin has negative curvature. Solving \(V'(x)=0\) also gives \(x_\pm=\pm\sqrt{-a/b}\), with \(V''(x_\pm)=-2a>0\). The quartic term supplies the two minima. Removing it leaves the same instability at the origin with no new minima.
 
-\[
-\boxed{
-\text{old geometry}
-\rightarrow
-\text{soft resonant mode}
-\rightarrow
-\text{reorganization}
-\rightarrow
-\text{new stable geometry}
-}
-\]
+This example establishes the existence of stable equilibria for the specified potential. Settling into a minimum requires a mechanism for losing excess energy. Whether a new structure functions as a unit at a higher level is a further question.
 
 ## 31. Functional RG supplies the scale evolution
 
-Use:
+Return to the full effective action. Here \(\Gamma_k^{(2)}\) is its second functional derivative with respect to the fields. The proposed scale evolution is
 
 \[
 \boxed{
@@ -1101,7 +1080,7 @@ k\partial_k\Gamma_k
 }
 \]
 
-This integrates out progressively shorter/faster fluctuations and produces the larger-scale effective action.
+As \(k\) runs from large to small, the effective action includes short-wavelength fluctuations first, then progressively longer ones.
 
 When a collective mode is represented as a new effective field/node in this FRG implementation, continue the flow. Long lifetime is an implementation criterion, not the definition of RRG stability.
 
@@ -1113,13 +1092,11 @@ At scale \(n\):
 \Gamma_n\Rightarrow(G_n,M_n,\{g_{\alpha,n}\}).
 \]
 
-A collective channel becomes stable:
+A soft mode flags a candidate transition. To treat a new structure as an effective object \(R_{n+1}\), first solve for it and check its stability under relevant perturbations. Then check whether the reduced description reproduces the interactions of interest over a stated interval (§§13, 24). A candidate can fail either test.
 
-\[
-\lambda_{\min}^{(\alpha)}\rightarrow0\rightarrow\Phi_\alpha\neq0.
-\]
+The signs depend on the quantity being measured. Negative curvature signals instability in §30. A positive growth rate signals instability in 05 §5. Neither result alone establishes a stable new object.
 
-That produces a new effective object \(R_{n+1}\). Coarse-grain:
+If these checks succeed, the proposed update is
 
 \[
 \Gamma_n\rightarrow\Gamma_{n+1}.
@@ -1154,8 +1131,6 @@ RRG should treat known forces as constraints/examples, not pre-assigned layers.
 - **Electroweak:** the Higgs vacuum changes the effective low-energy spectrum; massive \(W/Z\), massless photon, hence very different ranges.
 - **Electromagnetism:** long-range massless photon sector; neutral matter can strongly screen/cancel electric effects at large scales.
 - **Gravity:** present at all known scales but dominant for large astronomical systems. Whether it emerges as a collective spin-2/geometric channel remains open.
-
-A 2026 FRG study demonstrates that dynamical tensor composite fields with an Einstein-Hilbert-like quadratic structure can emerge in prototype microscopic models. This shows mathematical possibility, not a derivation of real gravity from RRG.
 
 ## 34. Immediate mathematical target
 
@@ -1294,7 +1269,9 @@ R_{n+1}.
 
 ## 39. Geometry, force, and mode remain one local object
 
-For collective coordinates \(q\):
+Use the conservative approximation in §28. Here \(\Gamma(q)\) denotes the static potential energy in independent collective coordinates, and \(M_q\) is the positive-definite mass matrix at equilibrium. The following derivatives act on that potential. For a general action or driven system, derive and linearize the actual equations of motion instead (04 §24).
+
+The condition
 
 \[
 \boxed{
@@ -1313,25 +1290,15 @@ defines the restoring/driving interaction, and
 
 \[
 \boxed{
-\omega_n^2
+\{\omega_j^2\}_j
 =
-\operatorname{eig}\!\left(M_q^{-1}\frac{\partial^2\Gamma}{\partial q^2}\right)
+\operatorname{spec}\!\left(M_q^{-1}\nabla_q^2\Gamma(q_*)\right)
 }
 \]
 
-defines the local collective mode spectrum.
+gives the squared frequencies at a stable minimum, with the Hessian evaluated there and symmetry modes separated. A stationary point alone does not establish stability.
 
-Thus RRG's core statement is represented mathematically as:
-
-\[
-\boxed{
-\Gamma_k
-\Rightarrow
-\{G_k,F_k,M_k\}
-}
-\]
-
-rather than treating geometry, force, and frequency as independent primitives.
+In this particular model the potential and kinetic term together determine the local equilibrium geometry, forces and small-oscillation spectrum.
 
 ## 40. Next concrete calculation
 

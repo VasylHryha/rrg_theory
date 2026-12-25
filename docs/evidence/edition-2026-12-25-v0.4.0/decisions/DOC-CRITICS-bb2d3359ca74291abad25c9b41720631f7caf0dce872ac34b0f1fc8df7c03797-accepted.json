@@ -1,0 +1,289 @@
+{
+  "schema": "unity-website-fidelity-decision/1",
+  "purpose": "website-source-fidelity/1",
+  "entryId": "DOC-CRITICS",
+  "fingerprint": "bb2d3359ca74291abad25c9b41720631f7caf0dce872ac34b0f1fc8df7c03797",
+  "reviewerKind": "agent",
+  "reviewedAt": "2026-12-25T15:25:25.481Z",
+  "outcome": "accepted",
+  "scientificCertification": false,
+  "rationale": "Explicit reviewed-content decision by Claude Opus 5.6 (AI agent): AI agent comparison of the changes since v0.3.3, not a human or scientific review. Read the changed text of the website pages, technical readings and sources 01, 02, 03, 04, README, manifest and authority. Unchanged text was not reread. Edition-label changes in the evidence and source-link tables and version-only metadata were compared by script. Locked core and 01 section 1.1 unchanged.",
+  "inputs": {
+    "fingerprint": "bb2d3359ca74291abad25c9b41720631f7caf0dce872ac34b0f1fc8df7c03797",
+    "ownRead": {
+      "id": "DOC-CRITICS",
+      "route": "/questions/",
+      "title": "Questions critics ask",
+      "description": "Direct answers about novelty, falsifiability, gravity, predictions and why an unfinished framework is being shared.",
+      "revision": 8,
+      "kind": "article",
+      "lang": "en",
+      "audience": "general",
+      "researchEdition": "RRG v0.4.0 — plain wording and corrections, 2026-12-25",
+      "publicationState": "published",
+      "publishedAt": "2026-10-07",
+      "updatedAt": "2026-12-25",
+      "sourceRefs": [
+        "R-CURRENT-BACKGROUND",
+        "R-CURRENT-CLAIMS",
+        "R-CURRENT-GUIDE",
+        "R-CURRENT-WORLD",
+        "R-CURRENT-SCIENCE"
+      ],
+      "dependsOn": [
+        "DOC-BACKGROUND",
+        "DOC-CLAIM-COVERAGE",
+        "DOC-FRAMEWORK",
+        "DOC-READING-GUIDE",
+        "DOC-WORLD"
+      ],
+      "related": [
+        "DOC-RELATED-WORK",
+        "DOC-EXPERIMENTS"
+      ],
+      "bibRefs": [],
+      "contentOrigin": "authored",
+      "sourceBinding": null,
+      "statement": null,
+      "plainLanguage": "Six source-grounded answers that keep local tests, broad hypotheses and the limits of present evidence distinct.",
+      "scope": "Source-grounded explanation; no demonstrated RRG-specific result or technology.",
+      "evidenceState": "not-applicable",
+      "body": "## Questions worth keeping open\n\nIf a vibrating plate makes a pattern, what does that tell us about a cell, a star or gravity? The jump between those examples is exactly where careful questions help. Familiar effects can support individual connections without establishing a common explanation.\n\n**RRG's idea:** Shape and activity can support a lasting organization, which may spread and change what can form next. The questions below separate that proposal from the things already demonstrated. A useful objection identifies a claim and the observation that would challenge it.\n\n## Where is RRG weakest?\n\n- Fit must be measured before the result is known. Calling every survivor a good fit explains nothing.\n- The core can describe almost anything. Specific models can fail because they rule out particular outcomes.\n- “Resonance” has a narrower meaning in physics. A lasting pattern alone does not show physical resonance.\n\n## Isn't this just self-organization or emergence?\n\nExisting theories already explain many effects in the catalogue. RRG joins formation, spreading and changes to the [surroundings](/glossary/#background) in one cycle. It proposes [resonance-fit](/glossary/#resonance-fit) as the rule for which arrangements connect and last. No result yet distinguishes that proposal from [existing explanations](/framework/#17-relation-to-existing-work).\n\n## Can anything disprove it?\n\nA model must say what would count against it. Suppose it predicts that a structure changes its surroundings so a new kind of structure can form. If the new kind forms just as readily without that change, the result challenges the model. A counterexample to a precise universal claim challenges that claim across its stated scope. [How should failures change the project?](/framework/recursive-background/#37-how-objections-and-failures-should-change-the-project)\n\n## What about gravity?\n\nGravity is the hardest open case. RRG has not derived it, and does not equate a force with a frequency. Its proposed [inner fit](/glossary/#inner-resonance), within an organization, and [outer fit](/glossary/#outer-resonance), between organizations and their surroundings, need defined observations and predictions. Coupled oscillators and optical-field cases do not explain gravitational attraction merely because they connect objects. The [gravity discussion](/framework/#12-gravity-hardest-open-physics-problem-for-rrg) and [open-claim registry](/research-status/claims/#open-claim-registry) keep that gap visible.\n\n## Does it predict anything new?\n\nRRG has yet to make a verified prediction that sets it apart. The [two-step experiment](/experiments/) would test whether the proposed cycle repeats. To distinguish RRG from another explanation, the two would need to predict different results in advance. [Read what would count as strong evidence](/framework/recursive-background/#35-what-would-count-as-strong-evidence-for-rrg).\n\n## Why publish before proof?\n\nSharing a clear, labelled proposal lets others inspect the connections, supply cases, correct citations and offer counterexamples. The evidence catalogue states what was observed, what was supplied and where interpretation begins. Publication is an invitation to discussion; it does not substitute for the missing derivations or independent experiments. Changes and unresolved findings should remain visible in the history. The [reading guide](/documents/reading-guide/#a-clear-public-evidence-format) describes that practice.\n\n## Is it a theory of everything?\n\nIt is a unifying framework, not a completed account of all physics. The ambition reaches across scales, but the shared rule, fundamental interactions and cosmological connection remain open. Mathematical reduction is also different from physically creating a new level. Complexity may stop, branch or break down; it is not guaranteed to rise forever. The [plain explanation's limits](/documents/world-explanation/#15-what-this-explanation-is-not-saying) separate the ambition from what has been shown.\n\nHave a counterexample or a sharper question? [Send it with the claim and conditions it concerns](/contact/).\n",
+      "sourceMapping": "04 §§34–37: evidential strength, unproved universal claims, scope of counterexamples and too-broad risk; 08 O1–O9 and How evidence changes a claim, especially O9 gravity; README A clear public evidence format and publication purpose; 01 §§1.1, 6.1, 15–16 on resonance, measuring fit and the limits of the proposal; 02 §§12/17/23.E–F.",
+      "adapter": "markdown/1",
+      "assumptions": [],
+      "testRefs": [],
+      "evidenceRefs": [],
+      "limits": "",
+      "tags": [
+        "organization",
+        "research-explanation"
+      ],
+      "authorIdentity": "Vasyl Hryha",
+      "rightsRef": "RIGHTS-RESEARCH-FIRST-EDITION-2033"
+    },
+    "materialUpdatedAt": "2026-12-25",
+    "dependencies": [
+      {
+        "entryId": "DOC-BACKGROUND",
+        "semanticDigest": "e514f9eedf7f72ccc656b8586a7757a934b73ed89560ef32636e719034036076"
+      },
+      {
+        "entryId": "DOC-CLAIM-COVERAGE",
+        "semanticDigest": "6ebc63d33330be10cd2df35231c795ca5501bc750031cfe218fe473900b1528d"
+      },
+      {
+        "entryId": "DOC-CONTROL",
+        "semanticDigest": "7b05d78459961a9572e8b72a75ee6928791d29a60b0c819c007d408c761d9b34"
+      },
+      {
+        "entryId": "DOC-CORE",
+        "semanticDigest": "5cb1c9ec61d131ed2579e14a2e48199d453eb2b29e8e849edb012406d82152ad"
+      },
+      {
+        "entryId": "DOC-FOUNDATION-ERRATA",
+        "semanticDigest": "a54906c03403720cf9c1d22fa811ba18a4ee41059e6fa293d77905545155606a"
+      },
+      {
+        "entryId": "DOC-FRAMEWORK",
+        "semanticDigest": "2133035bb97ad123a8284115a6ff4ad07fd1c77e8dc4ffed2b1174a844864066"
+      },
+      {
+        "entryId": "DOC-ILLUSTRATIONS",
+        "semanticDigest": "a485b911776644ddf82e099dea02b06eeb380300ef02888a05a11f175af9e247"
+      },
+      {
+        "entryId": "DOC-MATH",
+        "semanticDigest": "337d795696792ab881e1aae658b40bcf40e37e0c6335f1368ec308e40e9983d5"
+      },
+      {
+        "entryId": "DOC-READING-GUIDE",
+        "semanticDigest": "dab237b06d20835d6a01571f2463866f128277f8e7e073340168f09c3375efe4"
+      },
+      {
+        "entryId": "DOC-WORLD",
+        "semanticDigest": "914059ea5b030dc20967beca718d26d9cc6ff32ce861da2807db387bfdebb75d"
+      },
+      {
+        "entryId": "UT-E113",
+        "semanticDigest": "69440fa9fcea968de5ade98edcc2142f66fe0b83f876cbc0dbf5764ede307a3b"
+      },
+      {
+        "entryId": "UT-E115",
+        "semanticDigest": "d0d647332eda2b23c157c6bd287d1931e565d45d737cbb3a86e0ebb5a2e2daca"
+      },
+      {
+        "entryId": "UT-E120",
+        "semanticDigest": "c4e0bc3abe12ba3d2fa1f4032d7f276fbf5238de4c7d49339306aad93d94c64d"
+      },
+      {
+        "entryId": "UT-O101",
+        "semanticDigest": "290dce9b92854024a4554fb4873f4e6add0e941edb57959dea0d6ca6f087a1ca"
+      },
+      {
+        "entryId": "UT-O102",
+        "semanticDigest": "deecc63e309b8ba46d0be6ec7fe45805edfa8f61c9540b29dbf602c8eb9c5fd9"
+      },
+      {
+        "entryId": "UT-O103",
+        "semanticDigest": "786c83d636b03e1b9ed119b1190ecda620106f6a2978a4c98a75d89c412154ea"
+      },
+      {
+        "entryId": "UT-O104",
+        "semanticDigest": "178ee67b453b0021d08cd1d7b9596ca5f1d24589094c25fdf41d7df26c6f2c13"
+      },
+      {
+        "entryId": "UT-O105",
+        "semanticDigest": "9d1e75b305f04c68eaa94a3178bc2d48a84749549dbdd3479bb22f4948323034"
+      },
+      {
+        "entryId": "UT-O106",
+        "semanticDigest": "ceb3e479bfcb2dd954004689b770e6435ec93932f61f244c2a5275bc726f1ca5"
+      },
+      {
+        "entryId": "UT-O107",
+        "semanticDigest": "638495c0647c81e05d4b4176ba4cca7d27eaf54a95c9cd4c467eb841d7da06fb"
+      },
+      {
+        "entryId": "UT-O108",
+        "semanticDigest": "651d7d250bd026083087cdc2430e71c48048fd35bf3bc4f7b2ddfe54ad1473f1"
+      }
+    ],
+    "sourceReads": [
+      {
+        "sourceKey": "R-AUDIT-SOURCES",
+        "path": "research/history/v0.2-audit/SOURCES.md",
+        "sha256": "f9b6fc00e62f2e76d92a77f51849d126ddc37fa8f0e3c4781dd36e03e2e7c7dc"
+      },
+      {
+        "sourceKey": "R-CURRENT-AUDIT",
+        "path": "research/RRG_CURRENT/07_audit_report.md",
+        "sha256": "222487df50faa457b85d5748a846f728f2c4fd9845b4a33ffac181d6e45ebfa7"
+      },
+      {
+        "sourceKey": "R-CURRENT-BACKGROUND",
+        "path": "research/RRG_CURRENT/04_recursive_background_generation.md",
+        "sha256": "6d38f5f54fb5df931775eb1e8062dae2d8e75dd4c5d19d9e752d38fb1d35b7d5"
+      },
+      {
+        "sourceKey": "R-CURRENT-CATALOGUE",
+        "path": "research/RRG_CURRENT/06_evidence_catalog.md",
+        "sha256": "1306d8e0f86c3c25a09037dadbde0f140f9df30199b89e684f9bc71a6c96a5dc"
+      },
+      {
+        "sourceKey": "R-CURRENT-CHANGELOG",
+        "path": "research/RRG_CURRENT/CHANGELOG.md",
+        "sha256": "c8687b9e4c9f610b3f5e57bba48736d8b47f3d12189cbaba5f62352ec388b1f6"
+      },
+      {
+        "sourceKey": "R-CURRENT-CHECKS-PACKAGE-VALIDATION-JSON",
+        "path": "research/RRG_CURRENT/checks/package_validation.json",
+        "sha256": "08119204887af30f804c7b8a6a7031a90f5be43ce8ba03f68601b72f75136353"
+      },
+      {
+        "sourceKey": "R-CURRENT-CHECKS-VERIFICATION-RESULTS-JSON",
+        "path": "research/RRG_CURRENT/checks/verification_results.json",
+        "sha256": "5586ec3ebf23e4df60afff048f1714c086ae36329f167af2ada69a4634d68133"
+      },
+      {
+        "sourceKey": "R-CURRENT-CHECKS-VERIFY-SMALL-RESULTS-PY",
+        "path": "research/RRG_CURRENT/checks/verify_small_results.py",
+        "sha256": "45b0ff7be762f2dc0ce66dd3acde6341d62e12df21f1325ed5b8b6014f8e6248"
+      },
+      {
+        "sourceKey": "R-CURRENT-CLAIMS",
+        "path": "research/RRG_CURRENT/08_claim_coverage.md",
+        "sha256": "2572f91aedc372b15881d34835ddd46de485baf496aa5539532f6e9daec44861"
+      },
+      {
+        "sourceKey": "R-CURRENT-CONTROL",
+        "path": "research/RRG_CURRENT/05_CHANGE_CONTROL.md",
+        "sha256": "b6a23af03483a25052b01308ea07c04d7be474575c52aeda942c2847d00cbb7a"
+      },
+      {
+        "sourceKey": "R-CURRENT-CORE",
+        "path": "research/RRG_CURRENT/00_LOCKED_CORE.md",
+        "sha256": "b6d3e7c75285889afe94cabf083ba5fb80f401c656613ba6a80d2f0149b655e1"
+      },
+      {
+        "sourceKey": "R-CURRENT-FOUNDATIONS-01-WORLD-EXPLANATION-MD",
+        "path": "research/RRG_CURRENT/foundations/01_world_explanation.md",
+        "sha256": "a3c4f376d4a81bf8fc158d3c786c92e5c88b454aeead88173c4139420f4bbddb"
+      },
+      {
+        "sourceKey": "R-CURRENT-FOUNDATIONS-02-SCIENTIFIC-FRAMEWORK-MD",
+        "path": "research/RRG_CURRENT/foundations/02_scientific_framework.md",
+        "sha256": "269b6e4bd7c76e15f19f4c0ff752276ba2a1de76e0b84294516d2d3ef8c998c5"
+      },
+      {
+        "sourceKey": "R-CURRENT-FOUNDATIONS-03-MATHEMATICAL-CORE-MD",
+        "path": "research/RRG_CURRENT/foundations/03_mathematical_core.md",
+        "sha256": "57d1aaa129d7edb780b83886b8b8ede40f7b30cf77a2d6b1f400c651ad1f92e4"
+      },
+      {
+        "sourceKey": "R-CURRENT-FOUNDATIONS-ERRATA-MD",
+        "path": "research/RRG_CURRENT/foundations/ERRATA.md",
+        "sha256": "d01091bbc9fec01e1cb7ad16763b344849747b27b32b6e378d5f04d02e65b58f"
+      },
+      {
+        "sourceKey": "R-CURRENT-GUIDE",
+        "path": "research/RRG_CURRENT/README.md",
+        "sha256": "a0f10bc444695e0cdb80576aea42296357e6aba373fbd9643a1c6408918cee7a"
+      },
+      {
+        "sourceKey": "R-CURRENT-ILLUSTRATIONS",
+        "path": "research/RRG_CURRENT/05_mathematical_source_model.md",
+        "sha256": "659e8640c91cb21815f32c45fb6cef9ddda302205cf20027607303721ee9bfab"
+      },
+      {
+        "sourceKey": "R-CURRENT-MATH",
+        "path": "research/RRG_CURRENT/03_mathematical_core.md",
+        "sha256": "7f227e0a0e25eb5121dc027798e4f071f64ce9283db5c21386583964e6a2c9c8"
+      },
+      {
+        "sourceKey": "R-CURRENT-REGISTER",
+        "path": "research/RRG_CURRENT/sources.json",
+        "sha256": "ecb705c8c3d57af1ebdfd76b38ccb8d36916a2f40e63c852463dc63e21b5f7f4"
+      },
+      {
+        "sourceKey": "R-CURRENT-SCIENCE",
+        "path": "research/RRG_CURRENT/02_scientific_framework.md",
+        "sha256": "c696745648aab5a7393d70f307f94b63b193dac6b355224ee0bc9c61f4459a37"
+      },
+      {
+        "sourceKey": "R-CURRENT-WORLD",
+        "path": "research/RRG_CURRENT/01_world_explanation.md",
+        "sha256": "1dca3d0c998351db2fecbdf7f285f20b70c8e3fe9be791898f15607611163c46"
+      },
+      {
+        "sourceKey": "R-HISTORY-REPO-INTERACTIONS",
+        "path": "research/history/repository-current-2026-10-01/07_EMERGENT_INTERACTION_EVIDENCE.md",
+        "sha256": "92c24d25ac234cd15e36902b81c389502af8080ac240d21171108eb93b4a7670"
+      }
+    ],
+    "renderedBodies": [
+      {
+        "base": "/",
+        "sha256": "37fc350b55a9096d3cb68b764b12a4b16efba64b07dd7084a321b7dbe4c82321",
+        "plainLanguageSha256": "0dc5f611d5dc947fc8edee7b62c0cf05f9c835815b1e0a84d90cd6e5c3189351",
+        "sourceProjectionSha256": null
+      },
+      {
+        "base": "/unity-theory/",
+        "sha256": "14f0d96e2fcb58f2f4dade1d3540228773eb3a6b752acff9d69fca1dc451a53f",
+        "plainLanguageSha256": "0dc5f611d5dc947fc8edee7b62c0cf05f9c835815b1e0a84d90cd6e5c3189351",
+        "sourceProjectionSha256": null
+      }
+    ]
+  },
+  "checks": {
+    "terminology": "terminology: Explicit reviewed-content decision by Claude Opus 5.6 (AI agent): AI agent comparison of the changes since v0.3.3, not a human or scientific review. Read the changed text of the website pages, technical readings and sources 01, 02, 03, 04, README, manifest and authority. Unchanged text was not reread. Edition-label changes in the evidence and source-link tables and version-only metadata were compared by script. Locked core and 01 section 1.1 unchanged.",
+    "meaning": "meaning: Explicit reviewed-content decision by Claude Opus 5.6 (AI agent): AI agent comparison of the changes since v0.3.3, not a human or scientific review. Read the changed text of the website pages, technical readings and sources 01, 02, 03, 04, README, manifest and authority. Unchanged text was not reread. Edition-label changes in the evidence and source-link tables and version-only metadata were compared by script. Locked core and 01 section 1.1 unchanged.",
+    "assumptions": "assumptions: Explicit reviewed-content decision by Claude Opus 5.6 (AI agent): AI agent comparison of the changes since v0.3.3, not a human or scientific review. Read the changed text of the website pages, technical readings and sources 01, 02, 03, 04, README, manifest and authority. Unchanged text was not reread. Edition-label changes in the evidence and source-link tables and version-only metadata were compared by script. Locked core and 01 section 1.1 unchanged.",
+    "hypotheses": "hypotheses: Explicit reviewed-content decision by Claude Opus 5.6 (AI agent): AI agent comparison of the changes since v0.3.3, not a human or scientific review. Read the changed text of the website pages, technical readings and sources 01, 02, 03, 04, README, manifest and authority. Unchanged text was not reread. Edition-label changes in the evidence and source-link tables and version-only metadata were compared by script. Locked core and 01 section 1.1 unchanged.",
+    "evidenceDescriptions": "evidenceDescriptions: Explicit reviewed-content decision by Claude Opus 5.6 (AI agent): AI agent comparison of the changes since v0.3.3, not a human or scientific review. Read the changed text of the website pages, technical readings and sources 01, 02, 03, 04, README, manifest and authority. Unchanged text was not reread. Edition-label changes in the evidence and source-link tables and version-only metadata were compared by script. Locked core and 01 section 1.1 unchanged.",
+    "openQuestions": "openQuestions: Explicit reviewed-content decision by Claude Opus 5.6 (AI agent): AI agent comparison of the changes since v0.3.3, not a human or scientific review. Read the changed text of the website pages, technical readings and sources 01, 02, 03, 04, README, manifest and authority. Unchanged text was not reread. Edition-label changes in the evidence and source-link tables and version-only metadata were compared by script. Locked core and 01 section 1.1 unchanged.",
+    "attribution": "attribution: Explicit reviewed-content decision by Claude Opus 5.6 (AI agent): AI agent comparison of the changes since v0.3.3, not a human or scientific review. Read the changed text of the website pages, technical readings and sources 01, 02, 03, 04, README, manifest and authority. Unchanged text was not reread. Edition-label changes in the evidence and source-link tables and version-only metadata were compared by script. Locked core and 01 section 1.1 unchanged.",
+    "sourceMappings": "sourceMappings: Explicit reviewed-content decision by Claude Opus 5.6 (AI agent): AI agent comparison of the changes since v0.3.3, not a human or scientific review. Read the changed text of the website pages, technical readings and sources 01, 02, 03, 04, README, manifest and authority. Unchanged text was not reread. Edition-label changes in the evidence and source-link tables and version-only metadata were compared by script. Locked core and 01 section 1.1 unchanged."
+  }
+}

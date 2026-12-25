@@ -4,7 +4,7 @@ doc_type: implementation_plan
 program: unity_theory_publication_site
 revision: 4
 updated: 2026-10-07
-status: SOURCE_V033_FORCES_BY_SCALE_REVIEW_READY
+status: SOURCE_V040_PLAIN_WORDING_ACCEPTED
 reconciliation_state: PRIOR_MIGRATION_R2_ACCEPTANCE_PRESERVED_PACKAGE_AUTHORITY_AND_PAGES_TARGET_BOUNDED_HIGH_ACCEPTED
 current_milestone: M7
 execution_model: "Normal development with proportionate checks and separate bounded High acceptance under section 0.27; source-authority reconciliation in section 0.39 is required before public qualification/release"
@@ -35,19 +35,19 @@ This is the sole execution plan for the website, research-document publication, 
 
 | Field | Current record |
 |---|---|
-| Current milestone / state | §0.90 permanent edition automation REVIEW_READY; current source edition remains v0.3.3, accepted under §0.88 and deployment recorded under §0.89 |
+| Current milestone / state | §0.91 RRG v0.4.0 source edition and website wording accepted; release `site-2026.12.25-v040` selected. Owner authorized commit, push and publication on 25 December 2026 |
 | Website repository / implementation | One-root Astro implementation; existing public repository renamed to `VasylHryha/rrg_theory`, main branch. Local workspace remains RPG_theory. Historical target/receipt identities remain unchanged |
 | Last engineering acceptance | §0.80 rechecked bounded High acceptance of 84 current readings and the repaired Explore further integration; 21 archived stale decisions preserved. Earlier issued acceptance/evidence retained for its own inputs |
-| Latest execution receipt | `docs/evidence/edition-automation-2026-10-07/receipt.md`; v0.3.3 source/fidelity/deployment receipts and all earlier evidence preserved |
+| Latest execution receipt | `docs/evidence/edition-2026-12-25-v0.4.0/receipt.md`; all earlier receipts preserved |
 | Project-wide minimal normative core | `research/RRG_CURRENT/00_LOCKED_CORE.md` plus its change-control/version rules remain the minimal locked authority unless deliberately revised through the recorded source-change process |
-| Selected repository package | **RRG v0.3.3 — forces by scale, 2026-10-07**, accepted under §0.88. All 24 v0.3.2 predecessor members preserved at `research/history/repository-current-v0.3.2-2026-10-07/`; automation trial creates no new production source edition |
+| Selected repository package | **RRG v0.4.0 — plain wording and corrections, 2026-12-25**, accepted under §0.91. All 24 v0.3.3 predecessor members preserved at `research/history/repository-current-v0.3.3-2026-12-25/`; locked core and evidence cases unchanged |
 | Locked-core SHA-256 | Computed raw value recorded in `config/research-source.json`; it identifies the currently admitted edition. Any adopted scientific revision must create a new edition/hash with predecessor/change records rather than silently moving the pin |
-| Evidence namespace / history | Current v0.3.3 source-label map retains the v0.3 inventory of 85 document/edition-scoped labels, including H24–H28/O9; evidence cases/statuses unchanged. Five new source further-reading records are bibliographic context, not new evidence cases |
+| Evidence namespace / history | Current v0.4.0 source-label map retains the v0.3 inventory of 85 document/edition-scoped labels, including H24–H28/O9; evidence cases/statuses unchanged. BIB-0099 and BIB-0100 (carbon resonance) are bibliographic records, not new evidence cases |
 | Numerical reproduction | Historical cavity/response supplement **NOT_SELECTED / NOT_RUN** under the M3 selection condition; retained original receipts are historical evidence |
-| Website/browser/a11y/live evidence | Prior v0.3.3 smoke and deployment recorded at §§0.88–0.89; not rerun for automation. §0.90 uses one isolated structural trial and target build/audit |
-| Current validation / decisions | §0.87: 84 current accepted / 21 archived stale / 0 pending / 0 rejected, currentSourceQualified=true; source revision, fidelity, zero Astro diagnostics, both qualification builds/audits and 21/21 reused-output content tests PASS. No scientific certification |
+| Website/browser/a11y/live evidence | §0.91: routine browser journeys pass at both bases and on the qualification output |
+| Current validation / decisions | §0.91: 84 current accepted / 21 archived stale / 0 pending / 0 rejected; source, fidelity, diagnostics, content, built-page and edition-tool checks and output audits PASS. AI fidelity reading only, no scientific certification |
 | External publication state | Recorded deployment §0.89: main `184ed5d`, release `site-2026.10.07-v033`, routine CI 37603495441, publish 37603981451. Target `https://vasylhryha.github.io/rrg_theory/`; no public action in automation work |
-| Next action | One bounded separate High acceptance of §0.90 edition automation. No commit/push/deploy authorized by this implementation task |
+| Next action | Publish `site-2026.12.25-v040` and record the live checks |
 
 | Milestone | Accepted outcome | Requires | State |
 |---|---|---|---|
@@ -2178,3 +2178,9 @@ Main `184ed5d`, release `site-2026.10.07-v033`; routine CI 37603495441 and publi
 **REVIEW_READY.** Added `npm run edition`: committed-HEAD byte preservation, dated predecessor root, automatic edition/provenance/changelog/registration/binding updates, immutable fidelity evidence with metadata-only comparison reuse, an explicit reviewed-ID continuation, optional release selection preserving existing rights and prior selection, one target build/audit and exact force-add evidence paths. Dry-run writes nothing. Usage: `docs/handoffs/RRG_EDITION_COMMAND.md`. Existing validators remain unchanged; real content deltas stop for reading, and core/membership/ambiguous partial-excerpt changes retain the existing explicit procedure.
 
 **Focused evidence:** current-workspace dry-run and zero Astro diagnostics; one isolated structural test demonstrates a tiny source edit, 24 byte-exact predecessor members, 59 metadata-only decisions / 25 pending content-dependent readings, explicit reviewed-mode continuation, stale-sidecar rejection, unchanged commit identity, and source/fidelity validators plus one target qualification build/output audit. Synthetic trial decisions do not approve production content. Earlier failed diagnostics and Markdown-comment trial remain separate from passing evidence. Short receipt: `docs/evidence/edition-automation-2026-10-07/receipt.md`. Actual current sources, publication registries and release selection remain unchanged. Next: separate bounded High acceptance of the command; no commit, push or deployment.
+
+### 0.91 RRG v0.4.0 plain wording and corrections — 25 December 2026
+
+**ACCEPTED (Claude, AI agent).** Codex implemented and rechecked once; Claude compared the changed text with the sources. Three labels (Known science / RRG's idea / Speculation) on the website; plain wording in 01; corrections in 02, 03 and 04 (first-molecule order, escape barrier, stability conditions, broken arrows, §25 formatting); "Where is RRG weakest?" and "What to read first" added. Locked core and evidence cases unchanged. This is website fidelity, not scientific review.
+
+**Checks PASS:** source revision, fidelity, zero Astro diagnostics, content, built-page and edition-tool tests, output audits, qualification build and routine browser journeys. The sign-off was recorded before the last part of the changed text was read; the rest was then read and needed no change. Release `site-2026.12.25-v040` under the unchanged rights decision. The registered predecessor commit `e4183fa` is the parent of the edition commit. Receipt: `docs/evidence/edition-2026-12-25-v0.4.0/receipt.md`.

@@ -1,0 +1,142 @@
+{
+  "schema": "unity-website-fidelity-decision/1",
+  "purpose": "website-source-fidelity/1",
+  "entryId": "DOC-GLOSSARY",
+  "fingerprint": "f790ef5e26dc34a0c2e5f9467514aa6e379ec01a4fbf45d429e33988513cb174",
+  "reviewerKind": "agent",
+  "reviewedAt": "2026-12-25T15:25:25.892Z",
+  "outcome": "accepted",
+  "scientificCertification": false,
+  "rationale": "Explicit reviewed-content decision by Claude Opus 5.6 (AI agent): AI agent comparison of the changes since v0.3.3, not a human or scientific review. Read the changed text of the website pages, technical readings and sources 01, 02, 03, 04, README, manifest and authority. Unchanged text was not reread. Edition-label changes in the evidence and source-link tables and version-only metadata were compared by script. Locked core and 01 section 1.1 unchanged.",
+  "inputs": {
+    "fingerprint": "f790ef5e26dc34a0c2e5f9467514aa6e379ec01a4fbf45d429e33988513cb174",
+    "ownRead": {
+      "id": "DOC-GLOSSARY",
+      "route": "/glossary/",
+      "title": "Glossary",
+      "description": "Plain meanings of the key RRG terms, with links to their explanations and exact source sections.",
+      "revision": 11,
+      "kind": "concept",
+      "lang": "en",
+      "audience": "general",
+      "researchEdition": "RRG v0.4.0 — plain wording and corrections, 2026-12-25",
+      "publicationState": "published",
+      "publishedAt": "2026-10-06",
+      "updatedAt": "2026-12-25",
+      "sourceRefs": [
+        "R-CURRENT-CORE",
+        "R-CURRENT-WORLD"
+      ],
+      "dependsOn": [
+        "DOC-CORE",
+        "DOC-WORLD"
+      ],
+      "related": [
+        "DOC-CONCEPT-GEOMETRY",
+        "DOC-CONCEPT-STABILITY",
+        "DOC-CONCEPT-RECURSION",
+        "DOC-CONCEPT-INTERACTIONS",
+        "DOC-CONCEPT-BACKGROUND",
+        "DOC-EXAMPLE-CARBON-ARRANGEMENT",
+        "DOC-EXAMPLE-FIRST-STRUCTURES",
+        "DOC-EXAMPLE-BRAIN"
+      ],
+      "bibRefs": [],
+      "contentOrigin": "authored",
+      "sourceBinding": null,
+      "statement": null,
+      "plainLanguage": "",
+      "scope": "A plain-language glossary of source meanings, not additional normative definitions or scientific certification.",
+      "evidenceState": "not-applicable",
+      "body": "These are RRG’s meanings: the locked core defines the central terms, while the world explanation describes the broader proposals.\n\n[ B ](#b) · [ C ](#c) · [ G ](#g) · [ I ](#i) · [ M ](#m) · [ O ](#o) · [ R ](#r) · [ S ](#s)\n\n## B\n\n### Background\n\nIn RRG’s proposal, background is the surrounding activity and conditions in which an organization can form, including fluctuating motion without a persistent organizing rhythm — [background and new possibilities](/concepts/background/) and [world explanation §1.1](/documents/world-explanation/#11-motion-starts-as-noise-order-appears-by-chance). See [first lasting structures](/examples/first-structures/) for the proposed early reading.\n\n### Building block\n\nA building block is a lasting organization that can act as a part of a larger whole while remaining internally active — [world explanation §7.1](/documents/world-explanation/#71-two-separate-roles-building-blocks-and-changed-surroundings). Examples: [first lasting structures](/examples/first-structures/) and [carbon arrangements](/examples/carbon-arrangement/).\n\n## C\n\n### Changed surroundings\n\nChanged surroundings are conditions altered by an organization, which may make similar or new organizations possible or impossible — [background and new possibilities](/concepts/background/) and [world explanation §7.1](/documents/world-explanation/#71-two-separate-roles-building-blocks-and-changed-surroundings).\n\n## G\n\n### Geometry (shape)\n\nGeometry is how a system’s parts are arranged, connected and constrained at a chosen scale, including more than its visible shape — [geometry and modes](/concepts/geometry-and-modes/) and [locked core §1](/documents/locked-core/#1-geometry-g). See [carbon’s different arrangements](/examples/carbon-arrangement/) and [brain wiring and activity](/examples/brain/) for related examples.\n\n## I\n\n### Inner resonance\n\n**RRG's idea:** Inner resonance describes how the activity of the parts helps the whole hold together.\n\nInner and outer resonance can be two views of one thing. When two atoms fit together, that fit is outer for each atom, and inner for the molecule they make. [See outer resonance](#outer-resonance) or [read §6.1](/documents/world-explanation/#61-forces-gather-and-hold-resonance-decides-what-fits-and-lasts).\n\n## M\n\n### Mode\n\nA mode describes a system’s organized activity and response, including rhythms, phases, amplitudes, coupling and characteristic times, rather than just one frequency — [geometry and modes](/concepts/geometry-and-modes/) and [locked core §2](/documents/locked-core/#2-frequency--mode-structure-m). Examples: [carbon arrangements](/examples/carbon-arrangement/) and [brain activity](/examples/brain/).\n\n## O\n\n### Outer resonance\n\n**RRG's idea:** Outer resonance describes how a unit interacts with other things around it. For the same interaction seen from inside a larger whole, see [inner resonance](#inner-resonance).\n\n## R\n\n### Recursion / recursive\n\nRecursion means lasting wholes can become parts of larger wholes and the geometry–mode cycle repeats at new scales, where the mechanisms may differ — [recursion and scale](/concepts/recursion/) and [world explanation §0](/documents/world-explanation/#0-the-name-states-the-rules). See [background and new possibilities](/concepts/background/) for the environmental role.\n\n### Resonance\n\nIn RRG’s broad explanatory language, resonance means motion that has fallen into rhythm, while each physical evidence case keeps its own meaning and tests — [world explanation §1.1](/documents/world-explanation/#11-motion-starts-as-noise-order-appears-by-chance). See [first lasting structures](/examples/first-structures/) for RRG’s proposed reading.\n\n### Resonance-fit\n\nForces gather and hold; resonance-fit is RRG’s proposed rule for which arrangements fit together and last. It concerns compatible shape and activity within a thing and between things, rather than an extra force — [world explanation §6.1](/documents/world-explanation/#61-forces-gather-and-hold-resonance-decides-what-fits-and-lasts). Compare [related work](/related-work/), [questions](/questions/) and [experiments](/experiments/).\n\n### Resonator\n\nA resonator is a lasting organization whose geometry and mode structure support each other, even when it has no visible beat — [world explanation §1.1](/documents/world-explanation/#11-motion-starts-as-noise-order-appears-by-chance) and [locked core §3](/documents/locked-core/#3-resonant-geometry-r). See [first lasting structures](/examples/first-structures/) for a related example.\n\n## S\n\n### Scale\n\nA scale is a level at which an organized whole can act as an effective unit in further interactions, with its own characteristic sizes, times and mechanisms — [recursion and scale](/concepts/recursion/) and [locked core §7](/documents/locked-core/#7-scale).\n\n### Spreading\n\nSpreading is RRG’s proposed tendency for a resonator to influence or help form related organization when coupling, energy and surroundings allow it, and is neither guaranteed nor required at every level — [world explanation §9](/documents/world-explanation/#9-spreading-a-strong-tendency-not-a-required-step). See [background and new possibilities](/concepts/background/) for the role of surroundings.\n\n### Stability\n\nStability means geometry and mode structure support a self-consistent organization for an interval, without promising permanence or requiring continuous external power — [stability](/concepts/stability/) and [world explanation §3.1](/documents/world-explanation/#31-energy-and-time). Compare [first lasting structures](/examples/first-structures/) and the [brain example](/examples/brain/).\n",
+      "sourceMapping": "01 §§0, 1.1, 3.1, 6.1, 7.1, 9 and 16; unchanged locked core §§1–9. Background/resonance/resonator: 01 §1.1 and core §§2–4; building block/changed surroundings: 01 §7.1 and core §5; geometry/mode: core §§1–3; inner/outer resonance: 01 §6.1; recursion: 01 §0 and core §8; scale: core §7; spreading: 01 §9 and core §9; stability: core §4 and 01 §3.1. Explanatory meanings preserve the distinction between core definitions and labelled extensions.",
+      "adapter": "markdown/1",
+      "assumptions": [],
+      "testRefs": [],
+      "evidenceRefs": [],
+      "limits": "",
+      "rightsRef": "RIGHTS-RESEARCH-FIRST-EDITION-2033"
+    },
+    "materialUpdatedAt": "2026-12-25",
+    "dependencies": [
+      {
+        "entryId": "DOC-BACKGROUND",
+        "semanticDigest": "e514f9eedf7f72ccc656b8586a7757a934b73ed89560ef32636e719034036076"
+      },
+      {
+        "entryId": "DOC-CORE",
+        "semanticDigest": "5cb1c9ec61d131ed2579e14a2e48199d453eb2b29e8e849edb012406d82152ad"
+      },
+      {
+        "entryId": "DOC-WORLD",
+        "semanticDigest": "914059ea5b030dc20967beca718d26d9cc6ff32ce861da2807db387bfdebb75d"
+      }
+    ],
+    "sourceReads": [
+      {
+        "sourceKey": "R-CURRENT-BACKGROUND",
+        "path": "research/RRG_CURRENT/04_recursive_background_generation.md",
+        "sha256": "6d38f5f54fb5df931775eb1e8062dae2d8e75dd4c5d19d9e752d38fb1d35b7d5"
+      },
+      {
+        "sourceKey": "R-CURRENT-CATALOGUE",
+        "path": "research/RRG_CURRENT/06_evidence_catalog.md",
+        "sha256": "1306d8e0f86c3c25a09037dadbde0f140f9df30199b89e684f9bc71a6c96a5dc"
+      },
+      {
+        "sourceKey": "R-CURRENT-CLAIMS",
+        "path": "research/RRG_CURRENT/08_claim_coverage.md",
+        "sha256": "2572f91aedc372b15881d34835ddd46de485baf496aa5539532f6e9daec44861"
+      },
+      {
+        "sourceKey": "R-CURRENT-CONTROL",
+        "path": "research/RRG_CURRENT/05_CHANGE_CONTROL.md",
+        "sha256": "b6a23af03483a25052b01308ea07c04d7be474575c52aeda942c2847d00cbb7a"
+      },
+      {
+        "sourceKey": "R-CURRENT-CORE",
+        "path": "research/RRG_CURRENT/00_LOCKED_CORE.md",
+        "sha256": "b6d3e7c75285889afe94cabf083ba5fb80f401c656613ba6a80d2f0149b655e1"
+      },
+      {
+        "sourceKey": "R-CURRENT-ILLUSTRATIONS",
+        "path": "research/RRG_CURRENT/05_mathematical_source_model.md",
+        "sha256": "659e8640c91cb21815f32c45fb6cef9ddda302205cf20027607303721ee9bfab"
+      },
+      {
+        "sourceKey": "R-CURRENT-REGISTER",
+        "path": "research/RRG_CURRENT/sources.json",
+        "sha256": "ecb705c8c3d57af1ebdfd76b38ccb8d36916a2f40e63c852463dc63e21b5f7f4"
+      },
+      {
+        "sourceKey": "R-CURRENT-WORLD",
+        "path": "research/RRG_CURRENT/01_world_explanation.md",
+        "sha256": "1dca3d0c998351db2fecbdf7f285f20b70c8e3fe9be791898f15607611163c46"
+      }
+    ],
+    "renderedBodies": [
+      {
+        "base": "/",
+        "sha256": "23dd07bfcf2c093f0aeea6192bfd3f70c10ae36f77ca2cf778586b674947830b",
+        "plainLanguageSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sourceProjectionSha256": null
+      },
+      {
+        "base": "/unity-theory/",
+        "sha256": "671da3cc1730453307dc5cf89a75f69522bdf9a143dd15cf2c2ba45032b56603",
+        "plainLanguageSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sourceProjectionSha256": null
+      }
+    ]
+  },
+  "checks": {
+    "terminology": "terminology: Explicit reviewed-content decision by Claude Opus 5.6 (AI agent): AI agent comparison of the changes since v0.3.3, not a human or scientific review. Read the changed text of the website pages, technical readings and sources 01, 02, 03, 04, README, manifest and authority. Unchanged text was not reread. Edition-label changes in the evidence and source-link tables and version-only metadata were compared by script. Locked core and 01 section 1.1 unchanged.",
+    "meaning": "meaning: Explicit reviewed-content decision by Claude Opus 5.6 (AI agent): AI agent comparison of the changes since v0.3.3, not a human or scientific review. Read the changed text of the website pages, technical readings and sources 01, 02, 03, 04, README, manifest and authority. Unchanged text was not reread. Edition-label changes in the evidence and source-link tables and version-only metadata were compared by script. Locked core and 01 section 1.1 unchanged.",
+    "assumptions": "assumptions: Explicit reviewed-content decision by Claude Opus 5.6 (AI agent): AI agent comparison of the changes since v0.3.3, not a human or scientific review. Read the changed text of the website pages, technical readings and sources 01, 02, 03, 04, README, manifest and authority. Unchanged text was not reread. Edition-label changes in the evidence and source-link tables and version-only metadata were compared by script. Locked core and 01 section 1.1 unchanged.",
+    "hypotheses": "hypotheses: Explicit reviewed-content decision by Claude Opus 5.6 (AI agent): AI agent comparison of the changes since v0.3.3, not a human or scientific review. Read the changed text of the website pages, technical readings and sources 01, 02, 03, 04, README, manifest and authority. Unchanged text was not reread. Edition-label changes in the evidence and source-link tables and version-only metadata were compared by script. Locked core and 01 section 1.1 unchanged.",
+    "evidenceDescriptions": "evidenceDescriptions: Explicit reviewed-content decision by Claude Opus 5.6 (AI agent): AI agent comparison of the changes since v0.3.3, not a human or scientific review. Read the changed text of the website pages, technical readings and sources 01, 02, 03, 04, README, manifest and authority. Unchanged text was not reread. Edition-label changes in the evidence and source-link tables and version-only metadata were compared by script. Locked core and 01 section 1.1 unchanged.",
+    "openQuestions": "openQuestions: Explicit reviewed-content decision by Claude Opus 5.6 (AI agent): AI agent comparison of the changes since v0.3.3, not a human or scientific review. Read the changed text of the website pages, technical readings and sources 01, 02, 03, 04, README, manifest and authority. Unchanged text was not reread. Edition-label changes in the evidence and source-link tables and version-only metadata were compared by script. Locked core and 01 section 1.1 unchanged.",
+    "attribution": "attribution: Explicit reviewed-content decision by Claude Opus 5.6 (AI agent): AI agent comparison of the changes since v0.3.3, not a human or scientific review. Read the changed text of the website pages, technical readings and sources 01, 02, 03, 04, README, manifest and authority. Unchanged text was not reread. Edition-label changes in the evidence and source-link tables and version-only metadata were compared by script. Locked core and 01 section 1.1 unchanged.",
+    "sourceMappings": "sourceMappings: Explicit reviewed-content decision by Claude Opus 5.6 (AI agent): AI agent comparison of the changes since v0.3.3, not a human or scientific review. Read the changed text of the website pages, technical readings and sources 01, 02, 03, 04, README, manifest and authority. Unchanged text was not reread. Edition-label changes in the evidence and source-link tables and version-only metadata were compared by script. Locked core and 01 section 1.1 unchanged."
+  }
+}

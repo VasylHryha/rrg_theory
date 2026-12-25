@@ -1,0 +1,345 @@
+{
+  "schema": "unity-website-fidelity-decision/1",
+  "purpose": "website-source-fidelity/1",
+  "entryId": "DOC-EXPERIMENTS",
+  "fingerprint": "6ab108e90c0f4fff2d266d5f7d408cc928e123e346229d4d68278c6c8dd94079",
+  "reviewerKind": "agent",
+  "reviewedAt": "2026-12-25T15:09:19.985Z",
+  "outcome": "pending",
+  "scientificCertification": false,
+  "rationale": "Actual content/source/dependency delta or unavailable prior acceptance; awaiting reading. Changed content sources: research/RRG_CURRENT/04_recursive_background_generation.md, research/RRG_CURRENT/03_mathematical_core.md, research/RRG_CURRENT/02_scientific_framework.md.",
+  "inputs": {
+    "fingerprint": "6ab108e90c0f4fff2d266d5f7d408cc928e123e346229d4d68278c6c8dd94079",
+    "ownRead": {
+      "id": "DOC-EXPERIMENTS",
+      "route": "/experiments/",
+      "title": "Try it yourself: experiments",
+      "description": "Start with familiar demonstrations, then follow the steps toward a repeated change of background in one system.",
+      "revision": 5,
+      "kind": "article",
+      "lang": "en",
+      "audience": "general",
+      "researchEdition": "RRG v0.4.0 — plain wording and corrections, 2026-12-25",
+      "publicationState": "published",
+      "publishedAt": "2026-10-07",
+      "updatedAt": "2026-12-25",
+      "sourceRefs": [
+        "R-CURRENT-BACKGROUND",
+        "R-CURRENT-CATALOGUE",
+        "R-CURRENT-CLAIMS"
+      ],
+      "dependsOn": [
+        "DOC-BACKGROUND",
+        "DOC-CATALOGUE",
+        "DOC-CLAIM-COVERAGE"
+      ],
+      "related": [
+        "DOC-RELATED-WORK",
+        "DOC-USES"
+      ],
+      "bibRefs": [
+        "BIB-0066",
+        "BIB-0067"
+      ],
+      "contentOrigin": "authored",
+      "sourceBinding": null,
+      "statement": null,
+      "plainLanguage": "A source-mapped experimental staircase, beginning with two accessible component demonstrations and ending with the repeated cycle.",
+      "scope": "Source-grounded explanation; no demonstrated RRG-specific result or technology.",
+      "evidenceState": "not-applicable",
+      "body": "## Start with something you can see\n\n**Known science:** Watch coupled metronomes settle into a shared rhythm, or sand form a pattern on a vibrating plate. Then ask how a lasting pattern changes what can happen around it.\n\n**RRG's idea:** RRG proposes that formation, spreading and changed surroundings can join into a repeating cycle. Forces gather and hold; [resonance-fit](/glossary/#resonance-fit) is the proposed rule for which arrangements fit together and last. A [resonator](/glossary/#resonator) is a lasting pair of shape and activity; its [background](/glossary/#background) is the material, activity and conditions around it.\n\n## At home or in a classroom\n\nBefore each step, record the conditions, what you measure and the expected result. These demonstrations check familiar effects; failure first calls for checking the setup, and challenges an RRG model only where it made a clear prediction.\n\n### Step 0 — rhythms coordinate\n\n**Do:** place metronomes on a shared movable support and record their timing. **Shows:** mechanically coupled rhythms can coordinate. **Rule:** coupling between existing oscillators, part of Resonant. **What would count against it:** the predicted coordination fails under the stated conditions.\n\nThe [metronome study](/evidence/catalogue/#e01--experimental-study-of-the-triplet-synchronization-of-coupled-nonidentical-mechanical-metronomes) found triplet coordination even when pairs were asynchronous. Coordination need not mean identical timing or frequency. The metronomes, power and coupling were supplied; this checks an existing effect rather than creating oscillators.\n\n### Step 1 — activity arranges matter\n\n**Do:** observe sand on a vibrating plate; vary frequency, vibration strength or boundaries and record the pattern. **Shows:** driven activity can rearrange suitable material. **Rule:** the activity-to-shape side of Geometry. **What would count against it:** a predicted pattern change is absent under the stated conditions.\n\nThe [Chladni study](/evidence/catalogue/#e02--controlling-the-motion-of-multiple-objects-on-a-chladni-plate) moved particles through controlled vibration sequences. You can observe sand patterns without the study's camera and control program. Neither demonstrates independent self-maintenance or reproduction.\n\n## In a research lab\n\nSteps 2–6 need suitable apparatus, a defined system and a measurement plan; their success would still need comparison with other explanations.\n\n### Step 2 — shape changes activity\n\n**Do:** alter the resulting arrangement or boundaries and measure the supported [modes](/glossary/#mode)—patterns of activity and response—again. **Shows:** whether shape changes activity. **Rule:** the reverse side of Geometry, completing the two-way loop. **What would count against it:** the predicted activity change is absent, leaving only one-way forcing.\n\n### Step 3 — a lasting pair forms\n\n**Do:** start with a fluctuating active medium, without supplying the final shape, and look for a lasting shape–activity pair. **Shows:** formation from the supplied background. **Rule:** Resonant and Geometry together. **What would count against it:** lasting organization requires the final shape to be inserted, or the predicted pair never lasts.\n\n### Step 4 — it changes the surroundings\n\n**Do:** compare the frequencies present, relationships between activity at different places, or the surroundings' response before and after formation. **Shows:** a measurable background change. **Rule:** the background-changing part of Recursive. **What would count against it:** the predicted change is absent or entirely caused by an external change in driving.\n\n### Steps 5–6 — the key test: the full step twice\n\n**RRG's idea:** A structure changes its surroundings. Those conditions let a different structure form. Can that happen twice in the same system?\n\n**Step 5.** Compare the original surroundings ($B_0$) with the new conditions ($B_1$) created by the first structure ($R_0$). Identify a new lasting structure ($R_1$) that forms in $B_1$ but could not form in $B_0$ or was strongly suppressed there.\n\n**Step 6.** Keep the same system and the same family of equations. Show that $R_1$ changes its surroundings, producing $B_2$. Then show that a distinct lasting structure $R_2$ forms in $B_2$ and was impossible or strongly suppressed in $B_1$.\n\n$$\nR_0 \\rightarrow B_1 \\rightarrow R_1 \\rightarrow B_2 \\rightarrow R_2\n$$\n\n**What would count against it?** The test fails if either new structure fails to form where predicted or forms just as readily before the change. The stronger model in Experiment 6 also fails if the second step needs a new family of equations.\n\nRead the [full staircase and evidence criteria](/framework/recursive-background/#34-optional-experimental-staircase-for-contributors). **[Tried it? Send your results](/contact/)**\n",
+      "sourceMapping": "04 §34 Experiments 0–6, §35 evidence ladder and discriminating evidence; 06 E01/E02 reported results, supplied apparatus and limits; 08 H03–H06/H11/H28, O1–O2/O9. Step-specific adverse outcomes are conditional translations of these proposed arrows, not new empirical results or universal disproof criteria.",
+      "adapter": "markdown/1",
+      "assumptions": [],
+      "testRefs": [],
+      "evidenceRefs": [],
+      "limits": "",
+      "tags": [
+        "organization",
+        "research-explanation"
+      ],
+      "authorIdentity": "Vasyl Hryha",
+      "rightsRef": "RIGHTS-RESEARCH-FIRST-EDITION-2033"
+    },
+    "materialUpdatedAt": "2026-12-25",
+    "dependencies": [
+      {
+        "entryId": "DOC-BACKGROUND",
+        "semanticDigest": "e514f9eedf7f72ccc656b8586a7757a934b73ed89560ef32636e719034036076"
+      },
+      {
+        "entryId": "DOC-CATALOGUE",
+        "semanticDigest": "acd4ec1eb7ecc2aa0f314d41938f875790202a5f6bcbaa87ea27ac9c1d03105d"
+      },
+      {
+        "entryId": "DOC-CLAIM-COVERAGE",
+        "semanticDigest": "6ebc63d33330be10cd2df35231c795ca5501bc750031cfe218fe473900b1528d"
+      },
+      {
+        "entryId": "DOC-CONTROL",
+        "semanticDigest": "7b05d78459961a9572e8b72a75ee6928791d29a60b0c819c007d408c761d9b34"
+      },
+      {
+        "entryId": "DOC-CORE",
+        "semanticDigest": "5cb1c9ec61d131ed2579e14a2e48199d453eb2b29e8e849edb012406d82152ad"
+      },
+      {
+        "entryId": "DOC-FOUNDATION-ERRATA",
+        "semanticDigest": "a54906c03403720cf9c1d22fa811ba18a4ee41059e6fa293d77905545155606a"
+      },
+      {
+        "entryId": "DOC-ILLUSTRATIONS",
+        "semanticDigest": "a485b911776644ddf82e099dea02b06eeb380300ef02888a05a11f175af9e247"
+      },
+      {
+        "entryId": "DOC-MATH",
+        "semanticDigest": "337d795696792ab881e1aae658b40bcf40e37e0c6335f1368ec308e40e9983d5"
+      },
+      {
+        "entryId": "UT-C02",
+        "semanticDigest": "e44a0969dd3ce8581c41c86c522f0ec2c99b01101efc280755414402bceb4c23"
+      },
+      {
+        "entryId": "UT-D01",
+        "semanticDigest": "4cfe6bee48e2eac4a5e54a004723ce3435adf0bcae8e77c1b3749a96747ace7a"
+      },
+      {
+        "entryId": "UT-D02",
+        "semanticDigest": "8236cf9744f8b13dc433303cf0069c43b349ce2235eee2aa3c6f2aa802e0ee59"
+      },
+      {
+        "entryId": "UT-D03",
+        "semanticDigest": "3b04daaf67db74459e41db8071fa6323e6412667cb115b80f5e4682a3cdccf7e"
+      },
+      {
+        "entryId": "UT-D05",
+        "semanticDigest": "de9a90e3d7480ad176ed930bb6f770600604242dd8bf7474764b941d687b61cb"
+      },
+      {
+        "entryId": "UT-D06",
+        "semanticDigest": "9617693c16896bdbf85e5153a008810a2b1332f63b4fafb0d2d5fe6a75f61cf5"
+      },
+      {
+        "entryId": "UT-D07",
+        "semanticDigest": "f194cc2b0ceda06f63041dd6cf14e2516d8804e6bf20dd3dfba6792ab5299f23"
+      },
+      {
+        "entryId": "UT-E101",
+        "semanticDigest": "261a1994f59da141541ccf7c4dab17bbd0c010d1eefec00d5e4a638493d293fd"
+      },
+      {
+        "entryId": "UT-E102",
+        "semanticDigest": "4907ac7d996d112bddac4ce412e919de46e197ef7ac5f9f1c853f19cbc39c37c"
+      },
+      {
+        "entryId": "UT-E103",
+        "semanticDigest": "af18b8122261b54dbc98ed64cda75594dbfe0961cbf5881043f12fbee403b556"
+      },
+      {
+        "entryId": "UT-E104",
+        "semanticDigest": "e97b6b22dd5e19174533d06fdf59b41aca2f419ea02fa0f45678d4197436dd33"
+      },
+      {
+        "entryId": "UT-E105",
+        "semanticDigest": "84428260aedd4fcb2e9ab5d21e91e205fde3e6d77e5d671540b5621efb811115"
+      },
+      {
+        "entryId": "UT-E106",
+        "semanticDigest": "fb81f92b59879739198c6df498d01755529fe2b7d9f93a4a47347d838a8053dd"
+      },
+      {
+        "entryId": "UT-E107",
+        "semanticDigest": "5298996567f443c432377995b78bc4a2e801900d4190ff0eacc3b8b85410a321"
+      },
+      {
+        "entryId": "UT-E108",
+        "semanticDigest": "79237d5dd52291bc753094ebfdc31fdaf4010e6614a8304509918f69c91a47f5"
+      },
+      {
+        "entryId": "UT-E109",
+        "semanticDigest": "ab4626e717f0f3863f5a60f2a8a24705fc9e64e16a4796521d9c0010419e57d3"
+      },
+      {
+        "entryId": "UT-E110",
+        "semanticDigest": "b540e8d4857bcd769a6572524458e4cc8f7ea47dbe4399beba0a944911552e54"
+      },
+      {
+        "entryId": "UT-E111",
+        "semanticDigest": "8ef2d9e3335822fcea6e3792f0c9f4b74b9b4eb37733d67e2c12127355da738c"
+      },
+      {
+        "entryId": "UT-E112",
+        "semanticDigest": "d32243d35263f4b3ba5c5cfded3043562971eecb285f6505e04315677db94c0e"
+      },
+      {
+        "entryId": "UT-E113",
+        "semanticDigest": "69440fa9fcea968de5ade98edcc2142f66fe0b83f876cbc0dbf5764ede307a3b"
+      },
+      {
+        "entryId": "UT-E114",
+        "semanticDigest": "f567f3854b79bb8643a0580a70c613fe04fecfa4c29cf27a3999b6b4dbcb4055"
+      },
+      {
+        "entryId": "UT-E115",
+        "semanticDigest": "d0d647332eda2b23c157c6bd287d1931e565d45d737cbb3a86e0ebb5a2e2daca"
+      },
+      {
+        "entryId": "UT-E116",
+        "semanticDigest": "5bc44ec96179338fe10ed30f0042cc7e948730132d0711ed6988b2aa3ccd1334"
+      },
+      {
+        "entryId": "UT-E117",
+        "semanticDigest": "4aab0b2fd1ed36bc2f56f1a45f672321c17892e5af93b545ee9b45ea1f008a91"
+      },
+      {
+        "entryId": "UT-E118",
+        "semanticDigest": "13a533b3f8b40dc5236273f80f80d27481af02f7c9a86878ae639ebd48a2f3c3"
+      },
+      {
+        "entryId": "UT-E119",
+        "semanticDigest": "d35cd71058fc0bed10613b63afc21214c77aabb5769b3fab175f18039c02b038"
+      },
+      {
+        "entryId": "UT-E120",
+        "semanticDigest": "c4e0bc3abe12ba3d2fa1f4032d7f276fbf5238de4c7d49339306aad93d94c64d"
+      },
+      {
+        "entryId": "UT-E121",
+        "semanticDigest": "18ca7d780696006e4762b8270ddafddcf63c1fb99cb43cce2ab309b33ef2f3e7"
+      },
+      {
+        "entryId": "UT-E122",
+        "semanticDigest": "22978876883788ffb5288e8137b2d6c285a5d1eb411cde64f93742cba3ee4cf3"
+      },
+      {
+        "entryId": "UT-O101",
+        "semanticDigest": "290dce9b92854024a4554fb4873f4e6add0e941edb57959dea0d6ca6f087a1ca"
+      },
+      {
+        "entryId": "UT-O102",
+        "semanticDigest": "deecc63e309b8ba46d0be6ec7fe45805edfa8f61c9540b29dbf602c8eb9c5fd9"
+      },
+      {
+        "entryId": "UT-O103",
+        "semanticDigest": "786c83d636b03e1b9ed119b1190ecda620106f6a2978a4c98a75d89c412154ea"
+      },
+      {
+        "entryId": "UT-O104",
+        "semanticDigest": "178ee67b453b0021d08cd1d7b9596ca5f1d24589094c25fdf41d7df26c6f2c13"
+      },
+      {
+        "entryId": "UT-O105",
+        "semanticDigest": "9d1e75b305f04c68eaa94a3178bc2d48a84749549dbdd3479bb22f4948323034"
+      },
+      {
+        "entryId": "UT-O106",
+        "semanticDigest": "ceb3e479bfcb2dd954004689b770e6435ec93932f61f244c2a5275bc726f1ca5"
+      },
+      {
+        "entryId": "UT-O107",
+        "semanticDigest": "638495c0647c81e05d4b4176ba4cca7d27eaf54a95c9cd4c467eb841d7da06fb"
+      },
+      {
+        "entryId": "UT-O108",
+        "semanticDigest": "651d7d250bd026083087cdc2430e71c48048fd35bf3bc4f7b2ddfe54ad1473f1"
+      }
+    ],
+    "sourceReads": [
+      {
+        "sourceKey": "R-CURRENT-BACKGROUND",
+        "path": "research/RRG_CURRENT/04_recursive_background_generation.md",
+        "sha256": "6d38f5f54fb5df931775eb1e8062dae2d8e75dd4c5d19d9e752d38fb1d35b7d5"
+      },
+      {
+        "sourceKey": "R-CURRENT-CATALOGUE",
+        "path": "research/RRG_CURRENT/06_evidence_catalog.md",
+        "sha256": "1306d8e0f86c3c25a09037dadbde0f140f9df30199b89e684f9bc71a6c96a5dc"
+      },
+      {
+        "sourceKey": "R-CURRENT-CHECKS-VERIFICATION-RESULTS-JSON",
+        "path": "research/RRG_CURRENT/checks/verification_results.json",
+        "sha256": "5586ec3ebf23e4df60afff048f1714c086ae36329f167af2ada69a4634d68133"
+      },
+      {
+        "sourceKey": "R-CURRENT-CHECKS-VERIFY-SMALL-RESULTS-PY",
+        "path": "research/RRG_CURRENT/checks/verify_small_results.py",
+        "sha256": "45b0ff7be762f2dc0ce66dd3acde6341d62e12df21f1325ed5b8b6014f8e6248"
+      },
+      {
+        "sourceKey": "R-CURRENT-CLAIMS",
+        "path": "research/RRG_CURRENT/08_claim_coverage.md",
+        "sha256": "2572f91aedc372b15881d34835ddd46de485baf496aa5539532f6e9daec44861"
+      },
+      {
+        "sourceKey": "R-CURRENT-CONTROL",
+        "path": "research/RRG_CURRENT/05_CHANGE_CONTROL.md",
+        "sha256": "b6a23af03483a25052b01308ea07c04d7be474575c52aeda942c2847d00cbb7a"
+      },
+      {
+        "sourceKey": "R-CURRENT-CORE",
+        "path": "research/RRG_CURRENT/00_LOCKED_CORE.md",
+        "sha256": "b6d3e7c75285889afe94cabf083ba5fb80f401c656613ba6a80d2f0149b655e1"
+      },
+      {
+        "sourceKey": "R-CURRENT-FOUNDATIONS-01-WORLD-EXPLANATION-MD",
+        "path": "research/RRG_CURRENT/foundations/01_world_explanation.md",
+        "sha256": "a3c4f376d4a81bf8fc158d3c786c92e5c88b454aeead88173c4139420f4bbddb"
+      },
+      {
+        "sourceKey": "R-CURRENT-FOUNDATIONS-02-SCIENTIFIC-FRAMEWORK-MD",
+        "path": "research/RRG_CURRENT/foundations/02_scientific_framework.md",
+        "sha256": "269b6e4bd7c76e15f19f4c0ff752276ba2a1de76e0b84294516d2d3ef8c998c5"
+      },
+      {
+        "sourceKey": "R-CURRENT-FOUNDATIONS-03-MATHEMATICAL-CORE-MD",
+        "path": "research/RRG_CURRENT/foundations/03_mathematical_core.md",
+        "sha256": "57d1aaa129d7edb780b83886b8b8ede40f7b30cf77a2d6b1f400c651ad1f92e4"
+      },
+      {
+        "sourceKey": "R-CURRENT-FOUNDATIONS-ERRATA-MD",
+        "path": "research/RRG_CURRENT/foundations/ERRATA.md",
+        "sha256": "d01091bbc9fec01e1cb7ad16763b344849747b27b32b6e378d5f04d02e65b58f"
+      },
+      {
+        "sourceKey": "R-CURRENT-ILLUSTRATIONS",
+        "path": "research/RRG_CURRENT/05_mathematical_source_model.md",
+        "sha256": "659e8640c91cb21815f32c45fb6cef9ddda302205cf20027607303721ee9bfab"
+      },
+      {
+        "sourceKey": "R-CURRENT-MATH",
+        "path": "research/RRG_CURRENT/03_mathematical_core.md",
+        "sha256": "7f227e0a0e25eb5121dc027798e4f071f64ce9283db5c21386583964e6a2c9c8"
+      },
+      {
+        "sourceKey": "R-CURRENT-REGISTER",
+        "path": "research/RRG_CURRENT/sources.json",
+        "sha256": "ecb705c8c3d57af1ebdfd76b38ccb8d36916a2f40e63c852463dc63e21b5f7f4"
+      },
+      {
+        "sourceKey": "R-CURRENT-SCIENCE",
+        "path": "research/RRG_CURRENT/02_scientific_framework.md",
+        "sha256": "c696745648aab5a7393d70f307f94b63b193dac6b355224ee0bc9c61f4459a37"
+      },
+      {
+        "sourceKey": "R-HISTORY-REPO-ADDITIONAL",
+        "path": "research/history/repository-current-2026-10-01/08_ADDITIONAL_PRIMARY_EVIDENCE.md",
+        "sha256": "fb321094813ee82880537b5671ae242a7bd97b2638af5d2cb406d3ca9db67fa6"
+      }
+    ],
+    "renderedBodies": [
+      {
+        "base": "/",
+        "sha256": "20c7ca1a391263495d710c9f1a0d4109bf2941b53c53ca8e8d873f7363e78e16",
+        "plainLanguageSha256": "cfbd4ed704ebfa3bd1b586fb710513f959515047fec5a7c2705671975b1f3106",
+        "sourceProjectionSha256": null
+      },
+      {
+        "base": "/unity-theory/",
+        "sha256": "3cfc0492692cf48a479adc730a04d3e15f84421315f09179682a1af1d81717f1",
+        "plainLanguageSha256": "cfbd4ed704ebfa3bd1b586fb710513f959515047fec5a7c2705671975b1f3106",
+        "sourceProjectionSha256": null
+      }
+    ]
+  },
+  "checks": {}
+}

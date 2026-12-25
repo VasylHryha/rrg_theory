@@ -7,7 +7,7 @@
 
 Everything moves. Most motion is chaos. Sometimes a piece of motion falls into a rhythm that keeps its own shape, and that shape keeps the rhythm going. It lasts: that is a resonator. Its rhythm reaches out. It makes nearby things move with it, stick to it, or take a similar shape. So more resonators appear, they join into bigger shapes with a new rhythm of their own, and the same thing happens again at the next level.
 
-**RRG v0.3.3 — forces by scale, 2026-10-07**
+**RRG v0.4.0 — plain wording and corrections, 2026-12-25**
 **Author:** Vasyl Hryha. **Status:** a unifying framework, not yet proven.
 
 The paragraph gives RRG's proposed common pattern. Spreading and joining need suitable conditions; neither happens at every level. “Recursive” means both the lasting resonator's role and the whole cycle repeating at a new scale. Rhythm and shape hold each other; neither comes first. The full plain-language explanation is [01 §§0–15](01_world_explanation.md#0-the-name-states-the-rules).
@@ -25,9 +25,9 @@ In plain words, resonance is motion that has fallen into rhythm, rather than und
 
 **RRG's energy-and-time reading:**
 
-> Everything moves, and energy is what keeps things moving: vibrating, rotating, resonating. Every resonator lasts for a time. Some hold on their own for billions of years; others last only while energy keeps flowing through them.
+> Everything moves, and nothing moves without energy: vibrating, rotating, resonating. It needs a constant supply of energy to keep going only when something resists. Every resonator lasts for a time. Some hold on their own for billions of years; others last only while energy keeps flowing through them.
 
-See [01 §3.1](01_world_explanation.md#31-energy-and-time) for motion, energy, supply and lifetime. The v0.3 explanations and open hypotheses are retained. The v0.3.1 related-work comparison and bibliographic records verified 7 October 2026 (Claude) are retained. The v0.3.2 forces rationale in 01 §7.3 is retained. This v0.3.3 edition adds the author-approved forces-by-scale paragraph in 01 §6.1; the fit with established physics is not evidence for RRG, and a new falsifiable prediction remains an open question. The normative core and evidence cases are unchanged; bibliographic verification is not verification of RRG.
+See [01 §3.1](01_world_explanation.md#31-energy-and-time) for energy and lifetime, and [01 §4](01_world_explanation.md#4-the-key-recursion-parts-become-one-unit-at-the-next-scale) for how active parts can form one unit. [01 §6.1](01_world_explanation.md#61-forces-gather-and-hold-resonance-decides-what-fits-and-lasts) separates the known roles of the four forces from RRG’s idea of fit. [01 §7.3](01_world_explanation.md#73-new-levels-bring-new-ways-to-interact) asks how interactions arise. The fit with known physics is not evidence for RRG.
 
 The project explains and shares this proposed connection, collects well-described cases and invites independent development. A universal proof is not required before sharing a labelled hypothesis. Small derivations, observations and objections can improve particular claims.
 
@@ -71,14 +71,26 @@ The predecessor audited package originated as a conversation/Library artifact an
 
 ## What was checked
 
+The related-work comparison and bibliographic records checked on 7 October 2026 are retained. The two carbon papers in [01 §7](01_world_explanation.md#7-new-levels-open-new-possibilities) were checked for bibliographic metadata only. The core and evidence cases are unchanged.
+
 The 2 October 2026 v0.2.1 audit checked those companions for conceptual consistency, verified targeted primary-source metadata and reported findings, corrected selected mathematics and ran nine groups of deterministic spot checks. See [check results](checks/verification_results.json), [source register](sources.json) and [package validation](checks/package_validation.json).
 
 This is not independent peer review, a systematic review of all literature, formal verification, or an independent replication of the experiments. Some case cards are abstract-level checks. The earlier 32-cell simulation was not rerun. These limitations are recorded per source instead of hidden behind a numerical quality score.
 
 ## Contributions and release practice
 
-Useful contributions include simpler explanations, missing cases, counterexamples, corrected citations and optional derivations. Each change should identify which claim it affects. The author need not perform every proof personally; neither should unavailable proof be replaced by a statement of certainty.
+Useful contributions include clearer explanations, missing cases, counterexamples, corrected citations and optional derivations. Each change should identify which claim it affects. The author need not perform every proof personally; neither should unavailable proof be replaced by a statement of certainty.
 
 Reviews occur when undertaken by the project; no automatic monitoring is running. Keep source dates, revisions and old interpretations so later readers can reconstruct changes. Use original source pages for videos and figures, and check reuse rights before embedding them. A citation is not a licence.
 
 Author attribution is Vasyl Hryha. Existing repository rights remain as recorded separately; this source revision makes no licence grant or publication/deployment decision. Third-party citations do not assign reuse rights or guarantee a venue’s acceptance.
+
+**Edition registration begins.**
+## Current edition registration
+
+RRG v0.4.0 — plain wording and corrections, 2026-12-25. Authorization reference: Owner go-ahead of 25 December 2026, docs/handoffs/RRG_OWNER_FEEDBACK_2026-10-06.md section 32.
+The exact predecessor is `research/history/repository-current-v0.3.3-2026-12-25/` (seal `1cd26e7a8d7a7815fbf7bf2b18ebd1d9960b2400ab93cbd53b879031aa966a48`).
+CHANGELOG change `RRG-2026-12-25-V040-PLAIN-WORDING-AND-CORRECTIONS` and `research/publication/source-revision-v0.4.0.json` record this revision.
+Prior revision descriptions below/elsewhere retain their historical scope; they are not new evidence or approval.
+Actual checks and outstanding reviews: `docs/evidence/edition-2026-12-25-v0.4.0/receipt.md`.
+**Edition registration ends.**

@@ -1,0 +1,244 @@
+{
+  "schema": "unity-website-fidelity-decision/1",
+  "purpose": "website-source-fidelity/1",
+  "entryId": "DOC-CONCEPT-RECURSION",
+  "fingerprint": "4f48d4eef45d84151775305769947a32b29c061169b943e1d5207b39538d640a",
+  "reviewerKind": "agent",
+  "reviewedAt": "2026-12-25T15:25:25.345Z",
+  "outcome": "accepted",
+  "scientificCertification": false,
+  "rationale": "Explicit reviewed-content decision by Claude Opus 5.6 (AI agent): AI agent comparison of the changes since v0.3.3, not a human or scientific review. Read the changed text of the website pages, technical readings and sources 01, 02, 03, 04, README, manifest and authority. Unchanged text was not reread. Edition-label changes in the evidence and source-link tables and version-only metadata were compared by script. Locked core and 01 section 1.1 unchanged.",
+  "inputs": {
+    "fingerprint": "4f48d4eef45d84151775305769947a32b29c061169b943e1d5207b39538d640a",
+    "ownRead": {
+      "id": "DOC-CONCEPT-RECURSION",
+      "route": "/concepts/recursion/",
+      "title": "Recursion and scale",
+      "description": "Lasting wholes become parts or change conditions, and the shape–activity cycle can repeat at a new scale.",
+      "revision": 17,
+      "kind": "concept",
+      "lang": "en",
+      "audience": "general",
+      "researchEdition": "RRG v0.4.0 — plain wording and corrections, 2026-12-25",
+      "publicationState": "published",
+      "publishedAt": "2026-10-05",
+      "updatedAt": "2026-12-25",
+      "sourceRefs": [
+        "R-CURRENT-CORE",
+        "R-CURRENT-SCIENCE",
+        "R-CURRENT-WORLD",
+        "R-CURRENT-BACKGROUND"
+      ],
+      "dependsOn": [
+        "DOC-BACKGROUND",
+        "DOC-GLOSSARY",
+        "DOC-WORLD",
+        "UT-C02",
+        "UT-D05",
+        "UT-D06",
+        "UT-D08",
+        "UT-D09",
+        "UT-O102"
+      ],
+      "related": [
+        "DOC-CONCEPT-BACKGROUND"
+      ],
+      "bibRefs": [],
+      "contentOrigin": "authored",
+      "sourceBinding": null,
+      "statement": null,
+      "plainLanguage": "",
+      "scope": "An illustrative beginner explanation mapped to the original supplied RRG documents.",
+      "evidenceState": "not-applicable",
+      "body": "## A whole becomes a part\n\nA molecule joins a larger chemical arrangement while its atoms remain active inside it. A cell can participate in a tissue while reactions and exchanges continue. The whole becomes a useful participant without losing its internal organization.\n\nRRG calls this lasting whole a [resonator](/glossary/#resonator). **Recursive** names its role in opening further organization, and the cycle repeating at a new [scale](/glossary/#scale): compatible parts join, shape and activity support a lasting whole, and that whole opens further possibilities. [Read the meaning of recursion](/glossary/#recursion--recursive).\n\n## Scale means more than size\n\nFor a chemical question, an intact molecule may be a useful unit. For a question about one of its internal processes, that same description may hide too much.\n\nA scale is a level at which a collective organization functions as an effective unit in further interactions. Characteristic times, dominant interactions and useful descriptions matter alongside size. Levels need not be equally spaced, and a larger process need not always be slower. [Read the scale definition](/claims/UT-D05/).\n\n## Active parts and the repeating cycle\n\nIn a molecule, the atoms remain active while the [whole acts as one unit](/documents/world-explanation/#4-the-key-recursion-parts-become-one-unit-at-the-next-scale). Lower-level parts can differ and take different roles; compatibility matters when they join. [Read the higher-level formation definition](/claims/UT-D06/).\n\n**Resonant** names organized activity; **Geometry** names its mutually supporting arrangement; **Recursive** names the lasting whole and repetition of the relationship. The mechanisms can change at each scale, so repeating the pattern does not require identical microscopic equations. [Read the recursion definition](/claims/UT-D08/).\n\n## Building blocks and changed surroundings\n\nA molecule can become a [building block](/glossary/#building-block). A bacterial population can change a culture’s acidity. [Changed surroundings](/glossary/#changed-surroundings) are a second role: an organization physically alters conditions for what follows. Treating something as one unit in our description is separate from such a physical change.\n\nEach level inherits relevant material and conditions. Earlier stars forged and scattered heavier elements; our Sun and planets formed from enriched material, and the Sun supplies later energy. [Read the corrected chain](/documents/world-explanation/#72-each-level-needs-the-ones-before-it). Even the breakup of a star can supply material for the next step.\n\n## Spreading and copying\n\nA living system can reproduce; compatible parts can also aggregate or self-assemble. These are possible routes to formation or [spreading](/glossary/#spreading). Copying is optional, and spreading needs suitable coupling, energy and surroundings. [Read the replication and recurrence definition](/claims/UT-D09/).\n\nThe [background explanation](/framework/recursive-background/) asks how temporary arrangements become lasting units and change what forms next. Predicting this across domains, or demonstrating spontaneous formation of a new level, remains open. [Read the proposed cycle](/documents/world-explanation/#14-the-entire-rrg-cycle-in-one-picture).\n",
+      "sourceMapping": "01 §0 and §§4–9, 14: both meanings of recursive, collective activity, active inherited parts, separate roles, corrected stellar chain, conditional spreading and stellar dispersal; §§15–15.1: common pattern versus identical-equation tests. Unchanged core §§5–9, 11; retained framework §§3, 15–16, 22–23; current 04 §§2–4, 11–12: background emergence and physical environmental change distinct from descriptive reduction. Predictive cross-domain criteria and spontaneous promotion remain open.",
+      "adapter": "markdown/1",
+      "assumptions": [],
+      "testRefs": [],
+      "evidenceRefs": [],
+      "limits": "",
+      "rightsRef": "RIGHTS-RESEARCH-FIRST-EDITION-2033"
+    },
+    "materialUpdatedAt": "2026-12-25",
+    "dependencies": [
+      {
+        "entryId": "DOC-BACKGROUND",
+        "semanticDigest": "e514f9eedf7f72ccc656b8586a7757a934b73ed89560ef32636e719034036076"
+      },
+      {
+        "entryId": "DOC-CONTROL",
+        "semanticDigest": "7b05d78459961a9572e8b72a75ee6928791d29a60b0c819c007d408c761d9b34"
+      },
+      {
+        "entryId": "DOC-CORE",
+        "semanticDigest": "5cb1c9ec61d131ed2579e14a2e48199d453eb2b29e8e849edb012406d82152ad"
+      },
+      {
+        "entryId": "DOC-FOUNDATION-ERRATA",
+        "semanticDigest": "a54906c03403720cf9c1d22fa811ba18a4ee41059e6fa293d77905545155606a"
+      },
+      {
+        "entryId": "DOC-GLOSSARY",
+        "semanticDigest": "f411d9641fd51e644988c9fbddf3ab1c50d1be2dc8a39ea61bb8e527703cf2c9"
+      },
+      {
+        "entryId": "DOC-ILLUSTRATIONS",
+        "semanticDigest": "a485b911776644ddf82e099dea02b06eeb380300ef02888a05a11f175af9e247"
+      },
+      {
+        "entryId": "DOC-MATH",
+        "semanticDigest": "337d795696792ab881e1aae658b40bcf40e37e0c6335f1368ec308e40e9983d5"
+      },
+      {
+        "entryId": "DOC-WORLD",
+        "semanticDigest": "914059ea5b030dc20967beca718d26d9cc6ff32ce861da2807db387bfdebb75d"
+      },
+      {
+        "entryId": "UT-C02",
+        "semanticDigest": "e44a0969dd3ce8581c41c86c522f0ec2c99b01101efc280755414402bceb4c23"
+      },
+      {
+        "entryId": "UT-D01",
+        "semanticDigest": "4cfe6bee48e2eac4a5e54a004723ce3435adf0bcae8e77c1b3749a96747ace7a"
+      },
+      {
+        "entryId": "UT-D02",
+        "semanticDigest": "8236cf9744f8b13dc433303cf0069c43b349ce2235eee2aa3c6f2aa802e0ee59"
+      },
+      {
+        "entryId": "UT-D03",
+        "semanticDigest": "3b04daaf67db74459e41db8071fa6323e6412667cb115b80f5e4682a3cdccf7e"
+      },
+      {
+        "entryId": "UT-D05",
+        "semanticDigest": "de9a90e3d7480ad176ed930bb6f770600604242dd8bf7474764b941d687b61cb"
+      },
+      {
+        "entryId": "UT-D06",
+        "semanticDigest": "9617693c16896bdbf85e5153a008810a2b1332f63b4fafb0d2d5fe6a75f61cf5"
+      },
+      {
+        "entryId": "UT-D07",
+        "semanticDigest": "f194cc2b0ceda06f63041dd6cf14e2516d8804e6bf20dd3dfba6792ab5299f23"
+      },
+      {
+        "entryId": "UT-D08",
+        "semanticDigest": "3e14574482dc3770f1e2252f3a1cd00d965eb50a06de0870ff4f723c0721d900"
+      },
+      {
+        "entryId": "UT-D09",
+        "semanticDigest": "5dfc6c4f3f743a31c693e58b90360ffe9519142f512955bc840c85d912788549"
+      },
+      {
+        "entryId": "UT-O102",
+        "semanticDigest": "deecc63e309b8ba46d0be6ec7fe45805edfa8f61c9540b29dbf602c8eb9c5fd9"
+      }
+    ],
+    "sourceReads": [
+      {
+        "sourceKey": "R-CURRENT-BACKGROUND",
+        "path": "research/RRG_CURRENT/04_recursive_background_generation.md",
+        "sha256": "6d38f5f54fb5df931775eb1e8062dae2d8e75dd4c5d19d9e752d38fb1d35b7d5"
+      },
+      {
+        "sourceKey": "R-CURRENT-CATALOGUE",
+        "path": "research/RRG_CURRENT/06_evidence_catalog.md",
+        "sha256": "1306d8e0f86c3c25a09037dadbde0f140f9df30199b89e684f9bc71a6c96a5dc"
+      },
+      {
+        "sourceKey": "R-CURRENT-CHECKS-VERIFICATION-RESULTS-JSON",
+        "path": "research/RRG_CURRENT/checks/verification_results.json",
+        "sha256": "5586ec3ebf23e4df60afff048f1714c086ae36329f167af2ada69a4634d68133"
+      },
+      {
+        "sourceKey": "R-CURRENT-CHECKS-VERIFY-SMALL-RESULTS-PY",
+        "path": "research/RRG_CURRENT/checks/verify_small_results.py",
+        "sha256": "45b0ff7be762f2dc0ce66dd3acde6341d62e12df21f1325ed5b8b6014f8e6248"
+      },
+      {
+        "sourceKey": "R-CURRENT-CLAIMS",
+        "path": "research/RRG_CURRENT/08_claim_coverage.md",
+        "sha256": "2572f91aedc372b15881d34835ddd46de485baf496aa5539532f6e9daec44861"
+      },
+      {
+        "sourceKey": "R-CURRENT-CONTROL",
+        "path": "research/RRG_CURRENT/05_CHANGE_CONTROL.md",
+        "sha256": "b6a23af03483a25052b01308ea07c04d7be474575c52aeda942c2847d00cbb7a"
+      },
+      {
+        "sourceKey": "R-CURRENT-CORE",
+        "path": "research/RRG_CURRENT/00_LOCKED_CORE.md",
+        "sha256": "b6d3e7c75285889afe94cabf083ba5fb80f401c656613ba6a80d2f0149b655e1"
+      },
+      {
+        "sourceKey": "R-CURRENT-FOUNDATIONS-01-WORLD-EXPLANATION-MD",
+        "path": "research/RRG_CURRENT/foundations/01_world_explanation.md",
+        "sha256": "a3c4f376d4a81bf8fc158d3c786c92e5c88b454aeead88173c4139420f4bbddb"
+      },
+      {
+        "sourceKey": "R-CURRENT-FOUNDATIONS-02-SCIENTIFIC-FRAMEWORK-MD",
+        "path": "research/RRG_CURRENT/foundations/02_scientific_framework.md",
+        "sha256": "269b6e4bd7c76e15f19f4c0ff752276ba2a1de76e0b84294516d2d3ef8c998c5"
+      },
+      {
+        "sourceKey": "R-CURRENT-FOUNDATIONS-03-MATHEMATICAL-CORE-MD",
+        "path": "research/RRG_CURRENT/foundations/03_mathematical_core.md",
+        "sha256": "57d1aaa129d7edb780b83886b8b8ede40f7b30cf77a2d6b1f400c651ad1f92e4"
+      },
+      {
+        "sourceKey": "R-CURRENT-FOUNDATIONS-ERRATA-MD",
+        "path": "research/RRG_CURRENT/foundations/ERRATA.md",
+        "sha256": "d01091bbc9fec01e1cb7ad16763b344849747b27b32b6e378d5f04d02e65b58f"
+      },
+      {
+        "sourceKey": "R-CURRENT-ILLUSTRATIONS",
+        "path": "research/RRG_CURRENT/05_mathematical_source_model.md",
+        "sha256": "659e8640c91cb21815f32c45fb6cef9ddda302205cf20027607303721ee9bfab"
+      },
+      {
+        "sourceKey": "R-CURRENT-MATH",
+        "path": "research/RRG_CURRENT/03_mathematical_core.md",
+        "sha256": "7f227e0a0e25eb5121dc027798e4f071f64ce9283db5c21386583964e6a2c9c8"
+      },
+      {
+        "sourceKey": "R-CURRENT-REGISTER",
+        "path": "research/RRG_CURRENT/sources.json",
+        "sha256": "ecb705c8c3d57af1ebdfd76b38ccb8d36916a2f40e63c852463dc63e21b5f7f4"
+      },
+      {
+        "sourceKey": "R-CURRENT-SCIENCE",
+        "path": "research/RRG_CURRENT/02_scientific_framework.md",
+        "sha256": "c696745648aab5a7393d70f307f94b63b193dac6b355224ee0bc9c61f4459a37"
+      },
+      {
+        "sourceKey": "R-CURRENT-WORLD",
+        "path": "research/RRG_CURRENT/01_world_explanation.md",
+        "sha256": "1dca3d0c998351db2fecbdf7f285f20b70c8e3fe9be791898f15607611163c46"
+      }
+    ],
+    "renderedBodies": [
+      {
+        "base": "/",
+        "sha256": "9f9083a5f173db859e1cb503995382aca70f993e6fb8534a3ce3c93fe0865888",
+        "plainLanguageSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sourceProjectionSha256": null
+      },
+      {
+        "base": "/unity-theory/",
+        "sha256": "d7d2515dadac10651c05387302f894e015e7c2f387b98678d2020c604b5e1146",
+        "plainLanguageSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sourceProjectionSha256": null
+      }
+    ]
+  },
+  "checks": {
+    "terminology": "terminology: Explicit reviewed-content decision by Claude Opus 5.6 (AI agent): AI agent comparison of the changes since v0.3.3, not a human or scientific review. Read the changed text of the website pages, technical readings and sources 01, 02, 03, 04, README, manifest and authority. Unchanged text was not reread. Edition-label changes in the evidence and source-link tables and version-only metadata were compared by script. Locked core and 01 section 1.1 unchanged.",
+    "meaning": "meaning: Explicit reviewed-content decision by Claude Opus 5.6 (AI agent): AI agent comparison of the changes since v0.3.3, not a human or scientific review. Read the changed text of the website pages, technical readings and sources 01, 02, 03, 04, README, manifest and authority. Unchanged text was not reread. Edition-label changes in the evidence and source-link tables and version-only metadata were compared by script. Locked core and 01 section 1.1 unchanged.",
+    "assumptions": "assumptions: Explicit reviewed-content decision by Claude Opus 5.6 (AI agent): AI agent comparison of the changes since v0.3.3, not a human or scientific review. Read the changed text of the website pages, technical readings and sources 01, 02, 03, 04, README, manifest and authority. Unchanged text was not reread. Edition-label changes in the evidence and source-link tables and version-only metadata were compared by script. Locked core and 01 section 1.1 unchanged.",
+    "hypotheses": "hypotheses: Explicit reviewed-content decision by Claude Opus 5.6 (AI agent): AI agent comparison of the changes since v0.3.3, not a human or scientific review. Read the changed text of the website pages, technical readings and sources 01, 02, 03, 04, README, manifest and authority. Unchanged text was not reread. Edition-label changes in the evidence and source-link tables and version-only metadata were compared by script. Locked core and 01 section 1.1 unchanged.",
+    "evidenceDescriptions": "evidenceDescriptions: Explicit reviewed-content decision by Claude Opus 5.6 (AI agent): AI agent comparison of the changes since v0.3.3, not a human or scientific review. Read the changed text of the website pages, technical readings and sources 01, 02, 03, 04, README, manifest and authority. Unchanged text was not reread. Edition-label changes in the evidence and source-link tables and version-only metadata were compared by script. Locked core and 01 section 1.1 unchanged.",
+    "openQuestions": "openQuestions: Explicit reviewed-content decision by Claude Opus 5.6 (AI agent): AI agent comparison of the changes since v0.3.3, not a human or scientific review. Read the changed text of the website pages, technical readings and sources 01, 02, 03, 04, README, manifest and authority. Unchanged text was not reread. Edition-label changes in the evidence and source-link tables and version-only metadata were compared by script. Locked core and 01 section 1.1 unchanged.",
+    "attribution": "attribution: Explicit reviewed-content decision by Claude Opus 5.6 (AI agent): AI agent comparison of the changes since v0.3.3, not a human or scientific review. Read the changed text of the website pages, technical readings and sources 01, 02, 03, 04, README, manifest and authority. Unchanged text was not reread. Edition-label changes in the evidence and source-link tables and version-only metadata were compared by script. Locked core and 01 section 1.1 unchanged.",
+    "sourceMappings": "sourceMappings: Explicit reviewed-content decision by Claude Opus 5.6 (AI agent): AI agent comparison of the changes since v0.3.3, not a human or scientific review. Read the changed text of the website pages, technical readings and sources 01, 02, 03, 04, README, manifest and authority. Unchanged text was not reread. Edition-label changes in the evidence and source-link tables and version-only metadata were compared by script. Locked core and 01 section 1.1 unchanged."
+  }
+}

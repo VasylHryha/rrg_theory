@@ -1,0 +1,84 @@
+{
+  "schema": "unity-website-fidelity-decision/1",
+  "purpose": "website-source-fidelity/1",
+  "entryId": "DOC-AUTHORITY",
+  "fingerprint": "f401dc9c69473f0e24b2cf2caa23006f6a9eba833a92977f663fa950befdd0db",
+  "reviewerKind": "agent",
+  "reviewedAt": "2026-12-25T15:09:18.525Z",
+  "outcome": "pending",
+  "scientificCertification": false,
+  "rationale": "Actual content/source/dependency delta or unavailable prior acceptance; awaiting reading. Changed content sources: research/RRG_CURRENT/SOURCE_AUTHORITY.md.",
+  "inputs": {
+    "fingerprint": "f401dc9c69473f0e24b2cf2caa23006f6a9eba833a92977f663fa950befdd0db",
+    "ownRead": {
+      "id": "DOC-AUTHORITY",
+      "route": "/documents/source-authority/",
+      "title": "Source authority and edition",
+      "description": "How the current v0.3 author clarifications, unchanged core, dated evidence and preserved v0.2.1 predecessor relate.",
+      "revision": 12,
+      "kind": "library",
+      "lang": "en",
+      "audience": "technical",
+      "researchEdition": "RRG v0.4.0 — plain wording and corrections, 2026-12-25",
+      "publicationState": "published",
+      "publishedAt": "2026-10-05",
+      "updatedAt": "2026-12-25",
+      "sourceRefs": [
+        "R-CURRENT-AUTHORITY",
+        "R-CURRENT-CORE"
+      ],
+      "dependsOn": [],
+      "related": [],
+      "bibRefs": [],
+      "contentOrigin": "source-bound",
+      "sourceBinding": {
+        "sourceKey": "R-CURRENT-AUTHORITY",
+        "sourceSha256": "71668a266f3b6cb65123df17ecc54e68340d82cf6ae807142a76cf370e96515b",
+        "startLine": 3,
+        "endLine": 40,
+        "excerptSha256": "27aab332295b4540bde43a8176bc8ee859a2b7a54617e7de4fed01e7d4d9dfd8"
+      },
+      "statement": "**Current repository edition:** RRG v0.4.0 — plain wording and corrections, 2026-12-25\n**Author:** Vasyl Hryha\n**Predecessor:** RRG v0.3.3 — forces by scale, 2026-10-07; seal `1cd26e7a8d7a7815fbf7bf2b18ebd1d9960b2400ab93cbd53b879031aa966a48`.\n**Edition registration begins.**\n## Current edition registration\n\nRRG v0.4.0 — plain wording and corrections, 2026-12-25. Authorization reference: Owner go-ahead of 25 December 2026, docs/handoffs/RRG_OWNER_FEEDBACK_2026-10-06.md section 32.\nThe exact predecessor is `research/history/repository-current-v0.3.3-2026-12-25/` (seal `1cd26e7a8d7a7815fbf7bf2b18ebd1d9960b2400ab93cbd53b879031aa966a48`).\nCHANGELOG change `RRG-2026-12-25-V040-PLAIN-WORDING-AND-CORRECTIONS` and `research/publication/source-revision-v0.4.0.json` record this revision.\nPrior revision descriptions below/elsewhere retain their historical scope; they are not new evidence or approval.\nActual checks and outstanding reviews: `docs/evidence/edition-2026-12-25-v0.4.0/receipt.md`.\n**Edition registration ends.**\n\n## Retained prior revision description\n\nThis is an explicitly directed source revision. The following record describes v0.3.3, which added the forces-by-scale paragraph in 01 §6.1 and retained the v0.3.2 rationale and v0.3.1 comparisons. The authoritative §4.5 semantic record (affected files/claims, before/after, support, permission and dependents) is CHANGELOG change `RRG-2026-10-07-V033-FORCES-BY-SCALE` under the existing R4 §0.3/§4.5 revision procedure.\n\n## Authority order\n\n1. `00_LOCKED_CORE.md` remains the minimal normative core, byte-for-byte unchanged. Its v0.2 heading identifies the retained core, not the whole package's edition.\n2. `05_CHANGE_CONTROL.md` remains the unchanged core-change protocol. No failing definition or core revision is proposed.\n3. `01_world_explanation.md` is the main plain-language explanation, retaining the v0.3 clarifications. Its clarifications explain the core or label downstream hypotheses. `02_scientific_framework.md` and `03_mathematical_core.md` present the framework and candidate models. Section 17 of 02 compares related work. [Section 19](02_scientific_framework.md#19-a-better-formulation-of-the-force-is-already-there-waiting) describes latent interaction channels and [§25](02_scientific_framework.md#25-emergenteffective-interactions-from-lower-level-organization) gives examples of effective interactions. Corrections in 03 §§16, 24, 28, 30, 31, 32, 33 and 39 cover the escape barrier, finite-time evolution, conservative stability, scale flow, the open question of gravity and tests for a new effective object.\n4. `04_recursive_background_generation.md` retains the audited argument with minimal v0.3 links and labelled extensions. README and 08 supply the entry point, current hypothesis status and common-question route. Optional mathematics (05), evidence cases (06) and the dated audit (07) remain carried-forward work; their old dates do not report a v0.3 audit.\n5. `sources.json` carries unchanged evidence cases and existing reading records, plus five related-work bibliographic records with edition metadata. These records are supplementary and do not establish RRG. `foundations/` and `checks/` are unchanged supporting provenance/audit material, not new current definitions or new execution results.\n\n## Predecessor provenance\n\nThe complete v0.3.2 predecessor is preserved byte-for-byte under `research/history/repository-current-v0.3.2-2026-10-07/`. The complete v0.3.1 predecessor is preserved byte-for-byte under `research/history/repository-current-v0.3.1-2026-10-07/`. The complete v0.3 predecessor is preserved byte-for-byte under `research/history/repository-current-v0.3-2026-10-07/`. The complete v0.2.1 repository current promoted on 5 October 2026 is preserved byte-for-byte under `research/history/repository-current-v0.2.1-promoted-2026-10-05/`. The earlier repository set remains at `research/history/repository-current-2026-10-01/`; audited package history and supplied ZIPs remain untouched. These are historical editions, not competing current sources.\n\nThe inventory seal and manifest hash in `config/research-source.json` identify the resulting edition. Its revision record identifies the predecessor seal and exact affected membership. A new identity never upgrades an old approval.\n\n## Website consequences\n\nThe following record concerns v0.3.3.\n\nSource-bound website bindings are updated mechanically to the new exact source edition and excerpts. Authored website text is outside this source-revision batch. Previous source-dependent website decisions remain issued evidence and become stale; missing decisions remain pending. This revision grants no website fidelity acceptance, scientific certification, licence, commit, public publication or deployment authorization. The website must follow the revised sources in its separate work.\n\nActual checks and REVIEW_READY status are recorded in `docs/evidence/source-revision-v0.3.3/receipt.md`; resulting edition/hash and predecessor provenance are sealed externally in `config/research-source.json` and `research/publication/source-revision-v0.3.3.json`. This avoids circular self-hashes. Independent review is pending.\n",
+      "plainLanguage": "The minimal core and its change-control protocol remain unchanged. The world explanation distinguishes the known roles of the four forces from RRG’s proposal about which arrangements fit and last. A match with known physics does not establish that proposal.\n\nPrevious editions and foundation snapshots are preserved as history. Each new edition needs its own website fidelity review. [Cite](/cite/) identifies the website selection and [Rights](/legal/) records permissions. Original downloads retain exact source bytes.",
+      "scope": "Authority of the core, explanatory documents, dated evidence and preserved predecessors.",
+      "evidenceState": "not-applicable",
+      "body": "",
+      "sourceMapping": "SOURCE_AUTHORITY.md; exact raw excerpt, with disclosed presentation adapters.",
+      "adapter": "rrg-document/1",
+      "assumptions": [],
+      "testRefs": [],
+      "evidenceRefs": [],
+      "limits": "",
+      "rightsRef": "RIGHTS-RESEARCH-FIRST-EDITION-2033"
+    },
+    "materialUpdatedAt": "2026-12-25",
+    "dependencies": [],
+    "sourceReads": [
+      {
+        "sourceKey": "R-CURRENT-AUTHORITY",
+        "path": "research/RRG_CURRENT/SOURCE_AUTHORITY.md",
+        "sha256": "71668a266f3b6cb65123df17ecc54e68340d82cf6ae807142a76cf370e96515b"
+      },
+      {
+        "sourceKey": "R-CURRENT-CORE",
+        "path": "research/RRG_CURRENT/00_LOCKED_CORE.md",
+        "sha256": "b6d3e7c75285889afe94cabf083ba5fb80f401c656613ba6a80d2f0149b655e1"
+      }
+    ],
+    "renderedBodies": [
+      {
+        "base": "/",
+        "sha256": "e74531e74bb1e97af126c451a9c48bc454b0625a156ac3b1564a02bb9f445ee4",
+        "plainLanguageSha256": "da9d4345021d3aeed4e00649f7143467d73cbc7d6dc1b6f2080904433207c94e",
+        "sourceProjectionSha256": null
+      },
+      {
+        "base": "/unity-theory/",
+        "sha256": "3a987eb36d8b196ba98bde205db2d1e9983aedfc25b259e5264fa2f0a4f0674b",
+        "plainLanguageSha256": "43bbdf21359555a611bc3f86ba861bed3b0ca4c40b897d2aa958706f42e45618",
+        "sourceProjectionSha256": null
+      }
+    ]
+  },
+  "checks": {}
+}

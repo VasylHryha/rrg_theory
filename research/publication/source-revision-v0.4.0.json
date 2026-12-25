@@ -1,0 +1,124 @@
+{
+  "changeId": "RRG-2026-12-25-V040-PLAIN-WORDING-AND-CORRECTIONS",
+  "category": "factual-mathematical correction",
+  "predecessorEdition": "RRG v0.3.3 — forces by scale, 2026-10-07",
+  "predecessorSeal": "1cd26e7a8d7a7815fbf7bf2b18ebd1d9960b2400ab93cbd53b879031aa966a48",
+  "sourceChangeRef": "research/RRG_CURRENT/CHANGELOG.md",
+  "affectedFiles": [
+    "research/RRG_CURRENT/01_world_explanation.md",
+    "research/RRG_CURRENT/02_scientific_framework.md",
+    "research/RRG_CURRENT/03_mathematical_core.md",
+    "research/RRG_CURRENT/04_recursive_background_generation.md",
+    "research/RRG_CURRENT/CHANGELOG.md",
+    "research/RRG_CURRENT/CURRENT_MANIFEST.md",
+    "research/RRG_CURRENT/README.md",
+    "research/RRG_CURRENT/SOURCE_AUTHORITY.md",
+    "research/RRG_CURRENT/sources.json"
+  ],
+  "affectedClaimIds": [
+    "DOC-ARTICLE-STRUCTURES",
+    "DOC-ARTICLE-UNIT",
+    "DOC-AUTHORITY",
+    "DOC-BACKGROUND",
+    "DOC-CONCEPT-BACKGROUND",
+    "DOC-CONCEPT-GEOMETRY",
+    "DOC-CONCEPT-INTERACTIONS",
+    "DOC-CONCEPT-RECURSION",
+    "DOC-CONCEPT-STABILITY",
+    "DOC-CONCEPTS",
+    "DOC-CRITICS",
+    "DOC-EVIDENCE",
+    "DOC-EXAMPLE-BRAIN",
+    "DOC-EXAMPLE-CARBON-ARRANGEMENT",
+    "DOC-EXAMPLE-CELL",
+    "DOC-EXAMPLE-FIRST-STRUCTURES",
+    "DOC-EXAMPLE-LIFE",
+    "DOC-EXAMPLE-MOLECULE",
+    "DOC-EXAMPLE-STAR",
+    "DOC-EXAMPLE-STRING",
+    "DOC-EXAMPLE-WATER",
+    "DOC-EXAMPLES",
+    "DOC-EXPERIMENTS",
+    "DOC-FRAMEWORK",
+    "DOC-GLOSSARY",
+    "DOC-HOME",
+    "DOC-LIBRARY",
+    "DOC-MATH",
+    "DOC-READING-GUIDE",
+    "DOC-RELATED-WORK",
+    "DOC-SOURCE-CHANGES",
+    "DOC-SOURCE-LINKS",
+    "DOC-START",
+    "DOC-STATUS",
+    "DOC-USES",
+    "DOC-WORLD",
+    "UT-C02",
+    "UT-E101",
+    "UT-E102",
+    "UT-E103",
+    "UT-E104",
+    "UT-E105",
+    "UT-E106",
+    "UT-E107",
+    "UT-E108",
+    "UT-E109",
+    "UT-E110",
+    "UT-E111",
+    "UT-E112",
+    "UT-E113",
+    "UT-E114",
+    "UT-E115",
+    "UT-E116",
+    "UT-E117",
+    "UT-E118",
+    "UT-E119",
+    "UT-E120",
+    "UT-E121",
+    "UT-E122"
+  ],
+  "problem": "plain wording and corrections",
+  "before": "Committed predecessor text and metadata.",
+  "after": "Author-edited text and registered edition metadata; real content changes await fidelity review.",
+  "rationale": "Edition registration under R4 sections 0.3/4.5; authorization reference: Owner go-ahead of 25 December 2026, docs/handoffs/RRG_OWNER_FEEDBACK_2026-10-06.md section 32.",
+  "permissionBasis": "Owner go-ahead of 25 December 2026, docs/handoffs/RRG_OWNER_FEEDBACK_2026-10-06.md section 32",
+  "resultEdition": "RRG v0.4.0 — plain wording and corrections, 2026-12-25",
+  "resultSeal": "ea6bc230382e572aa26eb5c5c04dbc51c175d397ec7a47dad8596b94f9561a58",
+  "priorSnapshot": [
+    {
+      "path": "research/RRG_CURRENT/01_world_explanation.md",
+      "sha256": "beb7f3a2b17446d59baf36edc4a41aadda89302d33050702e2b1a94ac22b897c"
+    },
+    {
+      "path": "research/RRG_CURRENT/02_scientific_framework.md",
+      "sha256": "2f77e213369a21301493251dcabc88b8dca2e10e4fa04982b56b6ac621d39483"
+    },
+    {
+      "path": "research/RRG_CURRENT/03_mathematical_core.md",
+      "sha256": "65929e4811c2ba1888683dc3225bf16077a54cfea9e8f9b69fb7ed060d7af400"
+    },
+    {
+      "path": "research/RRG_CURRENT/04_recursive_background_generation.md",
+      "sha256": "e90f63412e04947deaa5f474586a2c33afa30f5382022bc8da1ef5bf599189c2"
+    },
+    {
+      "path": "research/RRG_CURRENT/CHANGELOG.md",
+      "sha256": "366d1536ae889fbf73e4217077792d9580023daa437a34bb898f0dd80371c8b2"
+    },
+    {
+      "path": "research/RRG_CURRENT/CURRENT_MANIFEST.md",
+      "sha256": "a0ba4da6770e3fb049df7768dffbfcf9bab0c3a357f9680998de11e52f4f7d70"
+    },
+    {
+      "path": "research/RRG_CURRENT/README.md",
+      "sha256": "91788394d02ac98673b0dcea49b35ed506cc53ecd5d9830b84bc8ee9fd9f71f1"
+    },
+    {
+      "path": "research/RRG_CURRENT/SOURCE_AUTHORITY.md",
+      "sha256": "e06c825b6d45926b615ecd4c26dddc8620ad421e3846a389cfe0c9033d5cdc95"
+    },
+    {
+      "path": "research/RRG_CURRENT/sources.json",
+      "sha256": "e1a9f3aeee7a4c8a4b31a386d56fbf3e64df2e878273dc0ad24fed5f35d10cd2"
+    }
+  ]
+}

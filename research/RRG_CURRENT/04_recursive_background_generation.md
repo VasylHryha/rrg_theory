@@ -1,4 +1,4 @@
-# RRG v0.3 — Recursive Source, Background Generation, Scale Growth, and Evidence Map
+# RRG v0.4.0 — Recursive Source, Background Generation, Scale Growth, and Evidence Map
 
 **Status:** full conceptual companion / proposed framework with explicit evidence boundaries  
 **Edition date:** 2026-10-06; audited argument carried forward from 2026-10-02.
@@ -12,7 +12,7 @@
 
 **The immediate project is to explain, publish, catalogue evidence and invite contributions—not to require its author to prove universal physics first.** Mathematics and experiments below are optional avenues for contributors. The long-form discussion is retained so the source mechanism, life comparison, expansion idea and engineering implications are not lost through over-compression.
 
-The core remains \(R=(G,M)\), \(G\leftrightarrow M\), and \(B_n\to R_n\to B_{n+1}\). The stronger possibility of one form-invariant equation family is an additional mathematical conjecture, not a new definition of the author’s idea. “Locked” means changes must be explicit and versioned; it does not mean empirically established.
+The core describes \(R=(G,M)\) with \(G\leftrightarrow M\). The background cycle \(B_n\to R_n\to B_{n+1}\) is an extension (core §11). The stronger possibility of one form-invariant equation family is an additional mathematical conjecture, not a new definition of the author’s idea. “Locked” means changes must be explicit and versioned; it does not mean empirically established.
 
 Empirical examples are documented in [06 — Evidence catalogue](06_evidence_catalog.md). [05](05_mathematical_source_model.md) is optional. [08 — Claim and session coverage](08_claim_coverage.md) preserves the full set of ideas and distinguishes them from current evidence. Sections 7, 8, 11, 13–14, 24–25 and 33–43 have explicit audit corrections. Earlier text is preserved in the audited Library archive; the exact prior repository edition is now preserved under `research/history/repository-current-v0.2.1-promoted-2026-10-05/`. The v0.3 plain-language reading is in [01](01_world_explanation.md); this document retains the audited argument.
 
@@ -436,7 +436,7 @@ At molecular, electronic, nuclear, or quantum scales, the relevant mode and coup
 
 # 8. Time and persistence matter because influence can accumulate
 
-A transient fluctuation can have only a brief effect.
+A transient fluctuation often has only a brief effect.
 
 A persistent resonator can interact with its environment through many cycles. Repetition does not guarantee indefinite energy accumulation: losses, saturation and thresholds can prevent any lasting reorganization. A long lifetime and a long phase-coherence time are also different quantities.
 
@@ -495,7 +495,7 @@ If the new geometry supports the same or a compatible mode:
 
 \[
 G^+
-ightarrow M^+,
+\rightarrow M^+,
 \]
 
 then the loop can propagate:
@@ -557,11 +557,11 @@ depending on the actual dynamics.
 
 # 10. Selection can emerge without a special selection law
 
-Once multiple persistent structures are possible, differential persistence follows automatically.
+When several structures can persist, some can last longer than others.
 
 Consider candidate resonant structures \(R_i\).
 
-Each has different:
+They can differ in:
 
 - lifetime,
 - coupling,
@@ -578,7 +578,7 @@ Some spread.
 
 Some coexist.
 
-Thus an abstract selection process appears:
+An abstract selection process can then appear:
 
 \[
 \boxed{
@@ -749,7 +749,7 @@ A more precise slogan is:
 
 \[
 \boxed{
-\text{complexity becomes a new simple unit for the next scale}.
+\text{a complex whole becomes one unit at the next scale}.
 }
 \]
 
@@ -1417,7 +1417,7 @@ Use controlled modes to switch or maintain geometry:
 
 \[
 M_{\rm drive}
-ightarrow G\rightarrow L^{\rm eff}.
+\rightarrow G\rightarrow L^{\rm eff}.
 \]
 
 ## Level D — self-propagating resonant organization
@@ -1572,13 +1572,13 @@ and identify at least one persistent configuration that is inaccessible or stron
 
 ## Experiment 6 — repeat the operation
 
-Demonstrate:
+Demonstrate both steps in the same system using the same source equation family:
 
 \[
-B_1\rightarrow R_1\rightarrow B_2
+R_0\rightarrow B_1\rightarrow R_1\rightarrow B_2\rightarrow R_2.
 \]
 
-using the same source equation family.
+Show that \(R_1\) changes the background and that \(B_2\) enables a distinct lasting structure \(R_2\) that was inaccessible or strongly suppressed in \(B_1\).
 
 This is the first serious test of recursive generation.
 

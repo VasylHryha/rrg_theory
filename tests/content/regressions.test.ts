@@ -93,7 +93,7 @@ test('the repaired mathematical source section keeps separate display equations'
   const entry = corpus.entries.get('DOC-MATH')!, display = sourceDisplay(entry.statement!, entry.adapter);
   const section = display.slice(display.indexOf('## 39.'), display.indexOf('## 40.'));
   const $ = load(renderEntrySync(corpus, { ...entry, statement: section, adapter: 'markdown/1' }));
-  assert.equal($('.katex-display').length, 4);
+  assert.equal($('.katex-display').length, 3);
 });
 test('the background companion displays its repaired arrows', () => {
   corpus ??= loadCanonicalCorpus();

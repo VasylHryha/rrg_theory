@@ -1371,3 +1371,17 @@ the generated list sits above. Reworded.
   resistance. Correct; now the main line of the energy text in review §10.
 - **Owner approved the short energy text** (review §10). The change-and-trigger and
   how-motion-starts texts are dropped. Closed: do not reopen or raise it again.
+
+### 32.3 v0.4.0 draft (25 Dec 2026)
+
+- **Owner:** check with the other agents; if there are no more issues, update it.
+- **Last check:** neither agent found a false statement in the 14 texts. The energy
+  line now reads "It needs a constant supply of energy to keep going only when
+  something resists."
+- **Done:** v0.4.0 was moved into this working tree and shown to the owner. The state before the move is saved in
+  `docs/evidence/v040-draft/project-before-move.patch` (local only).
+- **Checks:** source, content, page, edition-tool and code checks pass; the edition
+  build and output audit pass. 52 changed readings were signed off by an AI agent
+  for faithfulness to the sources, which is not a scientific review.
+- **Owner's go (25 Dec 2026):** "do it", in answer to: commit v0.4.0 with this log
+  and the publishing review, push to `main`, and publish to the live website.

@@ -1,0 +1,225 @@
+{
+  "schema": "unity-website-fidelity-decision/1",
+  "purpose": "website-source-fidelity/1",
+  "entryId": "DOC-EXAMPLE-CARBON-ARRANGEMENT",
+  "fingerprint": "04c1ba9b84e017e2803be9b84edfd79e73a60b1622b31c49a21494dccf05ec5f",
+  "reviewerKind": "agent",
+  "reviewedAt": "2026-12-25T15:09:19.738Z",
+  "outcome": "pending",
+  "scientificCertification": false,
+  "rationale": "Actual content/source/dependency delta or unavailable prior acceptance; awaiting reading. Changed content sources: research/RRG_CURRENT/04_recursive_background_generation.md, research/RRG_CURRENT/02_scientific_framework.md, research/RRG_CURRENT/01_world_explanation.md.",
+  "inputs": {
+    "fingerprint": "04c1ba9b84e017e2803be9b84edfd79e73a60b1622b31c49a21494dccf05ec5f",
+    "ownRead": {
+      "id": "DOC-EXAMPLE-CARBON-ARRANGEMENT",
+      "route": "/examples/carbon-arrangement/",
+      "title": "Same atoms, different arrangement",
+      "description": "Carbon shows why knowing the ingredients is only part of knowing what a whole will do.",
+      "revision": 9,
+      "kind": "example",
+      "lang": "en",
+      "audience": "general",
+      "researchEdition": "RRG v0.4.0 — plain wording and corrections, 2026-12-25",
+      "publicationState": "published",
+      "publishedAt": "2026-10-06",
+      "updatedAt": "2026-12-25",
+      "sourceRefs": [
+        "R-CURRENT-CORE",
+        "R-CURRENT-WORLD"
+      ],
+      "dependsOn": [
+        "DOC-CONCEPT-GEOMETRY",
+        "DOC-CORE",
+        "DOC-EXAMPLE-STAR",
+        "DOC-GLOSSARY",
+        "DOC-WORLD",
+        "UT-D07"
+      ],
+      "related": [
+        "DOC-EXAMPLE-MOLECULE",
+        "DOC-EXAMPLE-FIRST-STRUCTURES"
+      ],
+      "bibRefs": [
+        "BIB-0093"
+      ],
+      "contentOrigin": "authored",
+      "sourceBinding": null,
+      "statement": null,
+      "plainLanguage": "",
+      "scope": "Source-mapped illustration of variation through arrangement, with supplementary diamond–graphite background and no quantitative RRG prediction.",
+      "evidenceState": "not-applicable",
+      "body": "## What happens\n\nDiamond and graphite are both pure carbon, but their atoms are arranged differently. In diamond, each atom bonds to four neighbours in a rigid three-dimensional network, so it is very hard. In graphite, the atoms form layers, so it is soft and slippery and conducts electricity. [OpenStax explains the contrast](/references/#BIB-0093).\n\nThe same distinction matters for molecules. Keep the kinds and numbers of atoms the same, but change which atoms connect or how they sit in three-dimensional space. The resulting molecules can behave differently.\n\nAn inventory tells us what is present. The connections and arrangement tell us how those ingredients form this particular whole.\n\n## How RRG reads it\n\nRRG calls these relationships [geometry](/glossary/#geometry-shape). The word includes how parts connect and constrain one another, beyond the visible outline. A different arrangement changes which patterns of activity the whole can support. RRG calls this organized activity and response its [mode structure](/glossary/#mode).\n\n**Geometry** concerns the arrangement; **Resonant** concerns the activity it supports. In RRG’s reading, the identity of a whole depends on its components, their relationships and their activity together. The parts remain active inside the whole.\n\n## What you can see here\n\nThe main lesson is **variation**: the same lower pieces can participate in different higher wholes. Reusing the ingredients does not require repeating the arrangement or the behaviour. The [core’s variation definition](/claims/UT-D07/) makes room for those differences without adding another rule.\n\nThis shows the [building-block](/glossary/#building-block) role. Atoms participate in a larger organization, and the relationships between them matter to what that organization becomes. The **Recursive** question then follows: which of those wholes can remain intact and participate in something larger?\n\nChanging the surroundings is a separate role. This example follows arrangement within a whole; it does not by itself show that the whole creates conditions for another one to form.\n\n## Where the interpretation stops\n\nThis is RRG’s organizational reading of a chemical distinction. Predicting a particular material’s properties still needs its actual arrangement, interactions and conditions. The diamond–graphite contrast illustrates the source’s general point; it is not a quantitative RRG prediction.\n\n## Evidence and sources\n\nThe [world explanation’s arrangement section](/documents/world-explanation/#5-the-same-lower-pieces-can-create-different-higher-objects) supplies this example. [Geometry and modes](/concepts/geometry-and-modes/) explains the terms.\n\nNext on the ladder, [a star changes the conditions for new reactions](/examples/star/).\n\nQuestions or ideas? [Contact the author](/contact/).\n",
+      "sourceMapping": "01 §5: carbon atoms forming different materials through arrangement, and molecular composition versus connectivity/3D arrangement and behaviour; §§1, 4: full activity, collective organization and internally active parts; §7.1: separate building-block and environmental roles. Unchanged core §§1–3, 5–6: relational geometry, modes, higher-level formation and variation. BIB-0093 supplies the supplementary diamond–graphite comparison: pure carbon, diamond’s four-neighbour three-dimensional network and hardness, and graphite’s layers, softness, slipperiness and electrical conduction. No named molecule, quantitative property or additional chemical mechanism is asserted; this background does not establish universal RRG.",
+      "adapter": "markdown/1",
+      "assumptions": [],
+      "testRefs": [],
+      "evidenceRefs": [],
+      "limits": "",
+      "rightsRef": "RIGHTS-RESEARCH-FIRST-EDITION-2033"
+    },
+    "materialUpdatedAt": "2026-12-25",
+    "dependencies": [
+      {
+        "entryId": "DOC-BACKGROUND",
+        "semanticDigest": "e514f9eedf7f72ccc656b8586a7757a934b73ed89560ef32636e719034036076"
+      },
+      {
+        "entryId": "DOC-CONCEPT-GEOMETRY",
+        "semanticDigest": "58394fde4b6b6fb93b60eb2ce438291bd2303a6b386a83d04f67f0ca48d7fa51"
+      },
+      {
+        "entryId": "DOC-CORE",
+        "semanticDigest": "5cb1c9ec61d131ed2579e14a2e48199d453eb2b29e8e849edb012406d82152ad"
+      },
+      {
+        "entryId": "DOC-EXAMPLE-CELL",
+        "semanticDigest": "fec0bc2dfc93ad92f356cbfb93c8aaea80c8fb40a4cc48fa694bcfeef589f884"
+      },
+      {
+        "entryId": "DOC-EXAMPLE-LIFE",
+        "semanticDigest": "bb40db2bea1b59ce6d5ed3265be10cd6879aa08548e20946ace6b8056db4b19e"
+      },
+      {
+        "entryId": "DOC-EXAMPLE-STAR",
+        "semanticDigest": "cf6964bf041881fefaaaf3d5a542c6e5e2c1ec9ab46214b6d04a282d14e2d15a"
+      },
+      {
+        "entryId": "DOC-EXAMPLE-STRING",
+        "semanticDigest": "6683e6a82cc7f120b38bdb496ec37291691efb5ea60a8741082a07226df2c961"
+      },
+      {
+        "entryId": "DOC-GLOSSARY",
+        "semanticDigest": "f411d9641fd51e644988c9fbddf3ab1c50d1be2dc8a39ea61bb8e527703cf2c9"
+      },
+      {
+        "entryId": "DOC-SOURCE-LINKS",
+        "semanticDigest": "7cd4d7906c25b80322f3c806bdb60df3536bacdd8140214593e042729db09ad3"
+      },
+      {
+        "entryId": "DOC-WORLD",
+        "semanticDigest": "914059ea5b030dc20967beca718d26d9cc6ff32ce861da2807db387bfdebb75d"
+      },
+      {
+        "entryId": "UT-C01",
+        "semanticDigest": "49591274912dc03c5b3fc6693a3bc2306df69767d7eae9ddd850cf3b17f8bf8b"
+      },
+      {
+        "entryId": "UT-C02",
+        "semanticDigest": "e44a0969dd3ce8581c41c86c522f0ec2c99b01101efc280755414402bceb4c23"
+      },
+      {
+        "entryId": "UT-D01",
+        "semanticDigest": "4cfe6bee48e2eac4a5e54a004723ce3435adf0bcae8e77c1b3749a96747ace7a"
+      },
+      {
+        "entryId": "UT-D02",
+        "semanticDigest": "8236cf9744f8b13dc433303cf0069c43b349ce2235eee2aa3c6f2aa802e0ee59"
+      },
+      {
+        "entryId": "UT-D03",
+        "semanticDigest": "3b04daaf67db74459e41db8071fa6323e6412667cb115b80f5e4682a3cdccf7e"
+      },
+      {
+        "entryId": "UT-D04",
+        "semanticDigest": "3b8f099a357072d1f468690a2e6a6365d4438b53e4a0ee2f894cd3e7a0367d9a"
+      },
+      {
+        "entryId": "UT-D05",
+        "semanticDigest": "de9a90e3d7480ad176ed930bb6f770600604242dd8bf7474764b941d687b61cb"
+      },
+      {
+        "entryId": "UT-D06",
+        "semanticDigest": "9617693c16896bdbf85e5153a008810a2b1332f63b4fafb0d2d5fe6a75f61cf5"
+      },
+      {
+        "entryId": "UT-D07",
+        "semanticDigest": "f194cc2b0ceda06f63041dd6cf14e2516d8804e6bf20dd3dfba6792ab5299f23"
+      },
+      {
+        "entryId": "UT-D08",
+        "semanticDigest": "3e14574482dc3770f1e2252f3a1cd00d965eb50a06de0870ff4f723c0721d900"
+      },
+      {
+        "entryId": "UT-D09",
+        "semanticDigest": "5dfc6c4f3f743a31c693e58b90360ffe9519142f512955bc840c85d912788549"
+      }
+    ],
+    "sourceReads": [
+      {
+        "sourceKey": "R-AUDIT-SOURCES",
+        "path": "research/history/v0.2-audit/SOURCES.md",
+        "sha256": "f9b6fc00e62f2e76d92a77f51849d126ddc37fa8f0e3c4781dd36e03e2e7c7dc"
+      },
+      {
+        "sourceKey": "R-CURRENT-BACKGROUND",
+        "path": "research/RRG_CURRENT/04_recursive_background_generation.md",
+        "sha256": "6d38f5f54fb5df931775eb1e8062dae2d8e75dd4c5d19d9e752d38fb1d35b7d5"
+      },
+      {
+        "sourceKey": "R-CURRENT-CATALOGUE",
+        "path": "research/RRG_CURRENT/06_evidence_catalog.md",
+        "sha256": "1306d8e0f86c3c25a09037dadbde0f140f9df30199b89e684f9bc71a6c96a5dc"
+      },
+      {
+        "sourceKey": "R-CURRENT-CLAIMS",
+        "path": "research/RRG_CURRENT/08_claim_coverage.md",
+        "sha256": "2572f91aedc372b15881d34835ddd46de485baf496aa5539532f6e9daec44861"
+      },
+      {
+        "sourceKey": "R-CURRENT-CONTROL",
+        "path": "research/RRG_CURRENT/05_CHANGE_CONTROL.md",
+        "sha256": "b6a23af03483a25052b01308ea07c04d7be474575c52aeda942c2847d00cbb7a"
+      },
+      {
+        "sourceKey": "R-CURRENT-CORE",
+        "path": "research/RRG_CURRENT/00_LOCKED_CORE.md",
+        "sha256": "b6d3e7c75285889afe94cabf083ba5fb80f401c656613ba6a80d2f0149b655e1"
+      },
+      {
+        "sourceKey": "R-CURRENT-ILLUSTRATIONS",
+        "path": "research/RRG_CURRENT/05_mathematical_source_model.md",
+        "sha256": "659e8640c91cb21815f32c45fb6cef9ddda302205cf20027607303721ee9bfab"
+      },
+      {
+        "sourceKey": "R-CURRENT-REGISTER",
+        "path": "research/RRG_CURRENT/sources.json",
+        "sha256": "ecb705c8c3d57af1ebdfd76b38ccb8d36916a2f40e63c852463dc63e21b5f7f4"
+      },
+      {
+        "sourceKey": "R-CURRENT-SCIENCE",
+        "path": "research/RRG_CURRENT/02_scientific_framework.md",
+        "sha256": "c696745648aab5a7393d70f307f94b63b193dac6b355224ee0bc9c61f4459a37"
+      },
+      {
+        "sourceKey": "R-CURRENT-WORLD",
+        "path": "research/RRG_CURRENT/01_world_explanation.md",
+        "sha256": "1dca3d0c998351db2fecbdf7f285f20b70c8e3fe9be791898f15607611163c46"
+      },
+      {
+        "sourceKey": "R-HISTORY-REPO-ADDITIONAL",
+        "path": "research/history/repository-current-2026-10-01/08_ADDITIONAL_PRIMARY_EVIDENCE.md",
+        "sha256": "fb321094813ee82880537b5671ae242a7bd97b2638af5d2cb406d3ca9db67fa6"
+      },
+      {
+        "sourceKey": "R-HISTORY-REPO-INTERACTIONS",
+        "path": "research/history/repository-current-2026-10-01/07_EMERGENT_INTERACTION_EVIDENCE.md",
+        "sha256": "92c24d25ac234cd15e36902b81c389502af8080ac240d21171108eb93b4a7670"
+      }
+    ],
+    "renderedBodies": [
+      {
+        "base": "/",
+        "sha256": "d589a1172581777c02968351b1d0d7c14c37dfd09f2fcd133357e4504ff97189",
+        "plainLanguageSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sourceProjectionSha256": null
+      },
+      {
+        "base": "/unity-theory/",
+        "sha256": "fc103ca5a8cdaa2bbea9ffe0b49201f28cac793d86af0e03c00a7f2b111d64c4",
+        "plainLanguageSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sourceProjectionSha256": null
+      }
+    ]
+  },
+  "checks": {}
+}

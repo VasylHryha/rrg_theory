@@ -1,0 +1,283 @@
+{
+  "schema": "unity-website-fidelity-decision/1",
+  "purpose": "website-source-fidelity/1",
+  "entryId": "DOC-CONCEPT-INTERACTIONS",
+  "fingerprint": "8a6d341e7a84e22d197d0b67ee2fd105b7dcff0324e69ba8000fbd8099101a92",
+  "reviewerKind": "agent",
+  "reviewedAt": "2026-12-25T15:25:25.336Z",
+  "outcome": "accepted",
+  "scientificCertification": false,
+  "rationale": "Explicit reviewed-content decision by Claude Opus 5.6 (AI agent): AI agent comparison of the changes since v0.3.3, not a human or scientific review. Read the changed text of the website pages, technical readings and sources 01, 02, 03, 04, README, manifest and authority. Unchanged text was not reread. Edition-label changes in the evidence and source-link tables and version-only metadata were compared by script. Locked core and 01 section 1.1 unchanged.",
+  "inputs": {
+    "fingerprint": "8a6d341e7a84e22d197d0b67ee2fd105b7dcff0324e69ba8000fbd8099101a92",
+    "ownRead": {
+      "id": "DOC-CONCEPT-INTERACTIONS",
+      "route": "/concepts/effective-interactions/",
+      "title": "When organization changes interactions",
+      "description": "Supplied light can mediate particle interactions; RRG asks how organization changes what can fit and last.",
+      "revision": 17,
+      "kind": "concept",
+      "lang": "en",
+      "audience": "general",
+      "researchEdition": "RRG v0.4.0 — plain wording and corrections, 2026-12-25",
+      "publicationState": "published",
+      "publishedAt": "2026-10-05",
+      "updatedAt": "2026-12-25",
+      "sourceRefs": [
+        "R-CURRENT-CORE",
+        "R-CURRENT-BACKGROUND",
+        "R-CURRENT-CATALOGUE",
+        "R-CURRENT-CLAIMS",
+        "R-CURRENT-WORLD",
+        "R-CURRENT-SCIENCE"
+      ],
+      "dependsOn": [
+        "DOC-CLAIM-COVERAGE",
+        "DOC-GLOSSARY",
+        "DOC-WORLD",
+        "UT-C01",
+        "UT-E118",
+        "UT-E119"
+      ],
+      "related": [
+        "DOC-CONCEPT-BACKGROUND"
+      ],
+      "bibRefs": [],
+      "contentOrigin": "authored",
+      "sourceBinding": null,
+      "statement": null,
+      "plainLanguage": "",
+      "scope": "Deeper explanation of source-reported interaction evidence and the conditional higher-organization extension.",
+      "evidenceState": "not-applicable",
+      "body": "## Light changes how particles interact\n\n**Known science:** Tiny spheres, called microspheres, in a supplied optical field can interact through the light and form bound arrangements. The particles, light and medium all matter. Their arrangement can affect the field-mediated interaction, so the explanation needs more than an inventory of particles.\n\nAn **effective interaction** is the interaction relevant to this collective setting. It describes how the parts affect one another under those conditions. Changing that setting can change their collective behaviour without replacing the fundamental laws.\n\n## What the reported cases show\n\nTwo existing cases make the distinction concrete:\n\n- [Optical binding](/claims/UT-E118/): illuminated microspheres show light-mediated interactions and bound arrangements, with light, particles and medium supplied.\n- [Random-light interactions](/claims/UT-E119/): an artificially generated random optical field produces measured attraction between small spheres. Random here does not mean ideal broadband white noise; the experiment does not create the spheres.\n\nThe [catalogue](/evidence/catalogue/) retains each result’s supplied conditions, type and inspection limits. These are local component connections, rather than a complete autonomous sequence of new levels.\n\n## Forces, fit and resonance\n\n**Known science:** Forces can overpower each other. A small magnet lifts a paperclip against the pull of the whole Earth. But squeeze enough mass into a small enough space and gravity wins: it collapses into a black hole, and nothing we know can stop the collapse. The strong force holds nuclei together. Electromagnetism holds atoms and molecules together. Gravity gathers planets, stars and galaxies. The weak force changes particles, such as a neutron into a proton.\n\n**RRG's idea:** Resonance decides which arrangements fit and last. Here “decides” means physical compatibility. Inner and outer resonance can be two views of one thing. When two atoms fit together, that fit is outer for each atom, and inner for the molecule they make. [Read about forces and fit](/documents/world-explanation/#61-forces-gather-and-hold-resonance-decides-what-fits-and-lasts).\n\n**Speculation:** All four forces may be forms of one deeper resonance.\n\n## From changed conditions to further organization\n\n**RRG's idea:** An existing organization may create [changed surroundings](/glossary/#changed-surroundings), allowing interactions that help a next organization last. In technical shorthand:\n\n$$\nR_n=(G_n,M_n)\\;\\rightarrow\\;\\mathcal I^{\\rm eff}_{n+1}\\;\\rightarrow\\;R_{n+1}.\n$$\n\n$R$ is a [resonator](/glossary/#resonator), $G$ its [geometry](/glossary/#geometry-shape), $M$ its [mode structure](/glossary/#mode), and $\\mathcal I^{\\rm eff}$ the relevant effective interaction. The arrows express a conditional proposal. Changing how we describe a system does not change its physical surroundings. [Read the background explanation](/framework/recursive-background/).\n\n## Where the interpretation stops\n\n[Framework §19](/framework/#19-a-better-formulation-of-the-force-is-already-there-waiting) asks when an interaction that is already possible becomes important. [Section 25](/framework/#25-emergenteffective-interactions-from-lower-level-organization) shows how the arrangement of matter can enable an effective interaction. Neither explains [how the fundamental forces arose](/documents/world-explanation/#73-new-levels-bring-new-ways-to-interact).\n\nThe [claims discussion](/research-status/claims/) retains force unification, recursive construction, cosmology, life and AI as open claims or analogies. Controlled effective behaviour establishes its tested setting. The website reports the existing sources; it has not performed these experiments or a new paper audit.\n",
+      "sourceMapping": "01 §§6.1–7.3: established forces versus proposed resonance-fit, inner/outer resonance, changed surroundings and effective interactions versus speculative force origin; §§15–15.1: limits and reachable tests. 02 §§19, 25: latent channels and effective interactions. Current catalogue E18/E19 retains supplied optical-field conditions, reported arrangements/attraction and component scope; 04 §§4, 11, 15, 29 and 08 H24–H26/O9 retains conditional background/interaction relation. Unchanged core §§10–11 extensions, not force derivation or replacement of physical laws.",
+      "adapter": "markdown/1",
+      "assumptions": [],
+      "testRefs": [],
+      "evidenceRefs": [],
+      "limits": "",
+      "rightsRef": "RIGHTS-RESEARCH-FIRST-EDITION-2033"
+    },
+    "materialUpdatedAt": "2026-12-25",
+    "dependencies": [
+      {
+        "entryId": "DOC-BACKGROUND",
+        "semanticDigest": "e514f9eedf7f72ccc656b8586a7757a934b73ed89560ef32636e719034036076"
+      },
+      {
+        "entryId": "DOC-CLAIM-COVERAGE",
+        "semanticDigest": "6ebc63d33330be10cd2df35231c795ca5501bc750031cfe218fe473900b1528d"
+      },
+      {
+        "entryId": "DOC-CONTROL",
+        "semanticDigest": "7b05d78459961a9572e8b72a75ee6928791d29a60b0c819c007d408c761d9b34"
+      },
+      {
+        "entryId": "DOC-CORE",
+        "semanticDigest": "5cb1c9ec61d131ed2579e14a2e48199d453eb2b29e8e849edb012406d82152ad"
+      },
+      {
+        "entryId": "DOC-FOUNDATION-ERRATA",
+        "semanticDigest": "a54906c03403720cf9c1d22fa811ba18a4ee41059e6fa293d77905545155606a"
+      },
+      {
+        "entryId": "DOC-GLOSSARY",
+        "semanticDigest": "f411d9641fd51e644988c9fbddf3ab1c50d1be2dc8a39ea61bb8e527703cf2c9"
+      },
+      {
+        "entryId": "DOC-ILLUSTRATIONS",
+        "semanticDigest": "a485b911776644ddf82e099dea02b06eeb380300ef02888a05a11f175af9e247"
+      },
+      {
+        "entryId": "DOC-MATH",
+        "semanticDigest": "337d795696792ab881e1aae658b40bcf40e37e0c6335f1368ec308e40e9983d5"
+      },
+      {
+        "entryId": "DOC-WORLD",
+        "semanticDigest": "914059ea5b030dc20967beca718d26d9cc6ff32ce861da2807db387bfdebb75d"
+      },
+      {
+        "entryId": "UT-C01",
+        "semanticDigest": "49591274912dc03c5b3fc6693a3bc2306df69767d7eae9ddd850cf3b17f8bf8b"
+      },
+      {
+        "entryId": "UT-D01",
+        "semanticDigest": "4cfe6bee48e2eac4a5e54a004723ce3435adf0bcae8e77c1b3749a96747ace7a"
+      },
+      {
+        "entryId": "UT-D02",
+        "semanticDigest": "8236cf9744f8b13dc433303cf0069c43b349ce2235eee2aa3c6f2aa802e0ee59"
+      },
+      {
+        "entryId": "UT-D03",
+        "semanticDigest": "3b04daaf67db74459e41db8071fa6323e6412667cb115b80f5e4682a3cdccf7e"
+      },
+      {
+        "entryId": "UT-D05",
+        "semanticDigest": "de9a90e3d7480ad176ed930bb6f770600604242dd8bf7474764b941d687b61cb"
+      },
+      {
+        "entryId": "UT-D06",
+        "semanticDigest": "9617693c16896bdbf85e5153a008810a2b1332f63b4fafb0d2d5fe6a75f61cf5"
+      },
+      {
+        "entryId": "UT-E113",
+        "semanticDigest": "69440fa9fcea968de5ade98edcc2142f66fe0b83f876cbc0dbf5764ede307a3b"
+      },
+      {
+        "entryId": "UT-E115",
+        "semanticDigest": "d0d647332eda2b23c157c6bd287d1931e565d45d737cbb3a86e0ebb5a2e2daca"
+      },
+      {
+        "entryId": "UT-E118",
+        "semanticDigest": "13a533b3f8b40dc5236273f80f80d27481af02f7c9a86878ae639ebd48a2f3c3"
+      },
+      {
+        "entryId": "UT-E119",
+        "semanticDigest": "d35cd71058fc0bed10613b63afc21214c77aabb5769b3fab175f18039c02b038"
+      },
+      {
+        "entryId": "UT-E120",
+        "semanticDigest": "c4e0bc3abe12ba3d2fa1f4032d7f276fbf5238de4c7d49339306aad93d94c64d"
+      },
+      {
+        "entryId": "UT-O101",
+        "semanticDigest": "290dce9b92854024a4554fb4873f4e6add0e941edb57959dea0d6ca6f087a1ca"
+      },
+      {
+        "entryId": "UT-O102",
+        "semanticDigest": "deecc63e309b8ba46d0be6ec7fe45805edfa8f61c9540b29dbf602c8eb9c5fd9"
+      },
+      {
+        "entryId": "UT-O103",
+        "semanticDigest": "786c83d636b03e1b9ed119b1190ecda620106f6a2978a4c98a75d89c412154ea"
+      },
+      {
+        "entryId": "UT-O104",
+        "semanticDigest": "178ee67b453b0021d08cd1d7b9596ca5f1d24589094c25fdf41d7df26c6f2c13"
+      },
+      {
+        "entryId": "UT-O105",
+        "semanticDigest": "9d1e75b305f04c68eaa94a3178bc2d48a84749549dbdd3479bb22f4948323034"
+      },
+      {
+        "entryId": "UT-O106",
+        "semanticDigest": "ceb3e479bfcb2dd954004689b770e6435ec93932f61f244c2a5275bc726f1ca5"
+      },
+      {
+        "entryId": "UT-O107",
+        "semanticDigest": "638495c0647c81e05d4b4176ba4cca7d27eaf54a95c9cd4c467eb841d7da06fb"
+      },
+      {
+        "entryId": "UT-O108",
+        "semanticDigest": "651d7d250bd026083087cdc2430e71c48048fd35bf3bc4f7b2ddfe54ad1473f1"
+      }
+    ],
+    "sourceReads": [
+      {
+        "sourceKey": "R-CURRENT-BACKGROUND",
+        "path": "research/RRG_CURRENT/04_recursive_background_generation.md",
+        "sha256": "6d38f5f54fb5df931775eb1e8062dae2d8e75dd4c5d19d9e752d38fb1d35b7d5"
+      },
+      {
+        "sourceKey": "R-CURRENT-CATALOGUE",
+        "path": "research/RRG_CURRENT/06_evidence_catalog.md",
+        "sha256": "1306d8e0f86c3c25a09037dadbde0f140f9df30199b89e684f9bc71a6c96a5dc"
+      },
+      {
+        "sourceKey": "R-CURRENT-CHECKS-VERIFICATION-RESULTS-JSON",
+        "path": "research/RRG_CURRENT/checks/verification_results.json",
+        "sha256": "5586ec3ebf23e4df60afff048f1714c086ae36329f167af2ada69a4634d68133"
+      },
+      {
+        "sourceKey": "R-CURRENT-CHECKS-VERIFY-SMALL-RESULTS-PY",
+        "path": "research/RRG_CURRENT/checks/verify_small_results.py",
+        "sha256": "45b0ff7be762f2dc0ce66dd3acde6341d62e12df21f1325ed5b8b6014f8e6248"
+      },
+      {
+        "sourceKey": "R-CURRENT-CLAIMS",
+        "path": "research/RRG_CURRENT/08_claim_coverage.md",
+        "sha256": "2572f91aedc372b15881d34835ddd46de485baf496aa5539532f6e9daec44861"
+      },
+      {
+        "sourceKey": "R-CURRENT-CONTROL",
+        "path": "research/RRG_CURRENT/05_CHANGE_CONTROL.md",
+        "sha256": "b6a23af03483a25052b01308ea07c04d7be474575c52aeda942c2847d00cbb7a"
+      },
+      {
+        "sourceKey": "R-CURRENT-CORE",
+        "path": "research/RRG_CURRENT/00_LOCKED_CORE.md",
+        "sha256": "b6d3e7c75285889afe94cabf083ba5fb80f401c656613ba6a80d2f0149b655e1"
+      },
+      {
+        "sourceKey": "R-CURRENT-FOUNDATIONS-01-WORLD-EXPLANATION-MD",
+        "path": "research/RRG_CURRENT/foundations/01_world_explanation.md",
+        "sha256": "a3c4f376d4a81bf8fc158d3c786c92e5c88b454aeead88173c4139420f4bbddb"
+      },
+      {
+        "sourceKey": "R-CURRENT-FOUNDATIONS-02-SCIENTIFIC-FRAMEWORK-MD",
+        "path": "research/RRG_CURRENT/foundations/02_scientific_framework.md",
+        "sha256": "269b6e4bd7c76e15f19f4c0ff752276ba2a1de76e0b84294516d2d3ef8c998c5"
+      },
+      {
+        "sourceKey": "R-CURRENT-FOUNDATIONS-03-MATHEMATICAL-CORE-MD",
+        "path": "research/RRG_CURRENT/foundations/03_mathematical_core.md",
+        "sha256": "57d1aaa129d7edb780b83886b8b8ede40f7b30cf77a2d6b1f400c651ad1f92e4"
+      },
+      {
+        "sourceKey": "R-CURRENT-FOUNDATIONS-ERRATA-MD",
+        "path": "research/RRG_CURRENT/foundations/ERRATA.md",
+        "sha256": "d01091bbc9fec01e1cb7ad16763b344849747b27b32b6e378d5f04d02e65b58f"
+      },
+      {
+        "sourceKey": "R-CURRENT-ILLUSTRATIONS",
+        "path": "research/RRG_CURRENT/05_mathematical_source_model.md",
+        "sha256": "659e8640c91cb21815f32c45fb6cef9ddda302205cf20027607303721ee9bfab"
+      },
+      {
+        "sourceKey": "R-CURRENT-MATH",
+        "path": "research/RRG_CURRENT/03_mathematical_core.md",
+        "sha256": "7f227e0a0e25eb5121dc027798e4f071f64ce9283db5c21386583964e6a2c9c8"
+      },
+      {
+        "sourceKey": "R-CURRENT-REGISTER",
+        "path": "research/RRG_CURRENT/sources.json",
+        "sha256": "ecb705c8c3d57af1ebdfd76b38ccb8d36916a2f40e63c852463dc63e21b5f7f4"
+      },
+      {
+        "sourceKey": "R-CURRENT-SCIENCE",
+        "path": "research/RRG_CURRENT/02_scientific_framework.md",
+        "sha256": "c696745648aab5a7393d70f307f94b63b193dac6b355224ee0bc9c61f4459a37"
+      },
+      {
+        "sourceKey": "R-CURRENT-WORLD",
+        "path": "research/RRG_CURRENT/01_world_explanation.md",
+        "sha256": "1dca3d0c998351db2fecbdf7f285f20b70c8e3fe9be791898f15607611163c46"
+      }
+    ],
+    "renderedBodies": [
+      {
+        "base": "/",
+        "sha256": "706dc45d5cadf2f6e02acdfe49edefae1b7d027937b632677fdf9346211ae525",
+        "plainLanguageSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sourceProjectionSha256": null
+      },
+      {
+        "base": "/unity-theory/",
+        "sha256": "2f25d2eb2b31e5ac8b70b62d89301f04b822a0ee1620da823b5a8adfbd5cf077",
+        "plainLanguageSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sourceProjectionSha256": null
+      }
+    ]
+  },
+  "checks": {
+    "terminology": "terminology: Explicit reviewed-content decision by Claude Opus 5.6 (AI agent): AI agent comparison of the changes since v0.3.3, not a human or scientific review. Read the changed text of the website pages, technical readings and sources 01, 02, 03, 04, README, manifest and authority. Unchanged text was not reread. Edition-label changes in the evidence and source-link tables and version-only metadata were compared by script. Locked core and 01 section 1.1 unchanged.",
+    "meaning": "meaning: Explicit reviewed-content decision by Claude Opus 5.6 (AI agent): AI agent comparison of the changes since v0.3.3, not a human or scientific review. Read the changed text of the website pages, technical readings and sources 01, 02, 03, 04, README, manifest and authority. Unchanged text was not reread. Edition-label changes in the evidence and source-link tables and version-only metadata were compared by script. Locked core and 01 section 1.1 unchanged.",
+    "assumptions": "assumptions: Explicit reviewed-content decision by Claude Opus 5.6 (AI agent): AI agent comparison of the changes since v0.3.3, not a human or scientific review. Read the changed text of the website pages, technical readings and sources 01, 02, 03, 04, README, manifest and authority. Unchanged text was not reread. Edition-label changes in the evidence and source-link tables and version-only metadata were compared by script. Locked core and 01 section 1.1 unchanged.",
+    "hypotheses": "hypotheses: Explicit reviewed-content decision by Claude Opus 5.6 (AI agent): AI agent comparison of the changes since v0.3.3, not a human or scientific review. Read the changed text of the website pages, technical readings and sources 01, 02, 03, 04, README, manifest and authority. Unchanged text was not reread. Edition-label changes in the evidence and source-link tables and version-only metadata were compared by script. Locked core and 01 section 1.1 unchanged.",
+    "evidenceDescriptions": "evidenceDescriptions: Explicit reviewed-content decision by Claude Opus 5.6 (AI agent): AI agent comparison of the changes since v0.3.3, not a human or scientific review. Read the changed text of the website pages, technical readings and sources 01, 02, 03, 04, README, manifest and authority. Unchanged text was not reread. Edition-label changes in the evidence and source-link tables and version-only metadata were compared by script. Locked core and 01 section 1.1 unchanged.",
+    "openQuestions": "openQuestions: Explicit reviewed-content decision by Claude Opus 5.6 (AI agent): AI agent comparison of the changes since v0.3.3, not a human or scientific review. Read the changed text of the website pages, technical readings and sources 01, 02, 03, 04, README, manifest and authority. Unchanged text was not reread. Edition-label changes in the evidence and source-link tables and version-only metadata were compared by script. Locked core and 01 section 1.1 unchanged.",
+    "attribution": "attribution: Explicit reviewed-content decision by Claude Opus 5.6 (AI agent): AI agent comparison of the changes since v0.3.3, not a human or scientific review. Read the changed text of the website pages, technical readings and sources 01, 02, 03, 04, README, manifest and authority. Unchanged text was not reread. Edition-label changes in the evidence and source-link tables and version-only metadata were compared by script. Locked core and 01 section 1.1 unchanged.",
+    "sourceMappings": "sourceMappings: Explicit reviewed-content decision by Claude Opus 5.6 (AI agent): AI agent comparison of the changes since v0.3.3, not a human or scientific review. Read the changed text of the website pages, technical readings and sources 01, 02, 03, 04, README, manifest and authority. Unchanged text was not reread. Edition-label changes in the evidence and source-link tables and version-only metadata were compared by script. Locked core and 01 section 1.1 unchanged."
+  }
+}

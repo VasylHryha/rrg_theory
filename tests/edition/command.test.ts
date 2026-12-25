@@ -78,7 +78,7 @@ test('edition preserves HEAD, stops for content review, resumes and audits one t
   assert.ok(final.checks.every((c: any) => c.exitCode === 0));
   assert.equal(sha256(readFileSync(join(scratch, run.prior, source))), sha256(oldRaw));
   const fresh = readFileSync(join(scratch, source), 'utf8');
-  assert.match(fresh, /^# RRG v0\.3\.4/);
+  assert.match(fresh, /^# RRG v99\.0\.0/);
   assert.match(fresh, /\*\*automation trial edition ·/);
   assert.equal(spawnSync('git',['rev-parse','HEAD'],{cwd:scratch,encoding:'utf8'}).stdout.trim(), head);
   const release = JSON.parse(readFileSync(join(scratch, 'research/publication/release.json'), 'utf8'));

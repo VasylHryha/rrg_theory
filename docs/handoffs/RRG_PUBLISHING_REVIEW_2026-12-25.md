@@ -3,7 +3,8 @@
 Reviewed: the v0.3.4 package, all 26 authored website pages (the generated source-link list was only skimmed), all current
 sources, and the live site. Three independent reads: Claude, Astra xhigh, Neon
 xhigh. Full outside reviews (local only, not in git):
-`docs/evidence/review-2026-12-25/`. **Nothing in the site or sources was changed.**
+`docs/evidence/review-2026-12-25/`. **Nothing in the site or sources was
+changed during this review.** RRG v0.4.0 was built from it afterwards.
 
 ## 1. Verdict
 
@@ -197,7 +198,7 @@ time. **Awaiting the owner's yes.**
 - Forces: "All four forces may be forms of one deeper resonance."
 - Pairs: "RRG starts from a pair: shape and activity, each shaping and supporting the other. Physics has deep pairs too: electricity and magnetism, space and time, matter and the shape of spacetime. Could one principle explain them all? Nobody knows yet."
 
-**Energy text, approved by the owner on 25 December 2026:** "Everything moves, and nothing moves without energy: vibrating, rotating, resonating. It needs constant energy only when something resists. Every resonator lasts for a time. Some hold on their own for billions of years; others last only while energy keeps flowing through them."
+**Energy text, approved by the owner on 25 December 2026:** "Everything moves, and nothing moves without energy: vibrating, rotating, resonating. It needs a constant supply of energy to keep going only when something resists. Every resonator lasts for a time. Some hold on their own for billions of years; others last only while energy keeps flowing through them."
 
 ## 11. What RRG must prove, in order
 

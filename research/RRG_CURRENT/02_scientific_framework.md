@@ -1,4 +1,4 @@
-# RRG v0.3.1 — Scientific Framework
+# RRG v0.4.0 — Scientific Framework
 
 > **NON-NORMATIVE:** This document tests and extends the locked core in `00_LOCKED_CORE.md`. If wording here conflicts with the locked core, the locked core wins.
 
@@ -693,7 +693,7 @@ Simon, H. A. "The Architecture of Complexity." *Proceedings of the American Phil
 
 **Shared ground:** organization that helps maintain itself and can enable further organization. **Proposed difference:** RRG proposes a similar abstract cycle outside chemistry too, with resonance-fit rather than catalytic closure as its general compatibility rule. It does not claim that every resonator is an autocatalytic set or that chemical reproduction proves a universal physical mechanism.
 
-Existing references: Hordijk, Hein & Steel, "Autocatalytic Sets and the Origin of Life", *Entropy* 12, 1733–1742 (2010), [doi:10.3390/e12071733](https://doi.org/10.3390/e12071733); Hordijk, Steel & Kauffman-related review, "Autocatalytic Networks at the Basis of Life’s Origin and Organization", *Life* 8, 62 (2018), [doi:10.3390/life8040062](https://doi.org/10.3390/life8040062). These are the existing related-work references, not new experiments.
+Existing references: Hordijk, Hein & Steel, "Autocatalytic Sets and the Origin of Life", *Entropy* 12, 1733–1742 (2010), [doi:10.3390/e12071733](https://doi.org/10.3390/e12071733); Wim Hordijk and Mike Steel, "Autocatalytic Networks at the Basis of Life’s Origin and Organization", *Life* 8, 62 (2018), [doi:10.3390/life8040062](https://doi.org/10.3390/life8040062). These are the existing related-work references, not new experiments.
 
 ### Major transitions in evolution
 
@@ -748,7 +748,7 @@ Sharma, A. et al. "Assembly theory explains and quantifies selection and evoluti
 9. Hordijk, Hein & Steel, **“Autocatalytic Sets and the Origin of Life”**, *Entropy* 12, 1733–1742 (2010).  
    https://doi.org/10.3390/e12071733
 
-10. Hordijk, Steel & Kauffman-related review, **“Autocatalytic Networks at the Basis of Life’s Origin and Organization”**, *Life* 8, 62 (2018).  
+10. Wim Hordijk and Mike Steel, **“Autocatalytic Networks at the Basis of Life’s Origin and Organization”**, *Life* 8, 62 (2018).
     https://doi.org/10.3390/life8040062
 
 These works support pieces of the framework. None is evidence that the full RRG unification is already true.
@@ -766,8 +766,8 @@ A defensible simplified ladder is:
 1. **Very early hot field/particle regime** — including a quark–gluon plasma in the first microseconds.
 2. **Hadrons** — quarks become confined into composite hadrons such as protons and neutrons.
 3. **Big-bang nucleosynthesis** — mostly hydrogen and helium nuclei, with traces of light nuclei.
-4. **Early molecular chemistry** — helium hydride \(HeH^+\) is expected to have been the first molecular species, around \(10^5\) years after the Big Bang.
-5. **Neutral atoms / recombination** — mainly hydrogen and helium atoms, around \(3.8\times10^5\) years.
+4. Neutral helium formed first. Some of it joined with protons to make helium hydride (HeH⁺), thought to be the first molecule.
+5. Most hydrogen became neutral later. These steps overlapped.
 6. **First stars** — gravitational collapse of primordial H/He gas, roughly hundreds of millions of years after the Big Bang.
 7. **Stellar nucleosynthesis and stellar explosions** — production/distribution of many heavier elements.
 8. **Later stars, disks, rocky planets, oceans/atmospheres, rich chemistry.**
@@ -786,7 +786,7 @@ This ladder is evidence for repeated emergence of new effective units, but it do
 - NASA Webb, *What were the first stars like?*: https://science.nasa.gov/mission/webb/science-overview/science-explainers/what-were-the-first-stars-like/
 - Nature Index, *Prebiotic Chemistry and Origins of Life*: https://www.nature.com/nature-index/topics/l4/prebiotic-chemistry-and-origins-of-life
 
-The author-clarified plain-language interaction reading is [01 §6.1](01_world_explanation.md#61-forces-gather-and-hold-resonance-decides-what-fits-and-lasts). The additional speculation that fundamental forces may themselves have appeared with scale and time is [01 §7.3](01_world_explanation.md#73-new-levels-bring-new-ways-to-interact). The latent-channel account below is a narrower possible model; it does not settle that origin question or require forces to have existed unchanged from the start.
+The author-clarified plain-language interaction reading is [01 §6.1](01_world_explanation.md#61-forces-gather-and-hold-resonance-decides-what-fits-and-lasts). The additional speculation that fundamental forces may themselves have appeared with scale and time is [01 §7.3](01_world_explanation.md#73-new-levels-bring-new-ways-to-interact). The [latent-channel model in §19](#19-a-better-formulation-of-the-force-is-already-there-waiting) asks when an interaction becomes important. The [examples in §25](#25-emergenteffective-interactions-from-lower-level-organization) show how a particular arrangement of matter can enable an effective interaction. Neither explains the origin of the fundamental forces.
 
 
 ## 19. A better formulation of “the force is already there waiting”
@@ -1058,4 +1058,67 @@ If “geometry” means every relation and “mode” means every possible chang
 
 **Novel falsifiable prediction:** open.
 
-This is now the correct boundary between the RRG hypothesis and a demonstrated physical theory.\n\n---\n\n## 19. Emergent/effective interactions from lower-level organization\n\n**Status: established mechanism in multiple physical systems; RRG unification remains an extension.**\n\nA key question is whether lower-level organization can generate a new interaction channel that then supports a higher-level organization. Established physics provides direct examples.\n\n### 19.1 Phonon-mediated attraction\n\nIn conventional superconductivity, collective crystal-lattice vibrations (phonons) can mediate an effective attractive electron–electron interaction in the relevant regime, enabling Cooper pairing.\n\n\\[\n\\boxed{\n\\text{lattice geometry}\n\\rightarrow\n\\text{phonon mode}\n\\rightarrow\n\\text{effective attraction}\n\\rightarrow\n\\text{new collective state}\n}\n\\]\n\nReference: Zheng & Walmsley, *Phys. Rev. B* 71, 134512 (2005), https://doi.org/10.1103/PhysRevB.71.134512\n\n### 19.2 Spin ice\n\nCollective spin-ice geometry produces emergent magnetic-monopole quasiparticles. Experiments measured magnetic charges and currents, and the emergent charges interact through a Coulomb potential.\n\nReferences:\n\n- Castelnovo, Moessner & Sondhi, *Nature* 451, 42–45 (2008), https://doi.org/10.1038/nature06433\n- Bramwell et al., *Nature* 461, 956–959 (2009), https://doi.org/10.1038/nature08500\n- Mengotti et al., *Nature Physics* 7, 68–74 (2011), https://doi.org/10.1038/nphys1794\n\n### 19.3 Background state and interaction regime\n\nThe Higgs-field vacuum configuration changes the electroweak particle spectrum: \\(W/Z\\) are massive while the photon remains massless, producing radically different low-energy interaction ranges.\n\nReferences:\n\n- https://home.cern/science/physics/origins-brout-englert-higgs-mechanism/\n- https://home.cern/science/physics/higgs-boson/what/\n\n### 19.4 RRG interpretation\n\nThe evidence supports testing:\n\n\\[\n\\boxed{\nR_n=(G_n,M_n)\n\\rightarrow\n\\mathcal I_{n+1}^{\\rm eff}\n\\rightarrow\nR_{n+1}\n}\n\\]\n\nThis does **not modify** the locked core and does **not prove** that the four fundamental interactions are successive resonant levels.\n\nSee `07_EMERGENT_INTERACTION_EVIDENCE.md`.\n
+This is now the correct boundary between the RRG hypothesis and a demonstrated physical theory.
+
+---
+
+## 25. Emergent/effective interactions from lower-level organization
+
+**Status: established mechanism in multiple physical systems; RRG unification remains an extension.**
+
+A key question is whether lower-level organization can generate a new interaction channel that then supports a higher-level organization. Established physics provides direct examples.
+
+### 25.1 Phonon-mediated attraction
+
+In conventional superconductivity, collective crystal-lattice vibrations (phonons) can mediate an effective attractive electron–electron interaction in the relevant regime, enabling Cooper pairing.
+
+\[
+\boxed{
+\text{lattice geometry}
+\rightarrow
+\text{phonon mode}
+\rightarrow
+\text{effective attraction}
+\rightarrow
+\text{new collective state}
+}
+\]
+
+Reference: Zheng & Walmsley, *Phys. Rev. B* 71, 134512 (2005), https://doi.org/10.1103/PhysRevB.71.134512
+
+### 25.2 Spin ice
+
+Collective spin-ice geometry produces emergent magnetic-monopole quasiparticles. Experiments measured magnetic charges and currents, and the emergent charges interact through a Coulomb potential.
+
+References:
+
+- Castelnovo, Moessner & Sondhi, *Nature* 451, 42–45 (2008), https://doi.org/10.1038/nature06433
+- Bramwell et al., *Nature* 461, 956–959 (2009), https://doi.org/10.1038/nature08500
+- Mengotti et al., *Nature Physics* 7, 68–74 (2011), https://doi.org/10.1038/nphys1794
+
+### 25.3 Background state and interaction regime
+
+The Higgs-field vacuum configuration changes the electroweak particle spectrum: \(W/Z\) are massive while the photon remains massless, producing radically different low-energy interaction ranges.
+
+References:
+
+- https://home.cern/science/physics/origins-brout-englert-higgs-mechanism/
+- https://home.cern/science/physics/higgs-boson/what/
+
+### 25.4 RRG interpretation
+
+The evidence supports testing:
+
+\[
+\boxed{
+R_n=(G_n,M_n)
+\rightarrow
+\mathcal I_{n+1}^{\rm eff}
+\rightarrow
+R_{n+1}
+}
+\]
+
+This does **not modify** the locked core and does **not prove** that the four fundamental interactions are successive resonant levels.
+
+The earlier account is preserved in the historical supplement `07_EMERGENT_INTERACTION_EVIDENCE.md`.

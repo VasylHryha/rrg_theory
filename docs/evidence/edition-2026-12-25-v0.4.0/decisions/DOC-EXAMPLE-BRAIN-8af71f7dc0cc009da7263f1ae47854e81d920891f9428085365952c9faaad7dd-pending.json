@@ -1,0 +1,276 @@
+{
+  "schema": "unity-website-fidelity-decision/1",
+  "purpose": "website-source-fidelity/1",
+  "entryId": "DOC-EXAMPLE-BRAIN",
+  "fingerprint": "8af71f7dc0cc009da7263f1ae47854e81d920891f9428085365952c9faaad7dd",
+  "reviewerKind": "agent",
+  "reviewedAt": "2026-12-25T15:09:19.727Z",
+  "outcome": "pending",
+  "scientificCertification": false,
+  "rationale": "Actual content/source/dependency delta or unavailable prior acceptance; awaiting reading. Changed content sources: research/RRG_CURRENT/04_recursive_background_generation.md, research/RRG_CURRENT/03_mathematical_core.md, research/RRG_CURRENT/02_scientific_framework.md, research/RRG_CURRENT/01_world_explanation.md.",
+  "inputs": {
+    "fingerprint": "8af71f7dc0cc009da7263f1ae47854e81d920891f9428085365952c9faaad7dd",
+    "ownRead": {
+      "id": "DOC-EXAMPLE-BRAIN",
+      "route": "/examples/brain/",
+      "title": "Brain: wiring and activity shape each other",
+      "description": "A brain’s connections constrain activity, while activity and learning change those connections.",
+      "revision": 9,
+      "kind": "example",
+      "lang": "en",
+      "audience": "general",
+      "researchEdition": "RRG v0.4.0 — plain wording and corrections, 2026-12-25",
+      "publicationState": "published",
+      "publishedAt": "2026-10-06",
+      "updatedAt": "2026-12-25",
+      "sourceRefs": [
+        "R-CURRENT-CORE",
+        "R-CURRENT-WORLD"
+      ],
+      "dependsOn": [
+        "DOC-CONCEPT-GEOMETRY",
+        "DOC-CONCEPT-RECURSION",
+        "DOC-CORE",
+        "DOC-GLOSSARY",
+        "DOC-WORLD"
+      ],
+      "related": [
+        "DOC-EXAMPLE-CELL",
+        "DOC-EXAMPLE-LIFE",
+        "DOC-CONCEPT-BACKGROUND"
+      ],
+      "bibRefs": [
+        "BIB-0001"
+      ],
+      "contentOrigin": "authored",
+      "sourceBinding": null,
+      "statement": null,
+      "plainLanguage": "",
+      "scope": "Source-mapped illustration of neural wiring/activity feedback and an intuitive trajectory reading, without a consciousness claim.",
+      "evidenceState": "not-applicable",
+      "body": "## What happens\n\nA brain is a physical network. Its connections constrain which patterns of activity can occur. Activity changes from moment to moment, while learning changes the wiring and the effective relationships between its parts. The network shapes what can happen, and what happens can reshape the network.\n\nNeuroscience also studies coordinated activity across populations of neurons. One approach describes that activity within a **neural manifold**: a constrained space of possible collective states. Each state describes what the population is doing together at a moment. A trajectory follows how that collective activity changes over time.\n\n## How RRG reads it\n\nRRG calls the connections and constraints [geometry](/glossary/#geometry-shape). The changing patterns of activity belong to its [mode structure](/glossary/#mode), which includes timing, relationships and response. It need not be one repeating beat.\n\n**Geometry** concerns the network’s arrangement; **Resonant** concerns its coordinated activity. RRG reads their relationship in both directions: wiring shapes activity, and activity helps change the relationships that shape future activity. Its term [inner resonance](/glossary/#inner-resonance) names compatible activity within an organization.\n\nIn this intuitive picture, a thought can be imagined as a trajectory through changing internal relationships. Learning reshapes those relationships and the paths future activity can follow.\n\n## What you can see here\n\nThe clearest feature is **shape and activity affecting each other**. Learning changes which future patterns are easier or harder to follow. A recognizable organization can persist while its internal relationships change.\n\nThe main focus is internal organization. Perception and action connect it to the world: sensory interactions shape internal activity, and actions change the outside world. RRG reads this as an internal organization modelling useful relationships in its surroundings. Becoming a building block or enabling another lasting organization would be a further question.\n\n## Where the interpretation stops\n\nThe trajectory picture does not explain consciousness or establish what a thought feels like. The neural-manifold approach is related scientific work; it does not demonstrate RRG’s common cycle across scales.\n\n## Evidence and sources\n\n[Perich, Narain and Gallego’s neural manifold view](/references/#BIB-0001) supplies the related neuroscience background. The [world explanation’s brain section](/documents/world-explanation/#11-the-brain-makes-the-geometry-idea-easier-to-see) gives the RRG reading.\n\nThis ends the present examples ladder. Continue with [recursion and scale](/concepts/recursion/) to connect the examples.\n\nQuestions or ideas? [Contact the author](/contact/).\n",
+      "sourceMapping": "01 §11: physical neural network, wiring constraining activity, activity/learning changing wiring and effective relationships, neural manifolds and the intuitive thought-as-trajectory reading; §12: sensory coupling, internal modelling and action; §§1, 3, 6.1: full activity, persistence and inner resonance. Unchanged core §§1–4: geometry/mode relationship without a required visible beat. BIB-0001 (Perich, Narain & Gallego 2025) is supplementary neural-manifold background, not an RRG experiment or an explanation of consciousness.",
+      "adapter": "markdown/1",
+      "assumptions": [],
+      "testRefs": [],
+      "evidenceRefs": [],
+      "limits": "",
+      "rightsRef": "RIGHTS-RESEARCH-FIRST-EDITION-2033"
+    },
+    "materialUpdatedAt": "2026-12-25",
+    "dependencies": [
+      {
+        "entryId": "DOC-BACKGROUND",
+        "semanticDigest": "e514f9eedf7f72ccc656b8586a7757a934b73ed89560ef32636e719034036076"
+      },
+      {
+        "entryId": "DOC-CONCEPT-GEOMETRY",
+        "semanticDigest": "58394fde4b6b6fb93b60eb2ce438291bd2303a6b386a83d04f67f0ca48d7fa51"
+      },
+      {
+        "entryId": "DOC-CONCEPT-RECURSION",
+        "semanticDigest": "50fab6d0971186ab3f9b9a80d8364307f053a288ef295a55b9d64bf9d49eef10"
+      },
+      {
+        "entryId": "DOC-CONTROL",
+        "semanticDigest": "7b05d78459961a9572e8b72a75ee6928791d29a60b0c819c007d408c761d9b34"
+      },
+      {
+        "entryId": "DOC-CORE",
+        "semanticDigest": "5cb1c9ec61d131ed2579e14a2e48199d453eb2b29e8e849edb012406d82152ad"
+      },
+      {
+        "entryId": "DOC-EXAMPLE-CELL",
+        "semanticDigest": "fec0bc2dfc93ad92f356cbfb93c8aaea80c8fb40a4cc48fa694bcfeef589f884"
+      },
+      {
+        "entryId": "DOC-EXAMPLE-LIFE",
+        "semanticDigest": "bb40db2bea1b59ce6d5ed3265be10cd6879aa08548e20946ace6b8056db4b19e"
+      },
+      {
+        "entryId": "DOC-EXAMPLE-STRING",
+        "semanticDigest": "6683e6a82cc7f120b38bdb496ec37291691efb5ea60a8741082a07226df2c961"
+      },
+      {
+        "entryId": "DOC-FOUNDATION-ERRATA",
+        "semanticDigest": "a54906c03403720cf9c1d22fa811ba18a4ee41059e6fa293d77905545155606a"
+      },
+      {
+        "entryId": "DOC-GLOSSARY",
+        "semanticDigest": "f411d9641fd51e644988c9fbddf3ab1c50d1be2dc8a39ea61bb8e527703cf2c9"
+      },
+      {
+        "entryId": "DOC-ILLUSTRATIONS",
+        "semanticDigest": "a485b911776644ddf82e099dea02b06eeb380300ef02888a05a11f175af9e247"
+      },
+      {
+        "entryId": "DOC-MATH",
+        "semanticDigest": "337d795696792ab881e1aae658b40bcf40e37e0c6335f1368ec308e40e9983d5"
+      },
+      {
+        "entryId": "DOC-SOURCE-LINKS",
+        "semanticDigest": "7cd4d7906c25b80322f3c806bdb60df3536bacdd8140214593e042729db09ad3"
+      },
+      {
+        "entryId": "DOC-WORLD",
+        "semanticDigest": "914059ea5b030dc20967beca718d26d9cc6ff32ce861da2807db387bfdebb75d"
+      },
+      {
+        "entryId": "UT-C02",
+        "semanticDigest": "e44a0969dd3ce8581c41c86c522f0ec2c99b01101efc280755414402bceb4c23"
+      },
+      {
+        "entryId": "UT-D01",
+        "semanticDigest": "4cfe6bee48e2eac4a5e54a004723ce3435adf0bcae8e77c1b3749a96747ace7a"
+      },
+      {
+        "entryId": "UT-D02",
+        "semanticDigest": "8236cf9744f8b13dc433303cf0069c43b349ce2235eee2aa3c6f2aa802e0ee59"
+      },
+      {
+        "entryId": "UT-D03",
+        "semanticDigest": "3b04daaf67db74459e41db8071fa6323e6412667cb115b80f5e4682a3cdccf7e"
+      },
+      {
+        "entryId": "UT-D04",
+        "semanticDigest": "3b8f099a357072d1f468690a2e6a6365d4438b53e4a0ee2f894cd3e7a0367d9a"
+      },
+      {
+        "entryId": "UT-D05",
+        "semanticDigest": "de9a90e3d7480ad176ed930bb6f770600604242dd8bf7474764b941d687b61cb"
+      },
+      {
+        "entryId": "UT-D06",
+        "semanticDigest": "9617693c16896bdbf85e5153a008810a2b1332f63b4fafb0d2d5fe6a75f61cf5"
+      },
+      {
+        "entryId": "UT-D07",
+        "semanticDigest": "f194cc2b0ceda06f63041dd6cf14e2516d8804e6bf20dd3dfba6792ab5299f23"
+      },
+      {
+        "entryId": "UT-D08",
+        "semanticDigest": "3e14574482dc3770f1e2252f3a1cd00d965eb50a06de0870ff4f723c0721d900"
+      },
+      {
+        "entryId": "UT-D09",
+        "semanticDigest": "5dfc6c4f3f743a31c693e58b90360ffe9519142f512955bc840c85d912788549"
+      },
+      {
+        "entryId": "UT-O102",
+        "semanticDigest": "deecc63e309b8ba46d0be6ec7fe45805edfa8f61c9540b29dbf602c8eb9c5fd9"
+      }
+    ],
+    "sourceReads": [
+      {
+        "sourceKey": "R-AUDIT-SOURCES",
+        "path": "research/history/v0.2-audit/SOURCES.md",
+        "sha256": "f9b6fc00e62f2e76d92a77f51849d126ddc37fa8f0e3c4781dd36e03e2e7c7dc"
+      },
+      {
+        "sourceKey": "R-CURRENT-BACKGROUND",
+        "path": "research/RRG_CURRENT/04_recursive_background_generation.md",
+        "sha256": "6d38f5f54fb5df931775eb1e8062dae2d8e75dd4c5d19d9e752d38fb1d35b7d5"
+      },
+      {
+        "sourceKey": "R-CURRENT-CATALOGUE",
+        "path": "research/RRG_CURRENT/06_evidence_catalog.md",
+        "sha256": "1306d8e0f86c3c25a09037dadbde0f140f9df30199b89e684f9bc71a6c96a5dc"
+      },
+      {
+        "sourceKey": "R-CURRENT-CHECKS-VERIFICATION-RESULTS-JSON",
+        "path": "research/RRG_CURRENT/checks/verification_results.json",
+        "sha256": "5586ec3ebf23e4df60afff048f1714c086ae36329f167af2ada69a4634d68133"
+      },
+      {
+        "sourceKey": "R-CURRENT-CHECKS-VERIFY-SMALL-RESULTS-PY",
+        "path": "research/RRG_CURRENT/checks/verify_small_results.py",
+        "sha256": "45b0ff7be762f2dc0ce66dd3acde6341d62e12df21f1325ed5b8b6014f8e6248"
+      },
+      {
+        "sourceKey": "R-CURRENT-CLAIMS",
+        "path": "research/RRG_CURRENT/08_claim_coverage.md",
+        "sha256": "2572f91aedc372b15881d34835ddd46de485baf496aa5539532f6e9daec44861"
+      },
+      {
+        "sourceKey": "R-CURRENT-CONTROL",
+        "path": "research/RRG_CURRENT/05_CHANGE_CONTROL.md",
+        "sha256": "b6a23af03483a25052b01308ea07c04d7be474575c52aeda942c2847d00cbb7a"
+      },
+      {
+        "sourceKey": "R-CURRENT-CORE",
+        "path": "research/RRG_CURRENT/00_LOCKED_CORE.md",
+        "sha256": "b6d3e7c75285889afe94cabf083ba5fb80f401c656613ba6a80d2f0149b655e1"
+      },
+      {
+        "sourceKey": "R-CURRENT-FOUNDATIONS-01-WORLD-EXPLANATION-MD",
+        "path": "research/RRG_CURRENT/foundations/01_world_explanation.md",
+        "sha256": "a3c4f376d4a81bf8fc158d3c786c92e5c88b454aeead88173c4139420f4bbddb"
+      },
+      {
+        "sourceKey": "R-CURRENT-FOUNDATIONS-02-SCIENTIFIC-FRAMEWORK-MD",
+        "path": "research/RRG_CURRENT/foundations/02_scientific_framework.md",
+        "sha256": "269b6e4bd7c76e15f19f4c0ff752276ba2a1de76e0b84294516d2d3ef8c998c5"
+      },
+      {
+        "sourceKey": "R-CURRENT-FOUNDATIONS-03-MATHEMATICAL-CORE-MD",
+        "path": "research/RRG_CURRENT/foundations/03_mathematical_core.md",
+        "sha256": "57d1aaa129d7edb780b83886b8b8ede40f7b30cf77a2d6b1f400c651ad1f92e4"
+      },
+      {
+        "sourceKey": "R-CURRENT-FOUNDATIONS-ERRATA-MD",
+        "path": "research/RRG_CURRENT/foundations/ERRATA.md",
+        "sha256": "d01091bbc9fec01e1cb7ad16763b344849747b27b32b6e378d5f04d02e65b58f"
+      },
+      {
+        "sourceKey": "R-CURRENT-ILLUSTRATIONS",
+        "path": "research/RRG_CURRENT/05_mathematical_source_model.md",
+        "sha256": "659e8640c91cb21815f32c45fb6cef9ddda302205cf20027607303721ee9bfab"
+      },
+      {
+        "sourceKey": "R-CURRENT-MATH",
+        "path": "research/RRG_CURRENT/03_mathematical_core.md",
+        "sha256": "7f227e0a0e25eb5121dc027798e4f071f64ce9283db5c21386583964e6a2c9c8"
+      },
+      {
+        "sourceKey": "R-CURRENT-REGISTER",
+        "path": "research/RRG_CURRENT/sources.json",
+        "sha256": "ecb705c8c3d57af1ebdfd76b38ccb8d36916a2f40e63c852463dc63e21b5f7f4"
+      },
+      {
+        "sourceKey": "R-CURRENT-SCIENCE",
+        "path": "research/RRG_CURRENT/02_scientific_framework.md",
+        "sha256": "c696745648aab5a7393d70f307f94b63b193dac6b355224ee0bc9c61f4459a37"
+      },
+      {
+        "sourceKey": "R-CURRENT-WORLD",
+        "path": "research/RRG_CURRENT/01_world_explanation.md",
+        "sha256": "1dca3d0c998351db2fecbdf7f285f20b70c8e3fe9be791898f15607611163c46"
+      },
+      {
+        "sourceKey": "R-HISTORY-REPO-ADDITIONAL",
+        "path": "research/history/repository-current-2026-10-01/08_ADDITIONAL_PRIMARY_EVIDENCE.md",
+        "sha256": "fb321094813ee82880537b5671ae242a7bd97b2638af5d2cb406d3ca9db67fa6"
+      },
+      {
+        "sourceKey": "R-HISTORY-REPO-INTERACTIONS",
+        "path": "research/history/repository-current-2026-10-01/07_EMERGENT_INTERACTION_EVIDENCE.md",
+        "sha256": "92c24d25ac234cd15e36902b81c389502af8080ac240d21171108eb93b4a7670"
+      }
+    ],
+    "renderedBodies": [
+      {
+        "base": "/",
+        "sha256": "df23e11ce89e951cd0d5decc58246229a496a2a37b03b58a8e8f0ccf9a83001e",
+        "plainLanguageSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sourceProjectionSha256": null
+      },
+      {
+        "base": "/unity-theory/",
+        "sha256": "cfc6f9ec5e514b06cbdb1dcd1a27cf91ab1fbd688d67c253dff3177e8c4bbba9",
+        "plainLanguageSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sourceProjectionSha256": null
+      }
+    ]
+  },
+  "checks": {}
+}

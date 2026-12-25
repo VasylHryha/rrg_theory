@@ -1,0 +1,699 @@
+{
+  "scientificCertification": false,
+  "readings": [
+    {
+      "entryId": "DOC-STATUS",
+      "mode": "explicit-reviewed",
+      "changedSources": [
+        "research/RRG_CURRENT/04_recursive_background_generation.md",
+        "research/RRG_CURRENT/03_mathematical_core.md",
+        "research/RRG_CURRENT/02_scientific_framework.md"
+      ],
+      "priorEvidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root/docs/evidence/fidelity-v033/decisions/DOC-STATUS.json",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-STATUS-f0f7294534ffcb9dbbbd19f7d4f767805c43b82b8e88c5f9ec717bc78be610b1-accepted.json"
+    },
+    {
+      "entryId": "DOC-CONCEPT-GEOMETRY",
+      "mode": "explicit-reviewed",
+      "changedSources": [
+        "research/RRG_CURRENT/04_recursive_background_generation.md",
+        "research/RRG_CURRENT/02_scientific_framework.md",
+        "research/RRG_CURRENT/01_world_explanation.md"
+      ],
+      "priorEvidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root/docs/evidence/fidelity-v033/acceptance-repairs/decisions/DOC-CONCEPT-GEOMETRY.json",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-CONCEPT-GEOMETRY-42a19f8521d2cfbc89b874c53de14695ab7f8df53ac4bed245f1a6f6146a0d1c-accepted.json"
+    },
+    {
+      "entryId": "DOC-CORE",
+      "mode": "explicit-reviewed",
+      "changedSources": [],
+      "priorEvidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root/docs/evidence/fidelity-v033/decisions/DOC-CORE.json",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-CORE-69a9a39897c134a0a631dd204d06a82363d537244ccd3bb968e263805ff4c373-accepted.json"
+    },
+    {
+      "entryId": "DOC-CONTROL",
+      "mode": "explicit-reviewed",
+      "changedSources": [],
+      "priorEvidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root/docs/evidence/fidelity-v033/decisions/DOC-CONTROL.json",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-CONTROL-cc7ae46a15095b30c2836df242e32cc563a253a94e5b1c31f3ddd757cff7862f-accepted.json"
+    },
+    {
+      "entryId": "DOC-FRAMEWORK",
+      "mode": "explicit-reviewed",
+      "changedSources": [
+        "research/RRG_CURRENT/02_scientific_framework.md"
+      ],
+      "priorEvidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root/docs/evidence/fidelity-v033/decisions/DOC-FRAMEWORK.json",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-FRAMEWORK-43707a2a43583d26d1bb92b349b9b3ab6a0e6543a8ffe764d7fb5a10a47b0a2d-accepted.json"
+    },
+    {
+      "entryId": "DOC-MATH",
+      "mode": "explicit-reviewed",
+      "changedSources": [
+        "research/RRG_CURRENT/04_recursive_background_generation.md",
+        "research/RRG_CURRENT/03_mathematical_core.md"
+      ],
+      "priorEvidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root/docs/evidence/fidelity-v033/decisions/DOC-MATH.json",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-MATH-bfd9c13cca3f74e5c6afd58292f16e5ca7c6c48aff363a938039352ea84971da-accepted.json"
+    },
+    {
+      "entryId": "DOC-OPEN-PROBLEMS",
+      "mode": "explicit-reviewed",
+      "changedSources": [
+        "research/RRG_CURRENT/04_recursive_background_generation.md",
+        "research/RRG_CURRENT/03_mathematical_core.md"
+      ],
+      "priorEvidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root/docs/evidence/fidelity-v033/decisions/DOC-OPEN-PROBLEMS.json",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-OPEN-PROBLEMS-a00e4116a5d151bea0db1b18f82e525f42928e62d88e9fb58165517352d5eb03-accepted.json"
+    },
+    {
+      "entryId": "DOC-SOURCE-CHANGES",
+      "mode": "unchanged-accepted",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-SOURCE-CHANGES-077adfc044f2d7b8673fb8e5b1662cb076ebaf4f4061f5fee9becfa4f80bc158-accepted.json"
+    },
+    {
+      "entryId": "DOC-WORLD",
+      "mode": "explicit-reviewed",
+      "changedSources": [
+        "research/RRG_CURRENT/04_recursive_background_generation.md",
+        "research/RRG_CURRENT/01_world_explanation.md"
+      ],
+      "priorEvidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root/docs/evidence/fidelity-v033/acceptance-repairs/decisions/DOC-WORLD.json",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-WORLD-88da66da9564964e5183d9df66b24cae678891206bb50c62d5676aa0ee9827ed-accepted.json"
+    },
+    {
+      "entryId": "DOC-BACKGROUND",
+      "mode": "explicit-reviewed",
+      "changedSources": [
+        "research/RRG_CURRENT/04_recursive_background_generation.md"
+      ],
+      "priorEvidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root/docs/evidence/fidelity-v033/decisions/DOC-BACKGROUND.json",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-BACKGROUND-c5e956d6d59292a4dbdb9e608a7737f2fba0381f72095a0c19d96889930ea648-accepted.json"
+    },
+    {
+      "entryId": "DOC-ILLUSTRATIONS",
+      "mode": "explicit-reviewed",
+      "changedSources": [],
+      "priorEvidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root/docs/evidence/fidelity-v033/decisions/DOC-ILLUSTRATIONS.json",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-ILLUSTRATIONS-b5c8cd2d0c8b976af3af0dc2c3a2205c1914d52307df9a98b396c1769fc86b6c-accepted.json"
+    },
+    {
+      "entryId": "DOC-CATALOGUE",
+      "mode": "explicit-reviewed",
+      "changedSources": [
+        "research/RRG_CURRENT/04_recursive_background_generation.md",
+        "research/RRG_CURRENT/02_scientific_framework.md"
+      ],
+      "priorEvidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root/docs/evidence/fidelity-v033/decisions/DOC-CATALOGUE.json",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-CATALOGUE-52a07953161c78598ab5948257936530baf3f0d9e5acac2d9e7eec4eb1a5e4aa-accepted.json"
+    },
+    {
+      "entryId": "DOC-CLAIM-COVERAGE",
+      "mode": "explicit-reviewed",
+      "changedSources": [
+        "research/RRG_CURRENT/04_recursive_background_generation.md",
+        "research/RRG_CURRENT/03_mathematical_core.md"
+      ],
+      "priorEvidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root/docs/evidence/fidelity-v033/decisions/DOC-CLAIM-COVERAGE.json",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-CLAIM-COVERAGE-3019d197ca09316d6f1197378861a82848d74cef6e0d655be9182713525db17e-accepted.json"
+    },
+    {
+      "entryId": "DOC-READING-GUIDE",
+      "mode": "explicit-reviewed",
+      "changedSources": [
+        "research/RRG_CURRENT/04_recursive_background_generation.md",
+        "research/RRG_CURRENT/README.md"
+      ],
+      "priorEvidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root/docs/evidence/fidelity-v033/decisions/DOC-READING-GUIDE.json",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-READING-GUIDE-beba03fbb526da3e9a38260c0ce8cb71f928d5c2fe08ce31ab32388f3e4ff3e3-accepted.json"
+    },
+    {
+      "entryId": "DOC-AUTHORITY",
+      "mode": "explicit-reviewed",
+      "changedSources": [
+        "research/RRG_CURRENT/SOURCE_AUTHORITY.md"
+      ],
+      "priorEvidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root/docs/evidence/fidelity-v033/decisions/DOC-AUTHORITY.json",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-AUTHORITY-f401dc9c69473f0e24b2cf2caa23006f6a9eba833a92977f663fa950befdd0db-accepted.json"
+    },
+    {
+      "entryId": "DOC-FOUNDATION-ERRATA",
+      "mode": "explicit-reviewed",
+      "changedSources": [],
+      "priorEvidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root/docs/evidence/fidelity-v033/decisions/DOC-FOUNDATION-ERRATA.json",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-FOUNDATION-ERRATA-1d79f189e1653ba5c6cef3e48b1df34891454a5031ff6f4a11cce6d749e5ccfb-accepted.json"
+    },
+    {
+      "entryId": "UT-D01",
+      "mode": "unchanged-accepted",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-D01-494461ee4dfb4a25b915ae108e901425381dd3b159a55a9404de0679e91a75e0-accepted.json"
+    },
+    {
+      "entryId": "UT-D02",
+      "mode": "unchanged-accepted",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-D02-793c93eddb3199f997c0612f71121fd7825c462ffcbba20847769f77cbf31edd-accepted.json"
+    },
+    {
+      "entryId": "UT-D03",
+      "mode": "unchanged-accepted",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-D03-569ae44f2c1b7bd0807997129b210592527331aa10d0e5ecdb38ed43bf546258-accepted.json"
+    },
+    {
+      "entryId": "UT-D04",
+      "mode": "unchanged-accepted",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-D04-b28d4bf3eb3890ed8573297b836907c9af1a914d41d3d5ab741a6e5dd66b000d-accepted.json"
+    },
+    {
+      "entryId": "UT-D05",
+      "mode": "unchanged-accepted",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-D05-0a8352e1d8bca3bf29c9b62c1ca3169d4d9f84b73c758da986ed4b4c85ba47fe-accepted.json"
+    },
+    {
+      "entryId": "UT-D06",
+      "mode": "unchanged-accepted",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-D06-6d28c8765ef469af24671b21b7b07ec7e261d98a8c61a4667ba74b482faa8701-accepted.json"
+    },
+    {
+      "entryId": "UT-D07",
+      "mode": "unchanged-accepted",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-D07-12b78468e8e0b2c9c5436fd0ef8d34b8d27bac159dbf476c99af020be7be2b65-accepted.json"
+    },
+    {
+      "entryId": "UT-D08",
+      "mode": "unchanged-accepted",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-D08-25164459bfd0c2a76f18e06bc08741a59e200361bd83494e4a3e17deb74bb2c0-accepted.json"
+    },
+    {
+      "entryId": "UT-D09",
+      "mode": "unchanged-accepted",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-D09-129f831fb98b971e177f78a5251e29efad3244c4c788be55b9be4ed69242f6b8-accepted.json"
+    },
+    {
+      "entryId": "UT-C01",
+      "mode": "unchanged-accepted",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-C01-ff51e22ff14a22d1f36aa5a8c093b7c8f0503086c71052cb10425f874de5d559-accepted.json"
+    },
+    {
+      "entryId": "UT-C02",
+      "mode": "explicit-reviewed",
+      "changedSources": [
+        "research/RRG_CURRENT/04_recursive_background_generation.md"
+      ],
+      "priorEvidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root/docs/evidence/fidelity-v033/decisions/UT-C02.json",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-C02-99d20476c7c50646fc15c60482f181ea827ecd51582a308fea4822782cd25824-accepted.json"
+    },
+    {
+      "entryId": "UT-E101",
+      "mode": "unchanged-accepted",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-E101-3412a8933baf08d80b7ad5f94975e492c28a760c4a038071660dc5352759ba7f-accepted.json"
+    },
+    {
+      "entryId": "UT-E102",
+      "mode": "unchanged-accepted",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-E102-d76fae3bd8f83166eb353fb28390c3a401bcc56e575badd9b8bf647bb64aba9b-accepted.json"
+    },
+    {
+      "entryId": "UT-E103",
+      "mode": "unchanged-accepted",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-E103-d303ffa3355b9c0043f4ee23122c4189c4286342ed1a282910e8dc6d78f5858f-accepted.json"
+    },
+    {
+      "entryId": "UT-E104",
+      "mode": "unchanged-accepted",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-E104-1da867605b1743d48bea180f5f1c008b9f1fd1d0dad69b669566d6b77bfdbe10-accepted.json"
+    },
+    {
+      "entryId": "UT-E105",
+      "mode": "unchanged-accepted",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-E105-9c120c4e97829e535722251ef871ad54c4785def62299b4e820569a7b1459105-accepted.json"
+    },
+    {
+      "entryId": "UT-E106",
+      "mode": "unchanged-accepted",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-E106-bb5c38ebff03c50f9aae02014de019d93d202980b284d9253ab59c2c9fd208d6-accepted.json"
+    },
+    {
+      "entryId": "UT-E107",
+      "mode": "unchanged-accepted",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-E107-e03cd5e08c678fefd2d2cf9e33e39e7a98db87aa16825422374a4a9f9bb13476-accepted.json"
+    },
+    {
+      "entryId": "UT-E108",
+      "mode": "explicit-reviewed",
+      "changedSources": [
+        "research/RRG_CURRENT/02_scientific_framework.md"
+      ],
+      "priorEvidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root/docs/evidence/fidelity-v033/decisions/UT-E108.json",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-E108-da98c736af0f1bfc19ef4bb5dc9000f5fb63495e954c864235566b1128d22e7d-accepted.json"
+    },
+    {
+      "entryId": "UT-E109",
+      "mode": "unchanged-accepted",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-E109-8a8e8a9dded17da4e359055c1ec2e6c71f321d59f9d0137edd23ad6d05d2e7d5-accepted.json"
+    },
+    {
+      "entryId": "UT-E110",
+      "mode": "unchanged-accepted",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-E110-4440dd48736fb2e884b40e933c40cacb7fa8731379052e0bedc0cb05b01f5738-accepted.json"
+    },
+    {
+      "entryId": "UT-E111",
+      "mode": "unchanged-accepted",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-E111-440949665a9dcd086e18c0144367bd57eb70a3e94b4f5d5560fd4403deb1cf9d-accepted.json"
+    },
+    {
+      "entryId": "UT-E112",
+      "mode": "unchanged-accepted",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-E112-16d840c960af174f60b77bb93397eff1eb74305ce03b836bb4d8cada5caa552e-accepted.json"
+    },
+    {
+      "entryId": "UT-E113",
+      "mode": "unchanged-accepted",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-E113-31282d565ef9993a4215f45fe739d8caa1883d6820c22b6fe6b6cc845f6a111d-accepted.json"
+    },
+    {
+      "entryId": "UT-E114",
+      "mode": "unchanged-accepted",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-E114-183bc263da71c20984a294c1b3d40365434763f0af7736f63c4fcd62815b4cb4-accepted.json"
+    },
+    {
+      "entryId": "UT-E115",
+      "mode": "unchanged-accepted",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-E115-0df7e09ffc7631d2d353b0d7a7368f42542e06edeae0e255f1e012afa8a08b3c-accepted.json"
+    },
+    {
+      "entryId": "UT-E116",
+      "mode": "unchanged-accepted",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-E116-b40b2a6628d248b64ce6f26d7ed914651c5b2d9089732ed5b1817ca9ad1b3378-accepted.json"
+    },
+    {
+      "entryId": "UT-E117",
+      "mode": "unchanged-accepted",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-E117-b849c6cb2f8de69a9de814024c5d9545e1f922717d85dd592bf6b9aff9afc3fd-accepted.json"
+    },
+    {
+      "entryId": "UT-E118",
+      "mode": "unchanged-accepted",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-E118-8b0fd369af7fca9e3821cee9616f6a752ee44018a2c3d7c0a7b62c16bfedd9bc-accepted.json"
+    },
+    {
+      "entryId": "UT-E119",
+      "mode": "unchanged-accepted",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-E119-7ef430194696223b8eb5046f639703f3feb32acf806dc97022224976048ab3c6-accepted.json"
+    },
+    {
+      "entryId": "UT-E120",
+      "mode": "unchanged-accepted",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-E120-d0dba898477fe0f8eae96419e48794bbffb1b191dc08c205674c4993c4d675d2-accepted.json"
+    },
+    {
+      "entryId": "UT-E121",
+      "mode": "unchanged-accepted",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-E121-77bbe8f2e840cd9dd2be09f61e11d4605e95ad52054ba2f2dc60d0f0a0ed84b3-accepted.json"
+    },
+    {
+      "entryId": "UT-E122",
+      "mode": "unchanged-accepted",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-E122-3fea33c57ccd68949a25206c80f44e93b335f122651bbacd6b037645f2f2337b-accepted.json"
+    },
+    {
+      "entryId": "UT-O101",
+      "mode": "explicit-reviewed",
+      "changedSources": [
+        "research/RRG_CURRENT/04_recursive_background_generation.md"
+      ],
+      "priorEvidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root/docs/evidence/fidelity-v033/decisions/UT-O101.json",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-O101-85cb54e031def7b7ba1ecf52d74379d9f5e77480f172bd16636a58c0a8c94db7-accepted.json"
+    },
+    {
+      "entryId": "UT-O102",
+      "mode": "explicit-reviewed",
+      "changedSources": [
+        "research/RRG_CURRENT/04_recursive_background_generation.md",
+        "research/RRG_CURRENT/03_mathematical_core.md"
+      ],
+      "priorEvidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root/docs/evidence/fidelity-v033/decisions/UT-O102.json",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-O102-fed9d35aee5566364493590707e06217ad764b002713fa60dace4e2c0fe12af2-accepted.json"
+    },
+    {
+      "entryId": "UT-O103",
+      "mode": "explicit-reviewed",
+      "changedSources": [
+        "research/RRG_CURRENT/04_recursive_background_generation.md"
+      ],
+      "priorEvidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root/docs/evidence/fidelity-v033/decisions/UT-O103.json",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-O103-f60696a89af042749fcb02db53d5822244bbd631158ca1b4b84046b8dcafcfd0-accepted.json"
+    },
+    {
+      "entryId": "UT-O104",
+      "mode": "explicit-reviewed",
+      "changedSources": [],
+      "priorEvidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root/docs/evidence/fidelity-v033/decisions/UT-O104.json",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-O104-a28b45abbb90c1c9d2ec3f4e6b8511ce0cb86fc7303635b84089cfb7e12f6571-accepted.json"
+    },
+    {
+      "entryId": "UT-O105",
+      "mode": "explicit-reviewed",
+      "changedSources": [
+        "research/RRG_CURRENT/04_recursive_background_generation.md"
+      ],
+      "priorEvidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root/docs/evidence/fidelity-v033/decisions/UT-O105.json",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-O105-3fa4ea038453c7e39fba3bfde75e9a202b27d76e3ca57a51231c5a19e2036d94-accepted.json"
+    },
+    {
+      "entryId": "UT-O106",
+      "mode": "explicit-reviewed",
+      "changedSources": [],
+      "priorEvidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root/docs/evidence/fidelity-v033/decisions/UT-O106.json",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-O106-e649d0e0df0186d56c4904cbbf169ab12b49febc171922bdb0fb0b4eb1a5e314-accepted.json"
+    },
+    {
+      "entryId": "UT-O107",
+      "mode": "explicit-reviewed",
+      "changedSources": [],
+      "priorEvidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root/docs/evidence/fidelity-v033/decisions/UT-O107.json",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-O107-198f4e8300aeb7645e4f36e6c8005ff70e4daf2e3f60dd65fd9631c27d36be8c-accepted.json"
+    },
+    {
+      "entryId": "UT-O108",
+      "mode": "explicit-reviewed",
+      "changedSources": [
+        "research/RRG_CURRENT/04_recursive_background_generation.md",
+        "research/RRG_CURRENT/03_mathematical_core.md"
+      ],
+      "priorEvidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root/docs/evidence/fidelity-v033/decisions/UT-O108.json",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-O108-5f3390d7a0b063a0b051c66f417da4edc96992d6c22451b0662ab04e0425b4f5-accepted.json"
+    },
+    {
+      "entryId": "DOC-ARTICLE-STRUCTURES",
+      "mode": "explicit-reviewed",
+      "changedSources": [
+        "research/RRG_CURRENT/04_recursive_background_generation.md",
+        "research/RRG_CURRENT/02_scientific_framework.md",
+        "research/RRG_CURRENT/01_world_explanation.md"
+      ],
+      "priorEvidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root/docs/evidence/fidelity-v033/acceptance-repairs/decisions/DOC-ARTICLE-STRUCTURES.json",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-ARTICLE-STRUCTURES-3dfbba428ebafa4a94fd1841c9aaf21960f694d08322ae13e6dfb585c4484459-accepted.json"
+    },
+    {
+      "entryId": "DOC-ARTICLE-UNIT",
+      "mode": "explicit-reviewed",
+      "changedSources": [
+        "research/RRG_CURRENT/04_recursive_background_generation.md",
+        "research/RRG_CURRENT/03_mathematical_core.md",
+        "research/RRG_CURRENT/02_scientific_framework.md",
+        "research/RRG_CURRENT/01_world_explanation.md"
+      ],
+      "priorEvidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root/docs/evidence/fidelity-v033/acceptance-repairs/decisions/DOC-ARTICLE-UNIT.json",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-ARTICLE-UNIT-a98bc6c75b2f27c51fbb6da3b9708697a6f85e5042c422263d564d7ee8b95a6a-accepted.json"
+    },
+    {
+      "entryId": "DOC-CONCEPT-BACKGROUND",
+      "mode": "explicit-reviewed",
+      "changedSources": [
+        "research/RRG_CURRENT/04_recursive_background_generation.md",
+        "research/RRG_CURRENT/README.md",
+        "research/RRG_CURRENT/03_mathematical_core.md",
+        "research/RRG_CURRENT/02_scientific_framework.md",
+        "research/RRG_CURRENT/01_world_explanation.md"
+      ],
+      "priorEvidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root/docs/evidence/fidelity-v033/acceptance-repairs/decisions/DOC-CONCEPT-BACKGROUND.json",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-CONCEPT-BACKGROUND-dbafed6d41439f1730ed82d77a11ec8cfcc99fb16f0a072688346b4514e7c5c5-accepted.json"
+    },
+    {
+      "entryId": "DOC-CONCEPT-INTERACTIONS",
+      "mode": "explicit-reviewed",
+      "changedSources": [
+        "research/RRG_CURRENT/04_recursive_background_generation.md",
+        "research/RRG_CURRENT/03_mathematical_core.md",
+        "research/RRG_CURRENT/02_scientific_framework.md",
+        "research/RRG_CURRENT/01_world_explanation.md"
+      ],
+      "priorEvidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root/docs/evidence/fidelity-v033/acceptance-repairs/decisions/DOC-CONCEPT-INTERACTIONS.json",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-CONCEPT-INTERACTIONS-8a6d341e7a84e22d197d0b67ee2fd105b7dcff0324e69ba8000fbd8099101a92-accepted.json"
+    },
+    {
+      "entryId": "DOC-CONCEPT-RECURSION",
+      "mode": "explicit-reviewed",
+      "changedSources": [
+        "research/RRG_CURRENT/04_recursive_background_generation.md",
+        "research/RRG_CURRENT/03_mathematical_core.md",
+        "research/RRG_CURRENT/02_scientific_framework.md",
+        "research/RRG_CURRENT/01_world_explanation.md"
+      ],
+      "priorEvidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root/docs/evidence/fidelity-v033/acceptance-repairs/decisions/DOC-CONCEPT-RECURSION.json",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-CONCEPT-RECURSION-4f48d4eef45d84151775305769947a32b29c061169b943e1d5207b39538d640a-accepted.json"
+    },
+    {
+      "entryId": "DOC-CONCEPT-STABILITY",
+      "mode": "explicit-reviewed",
+      "changedSources": [
+        "research/RRG_CURRENT/04_recursive_background_generation.md",
+        "research/RRG_CURRENT/02_scientific_framework.md",
+        "research/RRG_CURRENT/01_world_explanation.md"
+      ],
+      "priorEvidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root/docs/evidence/fidelity-v033/acceptance-repairs/decisions/DOC-CONCEPT-STABILITY.json",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-CONCEPT-STABILITY-24a5396b0e0ed98721b2bfea23b104fe1c858507ab107073be95f06915b5eb4b-accepted.json"
+    },
+    {
+      "entryId": "DOC-CONCEPTS",
+      "mode": "explicit-reviewed",
+      "changedSources": [
+        "research/RRG_CURRENT/04_recursive_background_generation.md",
+        "research/RRG_CURRENT/03_mathematical_core.md",
+        "research/RRG_CURRENT/02_scientific_framework.md",
+        "research/RRG_CURRENT/01_world_explanation.md"
+      ],
+      "priorEvidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root/docs/evidence/fidelity-v033/acceptance-repairs/decisions/DOC-CONCEPTS.json",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-CONCEPTS-055bb55b5c4441404edf676098eeff93cdedd141598a50e019fe971e4ba21bc4-accepted.json"
+    },
+    {
+      "entryId": "DOC-CRITICS",
+      "mode": "explicit-reviewed",
+      "changedSources": [
+        "research/RRG_CURRENT/04_recursive_background_generation.md",
+        "research/RRG_CURRENT/README.md",
+        "research/RRG_CURRENT/03_mathematical_core.md",
+        "research/RRG_CURRENT/02_scientific_framework.md",
+        "research/RRG_CURRENT/01_world_explanation.md"
+      ],
+      "priorEvidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root/docs/evidence/fidelity-v033/acceptance-repairs/decisions/DOC-CRITICS.json",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-CRITICS-bb2d3359ca74291abad25c9b41720631f7caf0dce872ac34b0f1fc8df7c03797-accepted.json"
+    },
+    {
+      "entryId": "DOC-EVIDENCE",
+      "mode": "explicit-reviewed",
+      "changedSources": [
+        "research/RRG_CURRENT/04_recursive_background_generation.md",
+        "research/RRG_CURRENT/03_mathematical_core.md",
+        "research/RRG_CURRENT/02_scientific_framework.md"
+      ],
+      "priorEvidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root/docs/evidence/fidelity-v033/decisions/DOC-EVIDENCE.json",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-EVIDENCE-6d088b1205f351b81203f0fcb5084a72b87042f4d441cd0b1ffc7c06ce80dc0d-accepted.json"
+    },
+    {
+      "entryId": "DOC-EXAMPLE-BRAIN",
+      "mode": "explicit-reviewed",
+      "changedSources": [
+        "research/RRG_CURRENT/04_recursive_background_generation.md",
+        "research/RRG_CURRENT/03_mathematical_core.md",
+        "research/RRG_CURRENT/02_scientific_framework.md",
+        "research/RRG_CURRENT/01_world_explanation.md"
+      ],
+      "priorEvidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root/docs/evidence/fidelity-v033/acceptance-repairs/decisions/DOC-EXAMPLE-BRAIN.json",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-EXAMPLE-BRAIN-8af71f7dc0cc009da7263f1ae47854e81d920891f9428085365952c9faaad7dd-accepted.json"
+    },
+    {
+      "entryId": "DOC-EXAMPLE-CARBON-ARRANGEMENT",
+      "mode": "explicit-reviewed",
+      "changedSources": [
+        "research/RRG_CURRENT/04_recursive_background_generation.md",
+        "research/RRG_CURRENT/02_scientific_framework.md",
+        "research/RRG_CURRENT/01_world_explanation.md"
+      ],
+      "priorEvidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root/docs/evidence/fidelity-v033/acceptance-repairs/decisions/DOC-EXAMPLE-CARBON-ARRANGEMENT.json",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-EXAMPLE-CARBON-ARRANGEMENT-04c1ba9b84e017e2803be9b84edfd79e73a60b1622b31c49a21494dccf05ec5f-accepted.json"
+    },
+    {
+      "entryId": "DOC-EXAMPLE-CELL",
+      "mode": "explicit-reviewed",
+      "changedSources": [
+        "research/RRG_CURRENT/04_recursive_background_generation.md",
+        "research/RRG_CURRENT/02_scientific_framework.md",
+        "research/RRG_CURRENT/01_world_explanation.md"
+      ],
+      "priorEvidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root/docs/evidence/fidelity-v033/acceptance-repairs/decisions/DOC-EXAMPLE-CELL.json",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-EXAMPLE-CELL-974bfbcfb347f7331638c862c6c2ac5c7a231e6ddd7a80afc6f1ddb1da8e4053-accepted.json"
+    },
+    {
+      "entryId": "DOC-EXAMPLE-FIRST-STRUCTURES",
+      "mode": "explicit-reviewed",
+      "changedSources": [
+        "research/RRG_CURRENT/04_recursive_background_generation.md",
+        "research/RRG_CURRENT/README.md",
+        "research/RRG_CURRENT/02_scientific_framework.md",
+        "research/RRG_CURRENT/01_world_explanation.md"
+      ],
+      "priorEvidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root/docs/evidence/fidelity-v033/acceptance-repairs/decisions/DOC-EXAMPLE-FIRST-STRUCTURES.json",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-EXAMPLE-FIRST-STRUCTURES-6b4410ab822289e80cba7ccb9cf5eeff3f025e1a3d397ee575f874e81c016c39-accepted.json"
+    },
+    {
+      "entryId": "DOC-EXAMPLE-LIFE",
+      "mode": "explicit-reviewed",
+      "changedSources": [
+        "research/RRG_CURRENT/04_recursive_background_generation.md",
+        "research/RRG_CURRENT/02_scientific_framework.md",
+        "research/RRG_CURRENT/01_world_explanation.md"
+      ],
+      "priorEvidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root/docs/evidence/fidelity-v033/acceptance-repairs/decisions/DOC-EXAMPLE-LIFE.json",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-EXAMPLE-LIFE-1fa656c0f8f9f85e564d16c93e8a7009449d25d01f9cef3a4cf142ecb8900816-accepted.json"
+    },
+    {
+      "entryId": "DOC-EXAMPLE-MOLECULE",
+      "mode": "explicit-reviewed",
+      "changedSources": [
+        "research/RRG_CURRENT/04_recursive_background_generation.md",
+        "research/RRG_CURRENT/02_scientific_framework.md",
+        "research/RRG_CURRENT/01_world_explanation.md"
+      ],
+      "priorEvidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root/docs/evidence/fidelity-v033/acceptance-repairs/decisions/DOC-EXAMPLE-MOLECULE.json",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-EXAMPLE-MOLECULE-7cb52ad31e21abcbfc66a1021657af42851edb637a91688ddfa9314d2e18c402-accepted.json"
+    },
+    {
+      "entryId": "DOC-EXAMPLE-STAR",
+      "mode": "explicit-reviewed",
+      "changedSources": [
+        "research/RRG_CURRENT/04_recursive_background_generation.md",
+        "research/RRG_CURRENT/02_scientific_framework.md",
+        "research/RRG_CURRENT/01_world_explanation.md"
+      ],
+      "priorEvidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root/docs/evidence/fidelity-v033/acceptance-repairs/decisions/DOC-EXAMPLE-STAR.json",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-EXAMPLE-STAR-0743950fe3f8753248c65c80536161890c875bf0c37f74f329a32b3f00a8ac6c-accepted.json"
+    },
+    {
+      "entryId": "DOC-EXAMPLE-STRING",
+      "mode": "explicit-reviewed",
+      "changedSources": [
+        "research/RRG_CURRENT/04_recursive_background_generation.md",
+        "research/RRG_CURRENT/02_scientific_framework.md",
+        "research/RRG_CURRENT/01_world_explanation.md"
+      ],
+      "priorEvidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root/docs/evidence/fidelity-v033/acceptance-repairs/decisions/DOC-EXAMPLE-STRING.json",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-EXAMPLE-STRING-1cc584a5c0304407f45fa76174386424e36a97b496817c11240a64e0bd95bd6c-accepted.json"
+    },
+    {
+      "entryId": "DOC-EXAMPLE-WATER",
+      "mode": "explicit-reviewed",
+      "changedSources": [
+        "research/RRG_CURRENT/04_recursive_background_generation.md",
+        "research/RRG_CURRENT/02_scientific_framework.md",
+        "research/RRG_CURRENT/01_world_explanation.md"
+      ],
+      "priorEvidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root/docs/evidence/fidelity-v033/acceptance-repairs/decisions/DOC-EXAMPLE-WATER.json",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-EXAMPLE-WATER-20158ed7734745d26aff8ba5b6c95cc33d709a3e1f3438b1a5b519e63ebf0bc9-accepted.json"
+    },
+    {
+      "entryId": "DOC-EXAMPLES",
+      "mode": "explicit-reviewed",
+      "changedSources": [
+        "research/RRG_CURRENT/04_recursive_background_generation.md",
+        "research/RRG_CURRENT/02_scientific_framework.md",
+        "research/RRG_CURRENT/01_world_explanation.md"
+      ],
+      "priorEvidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root/docs/evidence/fidelity-v033/acceptance-repairs/decisions/DOC-EXAMPLES.json",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-EXAMPLES-c8c8fb3824b90c77223064e945779c10909a14e53764f14696f50df682d9b731-accepted.json"
+    },
+    {
+      "entryId": "DOC-EXPERIMENTS",
+      "mode": "explicit-reviewed",
+      "changedSources": [
+        "research/RRG_CURRENT/04_recursive_background_generation.md",
+        "research/RRG_CURRENT/03_mathematical_core.md",
+        "research/RRG_CURRENT/02_scientific_framework.md"
+      ],
+      "priorEvidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root/docs/evidence/fidelity-v033/decisions/DOC-EXPERIMENTS.json",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-EXPERIMENTS-6ab108e90c0f4fff2d266d5f7d408cc928e123e346229d4d68278c6c8dd94079-accepted.json"
+    },
+    {
+      "entryId": "DOC-GLOSSARY",
+      "mode": "explicit-reviewed",
+      "changedSources": [
+        "research/RRG_CURRENT/04_recursive_background_generation.md",
+        "research/RRG_CURRENT/01_world_explanation.md"
+      ],
+      "priorEvidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root/docs/evidence/fidelity-v033/acceptance-repairs/decisions/DOC-GLOSSARY.json",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-GLOSSARY-f790ef5e26dc34a0c2e5f9467514aa6e379ec01a4fbf45d429e33988513cb174-accepted.json"
+    },
+    {
+      "entryId": "DOC-HOME",
+      "mode": "explicit-reviewed",
+      "changedSources": [
+        "research/RRG_CURRENT/04_recursive_background_generation.md",
+        "research/RRG_CURRENT/README.md",
+        "research/RRG_CURRENT/03_mathematical_core.md",
+        "research/RRG_CURRENT/02_scientific_framework.md",
+        "research/RRG_CURRENT/01_world_explanation.md"
+      ],
+      "priorEvidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root/docs/evidence/fidelity-v033/acceptance-repairs/decisions/DOC-HOME.json",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-HOME-fb78280ad50d8ac80c308c0eee1f7dc06512cd1cafc06bf82a9506b440ce3862-accepted.json"
+    },
+    {
+      "entryId": "DOC-RELATED-WORK",
+      "mode": "explicit-reviewed",
+      "changedSources": [
+        "research/RRG_CURRENT/04_recursive_background_generation.md",
+        "research/RRG_CURRENT/02_scientific_framework.md",
+        "research/RRG_CURRENT/01_world_explanation.md"
+      ],
+      "priorEvidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root/docs/evidence/fidelity-v033/acceptance-repairs/decisions/DOC-RELATED-WORK.json",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-RELATED-WORK-ce1993befa116ce01402259c5ad7d922df92d7b824cdb060bbaa7270b829c2aa-accepted.json"
+    },
+    {
+      "entryId": "DOC-SOURCE-LINKS",
+      "mode": "explicit-reviewed",
+      "changedSources": [
+        "research/RRG_CURRENT/04_recursive_background_generation.md",
+        "research/RRG_CURRENT/02_scientific_framework.md"
+      ],
+      "priorEvidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root/docs/evidence/fidelity-v033/decisions/DOC-SOURCE-LINKS.json",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-SOURCE-LINKS-6189bc7c117bbcb82a24e523cd34158389c3640c59971a38ba0e899451ffd803-accepted.json"
+    },
+    {
+      "entryId": "DOC-START",
+      "mode": "explicit-reviewed",
+      "changedSources": [
+        "research/RRG_CURRENT/04_recursive_background_generation.md",
+        "research/RRG_CURRENT/README.md",
+        "research/RRG_CURRENT/03_mathematical_core.md",
+        "research/RRG_CURRENT/02_scientific_framework.md",
+        "research/RRG_CURRENT/01_world_explanation.md"
+      ],
+      "priorEvidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root/docs/evidence/fidelity-v033/acceptance-repairs/decisions/DOC-START.json",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-START-75b6b43fc08275924e6467c9ca83deec1f4b6539791f6d06772325ccfa3a6b8a-accepted.json"
+    },
+    {
+      "entryId": "DOC-LIBRARY",
+      "mode": "explicit-reviewed",
+      "changedSources": [
+        "research/RRG_CURRENT/04_recursive_background_generation.md",
+        "research/RRG_CURRENT/03_mathematical_core.md",
+        "research/RRG_CURRENT/02_scientific_framework.md"
+      ],
+      "priorEvidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root/docs/evidence/fidelity-v033/decisions/DOC-LIBRARY.json",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-LIBRARY-8570b44fa71b668ec0c9c1f1fa27802f3bd2d3a764806f2a09357c001e3c88c6-accepted.json"
+    },
+    {
+      "entryId": "DOC-USES",
+      "mode": "explicit-reviewed",
+      "changedSources": [
+        "research/RRG_CURRENT/04_recursive_background_generation.md",
+        "research/RRG_CURRENT/03_mathematical_core.md",
+        "research/RRG_CURRENT/02_scientific_framework.md",
+        "research/RRG_CURRENT/01_world_explanation.md"
+      ],
+      "priorEvidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root/docs/evidence/fidelity-v033/acceptance-repairs/decisions/DOC-USES.json",
+      "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-USES-10a1d66579f3a72ce99439b2dd25a1d97a832dd36dfed92493ee2dbe92d26106-accepted.json"
+    }
+  ],
+  "pending": []
+}

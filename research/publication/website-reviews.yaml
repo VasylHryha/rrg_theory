@@ -2,192 +2,192 @@
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "DOC-CONCEPT-GEOMETRY",
-    "fingerprint": "320c6dba7931cefd6473aa425ce9722c00fc5b4964ed8a87032598164fd2f160",
+    "fingerprint": "42a19f8521d2cfbc89b874c53de14695ab7f8df53ac4bed245f1a6f6146a0d1c",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:35:05.037Z",
+    "reviewedAt": "2026-12-25T15:25:21.788Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/acceptance-repairs/decisions/DOC-CONCEPT-GEOMETRY.json",
-    "evidenceSha256": "0676cba30a0cf3fec3ae8addc67cf09fb5b82b838ea0a11051f1d65d4366e975"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-CONCEPT-GEOMETRY-42a19f8521d2cfbc89b874c53de14695ab7f8df53ac4bed245f1a6f6146a0d1c-accepted.json",
+    "evidenceSha256": "fd42f5290bcf768427abb6ee7581b64c91f2768ba104b85b296f63d7cad36262"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "DOC-HOME",
-    "fingerprint": "12da8943d059d9fc9cd3573774d9f4a60bb2e0db19790b24bdee5312267e2036",
+    "fingerprint": "fb78280ad50d8ac80c308c0eee1f7dc06512cd1cafc06bf82a9506b440ce3862",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:35:05.037Z",
+    "reviewedAt": "2026-12-25T15:25:26.051Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/acceptance-repairs/decisions/DOC-HOME.json",
-    "evidenceSha256": "76aee5440244742268ea442e21abe323fdc72e1b2e08ecfb6548a7568e7c65fe"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-HOME-fb78280ad50d8ac80c308c0eee1f7dc06512cd1cafc06bf82a9506b440ce3862-accepted.json",
+    "evidenceSha256": "391f8121ae14597c0d5e3b7b89cfb55f68357027ce3d46fc62ffa2e8407261ea"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "DOC-START",
-    "fingerprint": "e8962b20454f44df08e1e3c19258312a3d896daf3d5bbd16f5e957e6ce5d19e2",
+    "fingerprint": "75b6b43fc08275924e6467c9ca83deec1f4b6539791f6d06772325ccfa3a6b8a",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:35:05.037Z",
+    "reviewedAt": "2026-12-25T15:25:26.381Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/acceptance-repairs/decisions/DOC-START.json",
-    "evidenceSha256": "200d3a044accafa34ca8530382814c6bfe31c7be9d60d910c5120dd48e1099d2"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-START-75b6b43fc08275924e6467c9ca83deec1f4b6539791f6d06772325ccfa3a6b8a-accepted.json",
+    "evidenceSha256": "799fd061c22276d2fb2a596d903c67e18c4073cca6ad9abcd37e9a4014ec4dda"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "DOC-EXAMPLES",
-    "fingerprint": "9d230f4b8b40afac863314e53db4aeac061760f3f73d7b6496c68c8cb9c387c6",
+    "fingerprint": "c8c8fb3824b90c77223064e945779c10909a14e53764f14696f50df682d9b731",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:35:05.037Z",
+    "reviewedAt": "2026-12-25T15:25:25.836Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/acceptance-repairs/decisions/DOC-EXAMPLES.json",
-    "evidenceSha256": "d79d8a0b493b08114a937cf8f75cc95fb92f05a514243cf12323dc6e850165f4"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-EXAMPLES-c8c8fb3824b90c77223064e945779c10909a14e53764f14696f50df682d9b731-accepted.json",
+    "evidenceSha256": "032c5b158d3d7ea982d548cf78663e788ca19e2ac9641e97c580379cd67b1c9e"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "DOC-CONCEPTS",
-    "fingerprint": "fbca12896354a7a530f7f806692d1804adea4272e4bfe0ae7763933e772f5cea",
+    "fingerprint": "055bb55b5c4441404edf676098eeff93cdedd141598a50e019fe971e4ba21bc4",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:35:05.037Z",
+    "reviewedAt": "2026-12-25T15:25:25.450Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/acceptance-repairs/decisions/DOC-CONCEPTS.json",
-    "evidenceSha256": "f69d8c66970e6186c5e1db0d59da196a301d42b9a94aa5a05c5587d2f6fb05f0"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-CONCEPTS-055bb55b5c4441404edf676098eeff93cdedd141598a50e019fe971e4ba21bc4-accepted.json",
+    "evidenceSha256": "9cfb7270dc227cdbb7a3fedb2a49bc0d2bd5a1d6e232d089f0c17d34c9187fa4"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "DOC-EXAMPLE-WATER",
-    "fingerprint": "2409b12f347cb81c6dcdbc19ef7d1ee6c1cb5b522841bdbe207785506c455b40",
+    "fingerprint": "20158ed7734745d26aff8ba5b6c95cc33d709a3e1f3438b1a5b519e63ebf0bc9",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:35:05.037Z",
+    "reviewedAt": "2026-12-25T15:25:25.777Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/acceptance-repairs/decisions/DOC-EXAMPLE-WATER.json",
-    "evidenceSha256": "a10ccada4e3315409a61f19d674526c866ca464ec93eb163761d86fd45d16f97"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-EXAMPLE-WATER-20158ed7734745d26aff8ba5b6c95cc33d709a3e1f3438b1a5b519e63ebf0bc9-accepted.json",
+    "evidenceSha256": "e1424c7bb3c1e963b746549b3c13fd8b5b957428dfb0417a8b15b3626852eec6"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "DOC-EXAMPLE-STRING",
-    "fingerprint": "15dd8a8d3ed6bf98e4359f27b55cb8fd12de6d3b0ed4ec911520fa01bbb39f91",
+    "fingerprint": "1cc584a5c0304407f45fa76174386424e36a97b496817c11240a64e0bd95bd6c",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:35:05.037Z",
+    "reviewedAt": "2026-12-25T15:25:25.770Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/acceptance-repairs/decisions/DOC-EXAMPLE-STRING.json",
-    "evidenceSha256": "1b2e97e05b2ed1639e5e88dd85d52286547cd6fd7ca9dbdfda4fb5e020da0c06"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-EXAMPLE-STRING-1cc584a5c0304407f45fa76174386424e36a97b496817c11240a64e0bd95bd6c-accepted.json",
+    "evidenceSha256": "ccb65f67e575afb4d3061270cfc06ad95b84abcf580265a82f4010e9e6f1fd2b"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "DOC-EXAMPLE-MOLECULE",
-    "fingerprint": "2c68c962f6661d228b51fed418e57897754d5d6288fe03f14057f1de5dddace8",
+    "fingerprint": "7cb52ad31e21abcbfc66a1021657af42851edb637a91688ddfa9314d2e18c402",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:35:05.037Z",
+    "reviewedAt": "2026-12-25T15:25:25.742Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/acceptance-repairs/decisions/DOC-EXAMPLE-MOLECULE.json",
-    "evidenceSha256": "3d08574aa6ae8281c7a7a2850313f37fc1fdb3be14d274ee3f6a46b45e4713cd"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-EXAMPLE-MOLECULE-7cb52ad31e21abcbfc66a1021657af42851edb637a91688ddfa9314d2e18c402-accepted.json",
+    "evidenceSha256": "6dfcadbaf8dcb855ddbf6db17f1f80e1dd063bf92a5f2b2f80178cafb9cb69d0"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "DOC-EXAMPLE-STAR",
-    "fingerprint": "3c46be920387bc0111fb14d04917aa823736aba9a47d013b2b25692edb9a1270",
+    "fingerprint": "0743950fe3f8753248c65c80536161890c875bf0c37f74f329a32b3f00a8ac6c",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:35:05.037Z",
+    "reviewedAt": "2026-12-25T15:25:25.762Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/acceptance-repairs/decisions/DOC-EXAMPLE-STAR.json",
-    "evidenceSha256": "478a77461d703662125b98c3b3d8c66ec7bb860b8f7dfde78fbe49ab444ba78a"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-EXAMPLE-STAR-0743950fe3f8753248c65c80536161890c875bf0c37f74f329a32b3f00a8ac6c-accepted.json",
+    "evidenceSha256": "c62b548b3bda885c0de015e6664b3bd9a98c5769d49bce3346b17b7aeb9ad233"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "DOC-EXAMPLE-LIFE",
-    "fingerprint": "09182aa9f6fc13f2ce65ca7399825edc6cd9446dcc17b97d2212e3cfd5ecb60d",
+    "fingerprint": "1fa656c0f8f9f85e564d16c93e8a7009449d25d01f9cef3a4cf142ecb8900816",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:35:05.037Z",
+    "reviewedAt": "2026-12-25T15:25:25.733Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/acceptance-repairs/decisions/DOC-EXAMPLE-LIFE.json",
-    "evidenceSha256": "d125787e33e5db598f6f94083d82f5994929fde646b17260c0ba461bbeb51909"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-EXAMPLE-LIFE-1fa656c0f8f9f85e564d16c93e8a7009449d25d01f9cef3a4cf142ecb8900816-accepted.json",
+    "evidenceSha256": "2bd03ae75074a605fa5ce97c993a11da6f1baa773705fa0c68e5a3b6f4554a12"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "DOC-EXAMPLE-CELL",
-    "fingerprint": "c92d2259d0602f925da433ea52f0cfd4bce87b38d3a06e60740d77502d7b168e",
+    "fingerprint": "974bfbcfb347f7331638c862c6c2ac5c7a231e6ddd7a80afc6f1ddb1da8e4053",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:35:05.037Z",
+    "reviewedAt": "2026-12-25T15:25:25.640Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/acceptance-repairs/decisions/DOC-EXAMPLE-CELL.json",
-    "evidenceSha256": "520879d3a9c575c8c03d1cd0551959b49e161279cba64a4a64541fc96b324965"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-EXAMPLE-CELL-974bfbcfb347f7331638c862c6c2ac5c7a231e6ddd7a80afc6f1ddb1da8e4053-accepted.json",
+    "evidenceSha256": "e2e96d62206ca5742701237dacc6191875a353c9384faf322da9fe690a0edf77"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "DOC-CONCEPT-STABILITY",
-    "fingerprint": "3fe21594cb2605309aa888ddb1f3db7101633030bd14a1bf0f9a0b9273ab4782",
+    "fingerprint": "24a5396b0e0ed98721b2bfea23b104fe1c858507ab107073be95f06915b5eb4b",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:35:05.037Z",
+    "reviewedAt": "2026-12-25T15:25:25.420Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/acceptance-repairs/decisions/DOC-CONCEPT-STABILITY.json",
-    "evidenceSha256": "a5cd166eb728ca1dc9be203ae61c6d2e3bd8e6dc37d75b6e4801134d8cb06a31"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-CONCEPT-STABILITY-24a5396b0e0ed98721b2bfea23b104fe1c858507ab107073be95f06915b5eb4b-accepted.json",
+    "evidenceSha256": "24f1df857a0f092516baa1eba71cb0c4c3e66cfec7e2db5a225ed9cea3cba0f8"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "DOC-CONCEPT-RECURSION",
-    "fingerprint": "a54db43633f4d8936197b0eabe49bc9dc13a55901cef73448d9ec294aa847e6c",
+    "fingerprint": "4f48d4eef45d84151775305769947a32b29c061169b943e1d5207b39538d640a",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:35:05.037Z",
+    "reviewedAt": "2026-12-25T15:25:25.345Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/acceptance-repairs/decisions/DOC-CONCEPT-RECURSION.json",
-    "evidenceSha256": "b9a097318a6e5f8520ceaab5ff1d0c0b8c5b0f28e33a1fb932680e05e68620a5"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-CONCEPT-RECURSION-4f48d4eef45d84151775305769947a32b29c061169b943e1d5207b39538d640a-accepted.json",
+    "evidenceSha256": "b08e4d445afd6931ad1b4cfe335b62bfda8ff7fc930f56debef72bf783b0d777"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "DOC-CONCEPT-INTERACTIONS",
-    "fingerprint": "1d1a4b53bf49966a9bc5db41ccf2086e35709e03df5a558d06db261066c3130c",
+    "fingerprint": "8a6d341e7a84e22d197d0b67ee2fd105b7dcff0324e69ba8000fbd8099101a92",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:35:05.037Z",
+    "reviewedAt": "2026-12-25T15:25:25.336Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/acceptance-repairs/decisions/DOC-CONCEPT-INTERACTIONS.json",
-    "evidenceSha256": "1ee2c6c48e865b53fa7784779a582105114c803231c04b5815e6eb94d7e8d8c0"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-CONCEPT-INTERACTIONS-8a6d341e7a84e22d197d0b67ee2fd105b7dcff0324e69ba8000fbd8099101a92-accepted.json",
+    "evidenceSha256": "a88f2eafebe6ade8bc0c4bb522225d8666677dc729230f0d6761cca03a2c4d17"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "DOC-CORE",
-    "fingerprint": "6b40ef0ae7d1be4b7f10967e6be18b3870c9e4f36dfeda57eb03ef60d7926686",
+    "fingerprint": "69a9a39897c134a0a631dd204d06a82363d537244ccd3bb968e263805ff4c373",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:17:28.087Z",
+    "reviewedAt": "2026-12-25T15:25:21.814Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/decisions/DOC-CORE.json",
-    "evidenceSha256": "51336eafc94c63435b6dae3c4f7a5467c673e8af6441ca6a768b8065a4d62878"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-CORE-69a9a39897c134a0a631dd204d06a82363d537244ccd3bb968e263805ff4c373-accepted.json",
+    "evidenceSha256": "f1dd9d98e46abbc54d3ce6a90cb4f6a02aa856807f98cd287f3a1e4e02a5359d"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "DOC-CONTROL",
-    "fingerprint": "df57fedba3b848541f4eca78d737b523d85d9c24e54d1d227eb0634560e077f8",
+    "fingerprint": "cc7ae46a15095b30c2836df242e32cc563a253a94e5b1c31f3ddd757cff7862f",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:17:28.087Z",
+    "reviewedAt": "2026-12-25T15:25:21.827Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/decisions/DOC-CONTROL.json",
-    "evidenceSha256": "b644b7c9378aab3de72a7834c79a8b0ce422d5c3395361f57b6270eae42d1f1f"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-CONTROL-cc7ae46a15095b30c2836df242e32cc563a253a94e5b1c31f3ddd757cff7862f-accepted.json",
+    "evidenceSha256": "c67d6ee066912f8acf01023aa18cda74de1de95a0d6bf50a90a46c2cd9379cdb"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "DOC-FRAMEWORK",
-    "fingerprint": "89a1c9d416b6997a8db0c555f05b111a63e7a001400a48cf40512555b17b45da",
+    "fingerprint": "43707a2a43583d26d1bb92b349b9b3ab6a0e6543a8ffe764d7fb5a10a47b0a2d",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:17:28.087Z",
+    "reviewedAt": "2026-12-25T15:25:22.124Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/decisions/DOC-FRAMEWORK.json",
-    "evidenceSha256": "d2d670ccb25023ca75e5a660298aa83b576f5fd3e42a69b4b455d2cf9c8ccb8c"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-FRAMEWORK-43707a2a43583d26d1bb92b349b9b3ab6a0e6543a8ffe764d7fb5a10a47b0a2d-accepted.json",
+    "evidenceSha256": "330e1cc6bbd3ad7975f6c87904f39e9febea7105999695660f3520a4b01ff070"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "DOC-MATH",
-    "fingerprint": "f7aab61220b5c6238d2b5d2222369a1d1e2cc93d0cb25dd6cec850bb988221af",
+    "fingerprint": "bfd9c13cca3f74e5c6afd58292f16e5ca7c6c48aff363a938039352ea84971da",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:17:28.087Z",
+    "reviewedAt": "2026-12-25T15:25:22.869Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/decisions/DOC-MATH.json",
-    "evidenceSha256": "3530654d28c550f61c1a49283338f26d58de6dedf83517c220b7bf4eea09a59c"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-MATH-bfd9c13cca3f74e5c6afd58292f16e5ca7c6c48aff363a938039352ea84971da-accepted.json",
+    "evidenceSha256": "94c44cc155dc6c261997e013f8a49f11bbaaf4a058882e9810bda4db6f6dc526"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "DOC-STATUS",
-    "fingerprint": "49bf0b5db58ec9705e09f7a776c642ecd670f8942358515b705c97ec5818a713",
+    "fingerprint": "f0f7294534ffcb9dbbbd19f7d4f767805c43b82b8e88c5f9ec717bc78be610b1",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:17:28.087Z",
+    "reviewedAt": "2026-12-25T15:25:21.775Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/decisions/DOC-STATUS.json",
-    "evidenceSha256": "a0df76b7f75f2732b9d795f22d30b5a6fda4df164b8bcf336ea1c9b858f572b3"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-STATUS-f0f7294534ffcb9dbbbd19f7d4f767805c43b82b8e88c5f9ec717bc78be610b1-accepted.json",
+    "evidenceSha256": "759fd7827dc29db0cfceefc7e9fc71e0473529b83f71e87d5dd43f476af2ef47"
   },
   {
     "purpose": "website-source-fidelity/1",
@@ -222,152 +222,152 @@
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "DOC-OPEN-PROBLEMS",
-    "fingerprint": "ef05f6c646836ac8576d388f566f016782b5874e1b0e7edde4dad3e2c3d2d01c",
+    "fingerprint": "a00e4116a5d151bea0db1b18f82e525f42928e62d88e9fb58165517352d5eb03",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:17:28.087Z",
+    "reviewedAt": "2026-12-25T15:25:22.921Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/decisions/DOC-OPEN-PROBLEMS.json",
-    "evidenceSha256": "2482c902de24c901cc32fd601d5566c728903752bb03d68b78c3f740be384e33"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-OPEN-PROBLEMS-a00e4116a5d151bea0db1b18f82e525f42928e62d88e9fb58165517352d5eb03-accepted.json",
+    "evidenceSha256": "3cccaef6f34f34546957d8a3a56fc034ad7f123bd5f6bbeb3d2d199d3e4425db"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "DOC-SOURCE-CHANGES",
-    "fingerprint": "44c26dc2743069db556f98fac0be320339dbfce09a9f6232b8a6a2e3b606226e",
+    "fingerprint": "077adfc044f2d7b8673fb8e5b1662cb076ebaf4f4061f5fee9becfa4f80bc158",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:17:28.087Z",
+    "reviewedAt": "2026-12-25T15:09:16.418Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/decisions/DOC-SOURCE-CHANGES.json",
-    "evidenceSha256": "d870fcb037fbd53893f5d4e47948b03dcf07456f381307f5517c89ebdaf69a20"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-SOURCE-CHANGES-077adfc044f2d7b8673fb8e5b1662cb076ebaf4f4061f5fee9becfa4f80bc158-accepted.json",
+    "evidenceSha256": "7ffe4b2a5132723844a4083bb9bf74ef495188fe098306e4a30027f691c091cb"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "DOC-EVIDENCE",
-    "fingerprint": "3babc170324fbd9948452b9eebb879f9ab9f6cf6cf6cd7591b1778d05eae2029",
+    "fingerprint": "6d088b1205f351b81203f0fcb5084a72b87042f4d441cd0b1ffc7c06ce80dc0d",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:17:28.087Z",
+    "reviewedAt": "2026-12-25T15:25:25.567Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/decisions/DOC-EVIDENCE.json",
-    "evidenceSha256": "3707947ec662a8df9f7839090b70823be1d9dfc281bb0c3b9d82542669b1aba8"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-EVIDENCE-6d088b1205f351b81203f0fcb5084a72b87042f4d441cd0b1ffc7c06ce80dc0d-accepted.json",
+    "evidenceSha256": "7de1320d33362f979b671431bf6efee23d418bf89d1c6afc9556a7971cf598d6"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "DOC-LIBRARY",
-    "fingerprint": "a566064a53cdee4515ae10bca48894dfd0df718199f54e1f23b5a699dea983af",
+    "fingerprint": "8570b44fa71b668ec0c9c1f1fa27802f3bd2d3a764806f2a09357c001e3c88c6",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:17:28.087Z",
+    "reviewedAt": "2026-12-25T15:25:26.407Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/decisions/DOC-LIBRARY.json",
-    "evidenceSha256": "1f561c31b1ccf966a18ee69c30e33b3a25e05d975370c40e5aa4bb246b34fc97"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-LIBRARY-8570b44fa71b668ec0c9c1f1fa27802f3bd2d3a764806f2a09357c001e3c88c6-accepted.json",
+    "evidenceSha256": "8adc3521644c7b8e3713a3261f5eceacfe63b1e2c94a7656d9bc5b78a6fbfd94"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "UT-D01",
-    "fingerprint": "0eed7b607faf011aa99d4e1f343bfa0e991c175fa0deb360d84b40a0a722185a",
+    "fingerprint": "494461ee4dfb4a25b915ae108e901425381dd3b159a55a9404de0679e91a75e0",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:17:28.087Z",
+    "reviewedAt": "2026-12-25T15:09:18.615Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/decisions/UT-D01.json",
-    "evidenceSha256": "ab9872299620babcc024a5559dd8feb543b098bbf24d66aa1a89f8f9880b885b"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-D01-494461ee4dfb4a25b915ae108e901425381dd3b159a55a9404de0679e91a75e0-accepted.json",
+    "evidenceSha256": "2fde83c518e1796950fb7176115106dcfecf876f994831a3cbe5ae9670b28ba9"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "UT-D02",
-    "fingerprint": "7f59f414ba88939b2eab8604a08d2ffb2bf603ccee7c2401483727ffed352ec8",
+    "fingerprint": "793c93eddb3199f997c0612f71121fd7825c462ffcbba20847769f77cbf31edd",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:17:28.087Z",
+    "reviewedAt": "2026-12-25T15:09:18.621Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/decisions/UT-D02.json",
-    "evidenceSha256": "086678098e3c4bc470a4812d0038ccc04731280be81e593d737eb0c152331897"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-D02-793c93eddb3199f997c0612f71121fd7825c462ffcbba20847769f77cbf31edd-accepted.json",
+    "evidenceSha256": "b9491f4167d68092565504bebf268d1038f2d287e9f8dc45c8a78f7a6405cfd3"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "UT-D03",
-    "fingerprint": "db766bae4a53624d2f7eaad317efe56b159f88bb835405a00202e144d2bf220d",
+    "fingerprint": "569ae44f2c1b7bd0807997129b210592527331aa10d0e5ecdb38ed43bf546258",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:17:28.087Z",
+    "reviewedAt": "2026-12-25T15:09:18.643Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/decisions/UT-D03.json",
-    "evidenceSha256": "96f3ac96cdba1f1b7cb66173ccaac0142ae68c87587b7611f2892fb884d5e926"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-D03-569ae44f2c1b7bd0807997129b210592527331aa10d0e5ecdb38ed43bf546258-accepted.json",
+    "evidenceSha256": "41233c52be034a099cfe93301c311a72dc578af7b6b3910c0f28ce015f674c0b"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "UT-D04",
-    "fingerprint": "1ae42b94afb47f258cfab695543b219e345bafd9c0b5e421e4b7dc32dcf9c777",
+    "fingerprint": "b28d4bf3eb3890ed8573297b836907c9af1a914d41d3d5ab741a6e5dd66b000d",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:17:28.087Z",
+    "reviewedAt": "2026-12-25T15:09:18.685Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/decisions/UT-D04.json",
-    "evidenceSha256": "9c682c127537d78e992b30dfa21a79edf3dee038b0594fd9bbf1fc6131f3cefb"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-D04-b28d4bf3eb3890ed8573297b836907c9af1a914d41d3d5ab741a6e5dd66b000d-accepted.json",
+    "evidenceSha256": "96ce28de1a905db2a1f27390a08b40f458c3c835372b5b73f82f9d83bb320508"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "UT-D05",
-    "fingerprint": "ce6d76e600011059d081ded0dc8a559bc623fa7272118a50991a3e09a5f2f250",
+    "fingerprint": "0a8352e1d8bca3bf29c9b62c1ca3169d4d9f84b73c758da986ed4b4c85ba47fe",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:17:28.087Z",
+    "reviewedAt": "2026-12-25T15:09:18.699Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/decisions/UT-D05.json",
-    "evidenceSha256": "7e4a24937c77d5980b613d76cce287c79be2c4f6787760cadefdea7ca1e5735f"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-D05-0a8352e1d8bca3bf29c9b62c1ca3169d4d9f84b73c758da986ed4b4c85ba47fe-accepted.json",
+    "evidenceSha256": "631af9df5207988003bd6c651441951841ff80b6ff7fc61590c8f902330a80eb"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "UT-D06",
-    "fingerprint": "dbda6ab4e16f4235716c2a45dbeeacade39bdeb84e743edc661c83f6ccfcca12",
+    "fingerprint": "6d28c8765ef469af24671b21b7b07ec7e261d98a8c61a4667ba74b482faa8701",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:17:28.087Z",
+    "reviewedAt": "2026-12-25T15:09:18.737Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/decisions/UT-D06.json",
-    "evidenceSha256": "e6ce3378b1757fb9b2c9dedd1326bb8134f321eb778e5053bff97eced9648605"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-D06-6d28c8765ef469af24671b21b7b07ec7e261d98a8c61a4667ba74b482faa8701-accepted.json",
+    "evidenceSha256": "d54cedd5a022e35c70a4252b9807752ebe651edc1de538068cfc02a61ba8c5ed"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "UT-D07",
-    "fingerprint": "fdf3837d3ef0b72ed371575c182f860718f3edd75253e3d9f91751df2ccac399",
+    "fingerprint": "12b78468e8e0b2c9c5436fd0ef8d34b8d27bac159dbf476c99af020be7be2b65",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:17:28.087Z",
+    "reviewedAt": "2026-12-25T15:09:18.763Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/decisions/UT-D07.json",
-    "evidenceSha256": "eec379f9cac185727d555bd656ce2c2cbece28baf64199e625741d837feea9f1"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-D07-12b78468e8e0b2c9c5436fd0ef8d34b8d27bac159dbf476c99af020be7be2b65-accepted.json",
+    "evidenceSha256": "53131075d1879ea0e4082f195a0afc20fb0eac488e6e03d25c9572b6f326a1f5"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "UT-D08",
-    "fingerprint": "e37bf971c4f27a927c3ee9e8f7f110ca257346e3623a26092b9b423a89c4559d",
+    "fingerprint": "25164459bfd0c2a76f18e06bc08741a59e200361bd83494e4a3e17deb74bb2c0",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:17:28.087Z",
+    "reviewedAt": "2026-12-25T15:09:18.831Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/decisions/UT-D08.json",
-    "evidenceSha256": "053eecd4b159bc21015efbf881a4de93d75522395def52a081755e81663f6338"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-D08-25164459bfd0c2a76f18e06bc08741a59e200361bd83494e4a3e17deb74bb2c0-accepted.json",
+    "evidenceSha256": "7c785fe97412bb50b3baed3983130e6921fd623597ad0c4184d78e3551326aca"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "UT-D09",
-    "fingerprint": "4a2992c9ed7e6e0d27f5fbe294da79d3d12d4cf94fd8bb197f82ac5732e2cc6a",
+    "fingerprint": "129f831fb98b971e177f78a5251e29efad3244c4c788be55b9be4ed69242f6b8",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:17:28.087Z",
+    "reviewedAt": "2026-12-25T15:09:18.851Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/decisions/UT-D09.json",
-    "evidenceSha256": "3c8fa22b7e8ffe059664004dea4228a10aecfa7681e1901423bb12eda2e7f66d"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-D09-129f831fb98b971e177f78a5251e29efad3244c4c788be55b9be4ed69242f6b8-accepted.json",
+    "evidenceSha256": "f6c62efbadb5ccdb9e089cc0bcdcb842539722e7a7ad2023c258c475e17497ca"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "UT-C01",
-    "fingerprint": "ae8ec4b8997029ba465b526e61c9e62bae7423cf7d31759730348bb7b27a2796",
+    "fingerprint": "ff51e22ff14a22d1f36aa5a8c093b7c8f0503086c71052cb10425f874de5d559",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:17:28.087Z",
+    "reviewedAt": "2026-12-25T15:09:18.870Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/decisions/UT-C01.json",
-    "evidenceSha256": "7a90144dc9fd32f47f580adad0a250ab7a6e00cf1aba892a3a98c72826554c43"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-C01-ff51e22ff14a22d1f36aa5a8c093b7c8f0503086c71052cb10425f874de5d559-accepted.json",
+    "evidenceSha256": "caeddf3a24b125fe69b82a324d549a7c4ce5e191c773cd86300460c651d4f5cd"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "UT-C02",
-    "fingerprint": "ae1afa7a9c480e0141b875a9d6e5784517e6d58aba26780c49909d2059429ac8",
+    "fingerprint": "99d20476c7c50646fc15c60482f181ea827ecd51582a308fea4822782cd25824",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:17:28.087Z",
+    "reviewedAt": "2026-12-25T15:25:24.885Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/decisions/UT-C02.json",
-    "evidenceSha256": "a396d7aa4d0d5065c0371c9072993710abf6ad3772feaf4d1188a5cfd2e80f65"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-C02-99d20476c7c50646fc15c60482f181ea827ecd51582a308fea4822782cd25824-accepted.json",
+    "evidenceSha256": "0f0cbe8ecab326ac594481110da2fba2b98fafa6760a8a7a606db9f925532416"
   },
   {
     "purpose": "website-source-fidelity/1",
@@ -552,501 +552,501 @@
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "DOC-ARTICLE-STRUCTURES",
-    "fingerprint": "10d2da158cc53e475f630b6cee626c51425fe09790f82e4fda7d248e7cc181c5",
+    "fingerprint": "3dfbba428ebafa4a94fd1841c9aaf21960f694d08322ae13e6dfb585c4484459",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:35:05.037Z",
+    "reviewedAt": "2026-12-25T15:25:25.244Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/acceptance-repairs/decisions/DOC-ARTICLE-STRUCTURES.json",
-    "evidenceSha256": "17075f26c14e8e99e643b2beff5f5e19e2614930cf59fc069f799f96a986cfd4"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-ARTICLE-STRUCTURES-3dfbba428ebafa4a94fd1841c9aaf21960f694d08322ae13e6dfb585c4484459-accepted.json",
+    "evidenceSha256": "3c85f25bf0cbde6f0c472fcf1eb9f373bd7a9e469f694e6dc185f741997828c2"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "DOC-ARTICLE-UNIT",
-    "fingerprint": "c05ac17f68f23e6c6fb765cb3bfa1607170ad72e53aa7c3f9c4839f50ba12d81",
+    "fingerprint": "a98bc6c75b2f27c51fbb6da3b9708697a6f85e5042c422263d564d7ee8b95a6a",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:35:05.037Z",
+    "reviewedAt": "2026-12-25T15:25:25.281Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/acceptance-repairs/decisions/DOC-ARTICLE-UNIT.json",
-    "evidenceSha256": "3fa12556e288bb9f6a4738c7c64349bfe2279e7503d2001c4bc66e41ed519ef8"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-ARTICLE-UNIT-a98bc6c75b2f27c51fbb6da3b9708697a6f85e5042c422263d564d7ee8b95a6a-accepted.json",
+    "evidenceSha256": "a0e3a70190452ec9e3e631e96a510f10f64a4ced165196d230178f8aa2d9be3e"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "DOC-CLAIM-COVERAGE",
-    "fingerprint": "0b86a65c730e740f0fa0ca806306ffaa2ffebc446bc09949ef3c7a5742dcf518",
+    "fingerprint": "3019d197ca09316d6f1197378861a82848d74cef6e0d655be9182713525db17e",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:17:28.087Z",
+    "reviewedAt": "2026-12-25T15:25:24.644Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/decisions/DOC-CLAIM-COVERAGE.json",
-    "evidenceSha256": "6123fffe1155583b80810f4f4c0e390bf3e55c812572d7446f9d996bf6fd265b"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-CLAIM-COVERAGE-3019d197ca09316d6f1197378861a82848d74cef6e0d655be9182713525db17e-accepted.json",
+    "evidenceSha256": "b84ab91fdc57f9c582be91b386d9f5580365fdc5866386042b523ae4d12701f9"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "DOC-BACKGROUND",
-    "fingerprint": "0f1f37ec3aa189e9edec31fabe13cffb023cacc8da8776ff2789b236936024ff",
+    "fingerprint": "c5e956d6d59292a4dbdb9e608a7737f2fba0381f72095a0c19d96889930ea648",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:17:28.087Z",
+    "reviewedAt": "2026-12-25T15:25:24.135Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/decisions/DOC-BACKGROUND.json",
-    "evidenceSha256": "5169be3a1568c3e536406434cbf86711d9b47058d891b65fd4db0e5ac4f338a1"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-BACKGROUND-c5e956d6d59292a4dbdb9e608a7737f2fba0381f72095a0c19d96889930ea648-accepted.json",
+    "evidenceSha256": "567eb7570a930eb9c17f9ecffc6a988648f5227177d414f2f7a0bf8dba54893a"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "DOC-ILLUSTRATIONS",
-    "fingerprint": "22c5fd7a02c19b10e773167bb661ede257edc7d4fddcc7c6ade899cc64aeabb8",
+    "fingerprint": "b5c8cd2d0c8b976af3af0dc2c3a2205c1914d52307df9a98b396c1769fc86b6c",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:17:28.087Z",
+    "reviewedAt": "2026-12-25T15:25:24.336Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/decisions/DOC-ILLUSTRATIONS.json",
-    "evidenceSha256": "ecc297aea027a26d599763086bb8d513041ee0a49b314d709e0a3980db9c8334"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-ILLUSTRATIONS-b5c8cd2d0c8b976af3af0dc2c3a2205c1914d52307df9a98b396c1769fc86b6c-accepted.json",
+    "evidenceSha256": "9c87e2cb2f1d49cec613df0a425520e79297e78c41034434e7f8b7d5225e3135"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "DOC-CATALOGUE",
-    "fingerprint": "79415d3e8c58aa7203c1fb00f7383f89d62674a5cea6fc8a9f9fd054676467f7",
+    "fingerprint": "52a07953161c78598ab5948257936530baf3f0d9e5acac2d9e7eec4eb1a5e4aa",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:17:28.087Z",
+    "reviewedAt": "2026-12-25T15:25:24.548Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/decisions/DOC-CATALOGUE.json",
-    "evidenceSha256": "f4fe84800270342d3d902ffa750fc0c5f3e35e944f17137508124362c24bf6be"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-CATALOGUE-52a07953161c78598ab5948257936530baf3f0d9e5acac2d9e7eec4eb1a5e4aa-accepted.json",
+    "evidenceSha256": "45e339fe74f2a7d7ccecf0961e06fe9253433c082dd1da69e6dcdea827e5ce0a"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "DOC-READING-GUIDE",
-    "fingerprint": "2fc6bace3a088212b4f0c22e025d926663e8c38a76e573829432222e0b222685",
+    "fingerprint": "beba03fbb526da3e9a38260c0ce8cb71f928d5c2fe08ce31ab32388f3e4ff3e3",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:17:28.087Z",
+    "reviewedAt": "2026-12-25T15:25:24.704Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/decisions/DOC-READING-GUIDE.json",
-    "evidenceSha256": "4f16eb1cba5277537831cdf6d3b7b776e9d8b8ed82eac332b14e2fad699b421f"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-READING-GUIDE-beba03fbb526da3e9a38260c0ce8cb71f928d5c2fe08ce31ab32388f3e4ff3e3-accepted.json",
+    "evidenceSha256": "461d872bfb520c14aaddd3720f61b6f22a6b4977856dc40652f7dc1c7d4206fd"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "DOC-AUTHORITY",
-    "fingerprint": "2cf533d72a46d9301acf68bac1d238b8653a21dc36d81050bc2de37e3768d28d",
+    "fingerprint": "f401dc9c69473f0e24b2cf2caa23006f6a9eba833a92977f663fa950befdd0db",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:17:28.087Z",
+    "reviewedAt": "2026-12-25T15:25:24.715Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/decisions/DOC-AUTHORITY.json",
-    "evidenceSha256": "184492ac89a547319a58640a27e1fbf55a6ae6635545680dcdadee7a16a33f29"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-AUTHORITY-f401dc9c69473f0e24b2cf2caa23006f6a9eba833a92977f663fa950befdd0db-accepted.json",
+    "evidenceSha256": "0887e454a180cf874a08376b23c2d926f50c0820e5069dd69c0572ade05caa11"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "DOC-FOUNDATION-ERRATA",
-    "fingerprint": "bacd5420b240a9b69aa6886b94efe6725d0a5c4980218a9ae27687d45dc4ab36",
+    "fingerprint": "1d79f189e1653ba5c6cef3e48b1df34891454a5031ff6f4a11cce6d749e5ccfb",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:17:28.087Z",
+    "reviewedAt": "2026-12-25T15:25:24.777Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/decisions/DOC-FOUNDATION-ERRATA.json",
-    "evidenceSha256": "dd232203da0194e5f68de7d1bd64f12cad3b7d57fb240aff0d65e4811fc8761f"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-FOUNDATION-ERRATA-1d79f189e1653ba5c6cef3e48b1df34891454a5031ff6f4a11cce6d749e5ccfb-accepted.json",
+    "evidenceSha256": "ba3729020092443b166bfe04c8b6cbcd64a352b395e6cbf572360c9e60c36b8f"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "UT-E101",
-    "fingerprint": "bab4c83b584df7b1f6744021b5b18224f834dd8d951971ad607cde8e5096c095",
+    "fingerprint": "3412a8933baf08d80b7ad5f94975e492c28a760c4a038071660dc5352759ba7f",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:17:28.087Z",
+    "reviewedAt": "2026-12-25T15:09:18.895Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/decisions/UT-E101.json",
-    "evidenceSha256": "c20d2c853926e5882021fe6e3b04e808c103c0eda27c8b9d6261eaf3f7bf375e"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-E101-3412a8933baf08d80b7ad5f94975e492c28a760c4a038071660dc5352759ba7f-accepted.json",
+    "evidenceSha256": "f19d1e887af697bdf88e99341ef44c6d0a0f259819d4c8fcd4b2ca415513f315"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "UT-E102",
-    "fingerprint": "a42758addb2d97b4a6a82fc5f94b449e6f61f714274d402c5854929d1076f957",
+    "fingerprint": "d76fae3bd8f83166eb353fb28390c3a401bcc56e575badd9b8bf647bb64aba9b",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:17:28.087Z",
+    "reviewedAt": "2026-12-25T15:09:18.902Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/decisions/UT-E102.json",
-    "evidenceSha256": "5106763e213e83da516baaa665adbbc0d4b342a0f98e1797559f6da5b4b6531b"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-E102-d76fae3bd8f83166eb353fb28390c3a401bcc56e575badd9b8bf647bb64aba9b-accepted.json",
+    "evidenceSha256": "b0da00be44157fe2a005ae5fadfd478d2d487e272487ac152c4ae818cee35673"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "UT-E103",
-    "fingerprint": "e975ab43bac24bf7d3a7e2fd5951ea635fbbe1542d15a12c5faa8ef282c0bb5c",
+    "fingerprint": "d303ffa3355b9c0043f4ee23122c4189c4286342ed1a282910e8dc6d78f5858f",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:17:28.087Z",
+    "reviewedAt": "2026-12-25T15:09:18.909Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/decisions/UT-E103.json",
-    "evidenceSha256": "fb5f283093424a04e6375e9e991cb1647676dd42d1d2427b509341194d7bcda7"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-E103-d303ffa3355b9c0043f4ee23122c4189c4286342ed1a282910e8dc6d78f5858f-accepted.json",
+    "evidenceSha256": "749c86577ed0c4090e6f7ca92b8f595795d8f91151b4db2e7391cd6e4d71d3a2"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "UT-E104",
-    "fingerprint": "92d9e39909f1aa90c7bd0ffdb2a6cb3f85b1c63841e0f8047e0817baf2ffbc47",
+    "fingerprint": "1da867605b1743d48bea180f5f1c008b9f1fd1d0dad69b669566d6b77bfdbe10",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:17:28.087Z",
+    "reviewedAt": "2026-12-25T15:09:18.960Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/decisions/UT-E104.json",
-    "evidenceSha256": "2d6cd32e2dd7d5e32eb4234da1e42718e69d4b0344822efed4d3021c904695e2"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-E104-1da867605b1743d48bea180f5f1c008b9f1fd1d0dad69b669566d6b77bfdbe10-accepted.json",
+    "evidenceSha256": "09321f01a55c689562ba5119a17ff8688257f6b04b5efff9319637fef38711c4"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "UT-E105",
-    "fingerprint": "bc42b0cb0379bb43af69411082a96ee5d3b51fe7fe10c827d5274d7a4f58be31",
+    "fingerprint": "9c120c4e97829e535722251ef871ad54c4785def62299b4e820569a7b1459105",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:17:28.087Z",
+    "reviewedAt": "2026-12-25T15:09:18.978Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/decisions/UT-E105.json",
-    "evidenceSha256": "718ad22c22d6c567bd0f8fb861d0b38ece5ecd9519f6947b9f1b5f17a532dfb1"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-E105-9c120c4e97829e535722251ef871ad54c4785def62299b4e820569a7b1459105-accepted.json",
+    "evidenceSha256": "3cfba17515ce70b21785c3fefbb9af83c608b43b9116aa361bc76d57b83b131a"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "UT-E106",
-    "fingerprint": "1493ed69ecae5a512afd0d486308b333d9a5a91382669a995e5169659b628de1",
+    "fingerprint": "bb5c38ebff03c50f9aae02014de019d93d202980b284d9253ab59c2c9fd208d6",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:17:28.087Z",
+    "reviewedAt": "2026-12-25T15:09:18.985Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/decisions/UT-E106.json",
-    "evidenceSha256": "a744a20faa4b8c84c42bb2ab4c5e66f4fc296486c554194dc29e6b38d1f02ea3"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-E106-bb5c38ebff03c50f9aae02014de019d93d202980b284d9253ab59c2c9fd208d6-accepted.json",
+    "evidenceSha256": "bb8474569a03ff1c14f42c2ab5dba0dcb7c82444de5bde7a7759a2459a9f3ba6"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "UT-E107",
-    "fingerprint": "bd118083c06c343bc3d153111fd87e228235cd76a5f444d7722b505dd13e5363",
+    "fingerprint": "e03cd5e08c678fefd2d2cf9e33e39e7a98db87aa16825422374a4a9f9bb13476",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:17:28.087Z",
+    "reviewedAt": "2026-12-25T15:09:18.990Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/decisions/UT-E107.json",
-    "evidenceSha256": "5ef6bda4ca964219fa61ea477af52bc734888027ac7d41387df936c741a327f0"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-E107-e03cd5e08c678fefd2d2cf9e33e39e7a98db87aa16825422374a4a9f9bb13476-accepted.json",
+    "evidenceSha256": "eb3ff33d99e2695af357615c55fbae92aade3274cea6159597ce6ed45df106ea"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "UT-E108",
-    "fingerprint": "eeb8f0282d344a2f9f21613492d1bcb90deb96db37c180a0ed874c1080c6a8ce",
+    "fingerprint": "da98c736af0f1bfc19ef4bb5dc9000f5fb63495e954c864235566b1128d22e7d",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:17:28.087Z",
+    "reviewedAt": "2026-12-25T15:25:25.006Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/decisions/UT-E108.json",
-    "evidenceSha256": "9fd97e8f160b46f6c33b73215f74f9de2bdb486c6f30a3412a02f285b5c406c5"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-E108-da98c736af0f1bfc19ef4bb5dc9000f5fb63495e954c864235566b1128d22e7d-accepted.json",
+    "evidenceSha256": "88d25e70597c424f72eacae5b1b653b75ce19e00162e0fde4adef721ec9500e2"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "UT-E109",
-    "fingerprint": "268abe459e78d67d665df1d84763c8c5bd8d0bcfc40513a97a74b0d136967e96",
+    "fingerprint": "8a8e8a9dded17da4e359055c1ec2e6c71f321d59f9d0137edd23ad6d05d2e7d5",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:17:28.087Z",
+    "reviewedAt": "2026-12-25T15:09:19.014Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/decisions/UT-E109.json",
-    "evidenceSha256": "8ce26ac908d2c2c72c001b8a6925cd4eb6221039895385ed2ea0ca72e73a6fc3"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-E109-8a8e8a9dded17da4e359055c1ec2e6c71f321d59f9d0137edd23ad6d05d2e7d5-accepted.json",
+    "evidenceSha256": "59bbef38b20d714ddcb7257cd101285dc3ccadc572351bc4d31a6c83a953df1b"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "UT-E110",
-    "fingerprint": "ee05f174c58a27a7795fb53cad630820e6784c6fbe66470cb68e4ddd682f3a61",
+    "fingerprint": "4440dd48736fb2e884b40e933c40cacb7fa8731379052e0bedc0cb05b01f5738",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:17:28.087Z",
+    "reviewedAt": "2026-12-25T15:09:19.032Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/decisions/UT-E110.json",
-    "evidenceSha256": "3806fbc053263e08e6d893399903075c69a12b038cb315d305021bba9956bca5"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-E110-4440dd48736fb2e884b40e933c40cacb7fa8731379052e0bedc0cb05b01f5738-accepted.json",
+    "evidenceSha256": "a08c567a011fa964deec619151e454cac004aaded504f165b3fd3cf1e87d8b87"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "UT-E111",
-    "fingerprint": "933677f40e7233965b392e01bc6091efab5c2aeb3ffae57ff7b38ef918394f3d",
+    "fingerprint": "440949665a9dcd086e18c0144367bd57eb70a3e94b4f5d5560fd4403deb1cf9d",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:17:28.087Z",
+    "reviewedAt": "2026-12-25T15:09:19.039Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/decisions/UT-E111.json",
-    "evidenceSha256": "ba07237bedaf3b36086ceb3f711efb4e72d9c11f2075336f2a76c2c5f3409bdb"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-E111-440949665a9dcd086e18c0144367bd57eb70a3e94b4f5d5560fd4403deb1cf9d-accepted.json",
+    "evidenceSha256": "113f633dc39ad03017a7e6158063c3739e05e45b0de6dead88706e27cb2eb6d4"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "UT-E112",
-    "fingerprint": "40a7a3b6d22fae15b87bb8edeb4df1aac1187a407b56e05909c388fcd993f736",
+    "fingerprint": "16d840c960af174f60b77bb93397eff1eb74305ce03b836bb4d8cada5caa552e",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:17:28.087Z",
+    "reviewedAt": "2026-12-25T15:09:19.044Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/decisions/UT-E112.json",
-    "evidenceSha256": "90eb6a5f1d249a1504f82990841b38b276303471d89d5800ee5b533466043800"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-E112-16d840c960af174f60b77bb93397eff1eb74305ce03b836bb4d8cada5caa552e-accepted.json",
+    "evidenceSha256": "15a85b363c7a64e065dbbb2eff0ebfbb8bcce5fa1f7b0ba661bd7f55195f0f87"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "UT-E113",
-    "fingerprint": "2d38970854e8a08433efc4ebd6a05ccaf1baed726fb32003b2a62f019f41cb84",
+    "fingerprint": "31282d565ef9993a4215f45fe739d8caa1883d6820c22b6fe6b6cc845f6a111d",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:17:28.087Z",
+    "reviewedAt": "2026-12-25T15:09:19.051Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/decisions/UT-E113.json",
-    "evidenceSha256": "44e6ea939289030bfec6b8de54af6aacfc16d4801bf8886fd9f8bbad9906b55f"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-E113-31282d565ef9993a4215f45fe739d8caa1883d6820c22b6fe6b6cc845f6a111d-accepted.json",
+    "evidenceSha256": "32d4dc2b416dd2ffccbc4b6fd979581ff73e9e4d6344977ffe0f9e5c31612f6d"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "UT-E114",
-    "fingerprint": "a545c7829c92e761d9db8ceee4ae653d467a30e20478a42be2cdcded7c77882e",
+    "fingerprint": "183bc263da71c20984a294c1b3d40365434763f0af7736f63c4fcd62815b4cb4",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:17:28.087Z",
+    "reviewedAt": "2026-12-25T15:09:19.057Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/decisions/UT-E114.json",
-    "evidenceSha256": "1b08192f2d3375b0bffdc2c1da5fc655ec56c3df7eabd7ef645e9f4bfa2918f0"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-E114-183bc263da71c20984a294c1b3d40365434763f0af7736f63c4fcd62815b4cb4-accepted.json",
+    "evidenceSha256": "6328ce5995820efdcdc5aa3fee4af6ef2fbf05ebdeab727bfccb480d1ed20246"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "UT-E115",
-    "fingerprint": "1808f556cb5c06b9dd9f21bdb4548e37777bc9af86419990dc1e20bc09eefd1b",
+    "fingerprint": "0df7e09ffc7631d2d353b0d7a7368f42542e06edeae0e255f1e012afa8a08b3c",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:17:28.087Z",
+    "reviewedAt": "2026-12-25T15:09:19.062Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/decisions/UT-E115.json",
-    "evidenceSha256": "32fb5602d40e083b45fb974b4cf46a6de6f8f10a11317a95bac34ff60b633817"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-E115-0df7e09ffc7631d2d353b0d7a7368f42542e06edeae0e255f1e012afa8a08b3c-accepted.json",
+    "evidenceSha256": "3b167d073662b9096dbe68628b50b0c2a86894c8a9f8eed59232c7a33c1df956"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "UT-E116",
-    "fingerprint": "a9724422ef58164dab09ebc43415fa6fffb57b1488658f038914a1714ef4d6b9",
+    "fingerprint": "b40b2a6628d248b64ce6f26d7ed914651c5b2d9089732ed5b1817ca9ad1b3378",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:17:28.087Z",
+    "reviewedAt": "2026-12-25T15:09:19.124Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/decisions/UT-E116.json",
-    "evidenceSha256": "50100a68fff7816ebf0946e8b86f1d57d5f612f4f4ca7e31e9d5b38f6c926462"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-E116-b40b2a6628d248b64ce6f26d7ed914651c5b2d9089732ed5b1817ca9ad1b3378-accepted.json",
+    "evidenceSha256": "90fc5608f73975cd1fdd01fc53011ee15d8579dfa04f5943d1dd2ddf95dc3b84"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "UT-E117",
-    "fingerprint": "a0399e76d6d70b334d107c685a42d4007d42199a5770b96a28fabf68b6aee47c",
+    "fingerprint": "b849c6cb2f8de69a9de814024c5d9545e1f922717d85dd592bf6b9aff9afc3fd",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:17:28.087Z",
+    "reviewedAt": "2026-12-25T15:09:19.135Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/decisions/UT-E117.json",
-    "evidenceSha256": "ee385e1c4d2e8cdb52f6f931ebc7e207f44dc983d1c2f831da262eaf003ac884"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-E117-b849c6cb2f8de69a9de814024c5d9545e1f922717d85dd592bf6b9aff9afc3fd-accepted.json",
+    "evidenceSha256": "e276fe0c21bba55aaeeac90b9620083930cdc74a2fcdb2afc41e742057a69948"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "UT-E118",
-    "fingerprint": "fa1b3f5abb48b91eec6e073d0649da72acb76256d4fd29c1b33291268e1d1f4f",
+    "fingerprint": "8b0fd369af7fca9e3821cee9616f6a752ee44018a2c3d7c0a7b62c16bfedd9bc",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:17:28.087Z",
+    "reviewedAt": "2026-12-25T15:09:19.141Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/decisions/UT-E118.json",
-    "evidenceSha256": "fb8fa5484e49e52f05c71047a0c0ffb37a50190b514bf28dc828270c39ce0fea"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-E118-8b0fd369af7fca9e3821cee9616f6a752ee44018a2c3d7c0a7b62c16bfedd9bc-accepted.json",
+    "evidenceSha256": "25a6a2209eade28e3994194c6ffa363ab1132801d017a7a0473999def891d4a5"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "UT-E119",
-    "fingerprint": "1bf1ae23eb7d2bb844e5ee07d94e5f7eba36a55dc909d010acb79b309c7c1984",
+    "fingerprint": "7ef430194696223b8eb5046f639703f3feb32acf806dc97022224976048ab3c6",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:17:28.087Z",
+    "reviewedAt": "2026-12-25T15:09:19.148Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/decisions/UT-E119.json",
-    "evidenceSha256": "47655331f541cf12a34622a39c83bec036c92504f53ee8c39d6ea5fa48da8bf9"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-E119-7ef430194696223b8eb5046f639703f3feb32acf806dc97022224976048ab3c6-accepted.json",
+    "evidenceSha256": "e5e76c87c4f335f2405f2a9a08db012051abd33e54e888bff88644337656bfc4"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "UT-E120",
-    "fingerprint": "1b98a573035a0b4b91307672a82000e2dff0ca85f6211f154e1b9c5f11c0e561",
+    "fingerprint": "d0dba898477fe0f8eae96419e48794bbffb1b191dc08c205674c4993c4d675d2",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:17:28.087Z",
+    "reviewedAt": "2026-12-25T15:09:19.154Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/decisions/UT-E120.json",
-    "evidenceSha256": "d95d4e33edfff984fa1b217e80765beb5b36f9b04ee1a31d452fba31fb7737ab"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-E120-d0dba898477fe0f8eae96419e48794bbffb1b191dc08c205674c4993c4d675d2-accepted.json",
+    "evidenceSha256": "1fdca932b772b88409ae0521121944d75d4a7a4195fe4dae31f7a0c757ea20b3"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "UT-E121",
-    "fingerprint": "d71fea14233f99e4581777bc3aad5d31ea293397a1d8170c7970c96ae255fa78",
+    "fingerprint": "77bbe8f2e840cd9dd2be09f61e11d4605e95ad52054ba2f2dc60d0f0a0ed84b3",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:17:28.087Z",
+    "reviewedAt": "2026-12-25T15:09:19.245Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/decisions/UT-E121.json",
-    "evidenceSha256": "80b8e5fad17935327ad29e599fed36126147a0f6bc7ee7eb18cd103a8879d940"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-E121-77bbe8f2e840cd9dd2be09f61e11d4605e95ad52054ba2f2dc60d0f0a0ed84b3-accepted.json",
+    "evidenceSha256": "4cbff6d0ded9c91dcab906cdcf944d30768614456a77a928bfa9418217642b66"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "UT-E122",
-    "fingerprint": "f660e2d35a6dc050672e0e2edd841895b56e3e645fac1e819f0aad762a6524d9",
+    "fingerprint": "3fea33c57ccd68949a25206c80f44e93b335f122651bbacd6b037645f2f2337b",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:17:28.087Z",
+    "reviewedAt": "2026-12-25T15:09:19.309Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/decisions/UT-E122.json",
-    "evidenceSha256": "1b4e1a7305ada8ca0d2dd42eef07db939ea8f99ee29d3b1d7ede91cbf47c8852"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-E122-3fea33c57ccd68949a25206c80f44e93b335f122651bbacd6b037645f2f2337b-accepted.json",
+    "evidenceSha256": "44e8292dcf928a93d96a39af48e393f2456b0fd135b5d459e1f473484c4b9267"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "UT-O101",
-    "fingerprint": "7d5466fdb0d54276717c3273d1a871680905f4b2a0769cec505f71c1dc6a5d37",
+    "fingerprint": "85cb54e031def7b7ba1ecf52d74379d9f5e77480f172bd16636a58c0a8c94db7",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:17:28.087Z",
+    "reviewedAt": "2026-12-25T15:25:25.152Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/decisions/UT-O101.json",
-    "evidenceSha256": "b2e41f3117071b44c24cb0e6793ebad5f299344a21f6397337b8ca9df869db68"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-O101-85cb54e031def7b7ba1ecf52d74379d9f5e77480f172bd16636a58c0a8c94db7-accepted.json",
+    "evidenceSha256": "d2f7337f2b102ad587c424d7a67e56e9b64316c6f5359c5f96a3e2558948024f"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "UT-O102",
-    "fingerprint": "3ac32b4de1536de169414d31e0be45629e631cf44cd84eb3c6a856f15b825a6c",
+    "fingerprint": "fed9d35aee5566364493590707e06217ad764b002713fa60dace4e2c0fe12af2",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:17:28.087Z",
+    "reviewedAt": "2026-12-25T15:25:25.170Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/decisions/UT-O102.json",
-    "evidenceSha256": "a2ba7bcf086636464737e20560a92cc2dc709ac41cc2b2711147884bbd12497e"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-O102-fed9d35aee5566364493590707e06217ad764b002713fa60dace4e2c0fe12af2-accepted.json",
+    "evidenceSha256": "230f2236025d72608d6c153a219fa969e04ed7d5144a9fb40947bde256b61807"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "UT-O103",
-    "fingerprint": "bf3caff7f38dbe9850a2e03d3550a2655ceb4ff4010c6ada4d42e5a61cfe9aa6",
+    "fingerprint": "f60696a89af042749fcb02db53d5822244bbd631158ca1b4b84046b8dcafcfd0",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:17:28.087Z",
+    "reviewedAt": "2026-12-25T15:25:25.177Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/decisions/UT-O103.json",
-    "evidenceSha256": "e028eda692c732390e3db517b8d2bbcaef7f5bb436dd767796dd12fff98fa07f"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-O103-f60696a89af042749fcb02db53d5822244bbd631158ca1b4b84046b8dcafcfd0-accepted.json",
+    "evidenceSha256": "67f539d97cfb9ee9d79f12886cf2399fd229e0e08a2ba1d048f83153b456a80f"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "UT-O104",
-    "fingerprint": "7d87ccfe0c34bcf7c4cf10def0dbb13ee61d626f7daf2973b52297ba506bba68",
+    "fingerprint": "a28b45abbb90c1c9d2ec3f4e6b8511ce0cb86fc7303635b84089cfb7e12f6571",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:17:28.087Z",
+    "reviewedAt": "2026-12-25T15:25:25.180Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/decisions/UT-O104.json",
-    "evidenceSha256": "57dcee9e14a159e2d5298285253151d9c590fd21d32bd25ab35786a0ff392335"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-O104-a28b45abbb90c1c9d2ec3f4e6b8511ce0cb86fc7303635b84089cfb7e12f6571-accepted.json",
+    "evidenceSha256": "ea4a502aa8793ed8167882f329d433a1508fe4cc680d35c76cfd183276761ada"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "UT-O105",
-    "fingerprint": "3efed124ccf1f89ed1a53194c0c34f0f7382f8c1d11d2f3431f5173b82255d2c",
+    "fingerprint": "3fa4ea038453c7e39fba3bfde75e9a202b27d76e3ca57a51231c5a19e2036d94",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:17:28.087Z",
+    "reviewedAt": "2026-12-25T15:25:25.205Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/decisions/UT-O105.json",
-    "evidenceSha256": "640dce20eef1aa7cab3b1dcc25125fc9f33c20a04b2122e4d90b6922d7a1ea69"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-O105-3fa4ea038453c7e39fba3bfde75e9a202b27d76e3ca57a51231c5a19e2036d94-accepted.json",
+    "evidenceSha256": "ab06c983e37f25f259789d20a93c16dec7cdc489ba8baafe70aa3a5b168e821d"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "UT-O106",
-    "fingerprint": "2b0f29dc61c711ef4c18a7f6546bee1d3699fa7ee1b3c82c05abfb4466d9d816",
+    "fingerprint": "e649d0e0df0186d56c4904cbbf169ab12b49febc171922bdb0fb0b4eb1a5e314",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:17:28.087Z",
+    "reviewedAt": "2026-12-25T15:25:25.209Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/decisions/UT-O106.json",
-    "evidenceSha256": "1a2e1bc39a55c162bdcf13fee25c8979d1b7646d60e0bb021ccbd0c0c0a84948"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-O106-e649d0e0df0186d56c4904cbbf169ab12b49febc171922bdb0fb0b4eb1a5e314-accepted.json",
+    "evidenceSha256": "d9c4cf40be50f773fec909daabd6dad46b5fd31b5980849f2b1350364869e252"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "UT-O107",
-    "fingerprint": "87d0e22c58fc20711b46f098a9f530f4e2bdae78a8b099e2e418257b315af50c",
+    "fingerprint": "198f4e8300aeb7645e4f36e6c8005ff70e4daf2e3f60dd65fd9631c27d36be8c",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:17:28.087Z",
+    "reviewedAt": "2026-12-25T15:25:25.212Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/decisions/UT-O107.json",
-    "evidenceSha256": "6ceb43f79689dac9454d3caae79955e107581efb5672e8e4032aad21b0691554"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-O107-198f4e8300aeb7645e4f36e6c8005ff70e4daf2e3f60dd65fd9631c27d36be8c-accepted.json",
+    "evidenceSha256": "2321ab012b010ee743cff74f169b62f4d3baa361cd025ae1ce3d15c99c9937a3"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "UT-O108",
-    "fingerprint": "cdd3b54c7d302acc3a400d4e01c2447a86b647f059da5067e0628c09d87751cf",
+    "fingerprint": "5f3390d7a0b063a0b051c66f417da4edc96992d6c22451b0662ab04e0425b4f5",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:17:28.087Z",
+    "reviewedAt": "2026-12-25T15:25:25.218Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/decisions/UT-O108.json",
-    "evidenceSha256": "3e8be5f98ccbef0fd7e4b12c9cfc559bc425d506b2d80575329fd8636018fdfc"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/UT-O108-5f3390d7a0b063a0b051c66f417da4edc96992d6c22451b0662ab04e0425b4f5-accepted.json",
+    "evidenceSha256": "f5766984152993381ae19272a11685a724cb6c0a637df93e66f5e87d80362900"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "DOC-WORLD",
-    "fingerprint": "01c3e7ac1218dceb1b7e693b0334cb293ca6649c530285996d222c7657c8ee2b",
+    "fingerprint": "88da66da9564964e5183d9df66b24cae678891206bb50c62d5676aa0ee9827ed",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:35:05.037Z",
+    "reviewedAt": "2026-12-25T15:25:23.345Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/acceptance-repairs/decisions/DOC-WORLD.json",
-    "evidenceSha256": "0cfb283803baef10973e24a460963e59265f847f3179e1b90f730cd520946a30"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-WORLD-88da66da9564964e5183d9df66b24cae678891206bb50c62d5676aa0ee9827ed-accepted.json",
+    "evidenceSha256": "f7543f6bb04d12ed8fff70f37f7b14ff456c9bac44003698f7cf11fae749a787"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "DOC-SOURCE-LINKS",
-    "fingerprint": "f1cbfbce6051ac7de27a67c15a443bf2595d3a0516825596a8ff6bb598dd30e4",
+    "fingerprint": "6189bc7c117bbcb82a24e523cd34158389c3640c59971a38ba0e899451ffd803",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:17:28.087Z",
+    "reviewedAt": "2026-12-25T15:25:26.273Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/decisions/DOC-SOURCE-LINKS.json",
-    "evidenceSha256": "47d2b49163dc2faab3fd57154a76dc17053289a5f73b318dca34994fa3e4e0f5"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-SOURCE-LINKS-6189bc7c117bbcb82a24e523cd34158389c3640c59971a38ba0e899451ffd803-accepted.json",
+    "evidenceSha256": "2a5fb3d4e0d952de6cda91008afd83342e8c15d6a88bb4a320060f0361552d21"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "DOC-CONCEPT-BACKGROUND",
-    "fingerprint": "40bf61373fd51229c79cf27dfbbb64db330a146e5df781152d4877da18a58e16",
+    "fingerprint": "dbafed6d41439f1730ed82d77a11ec8cfcc99fb16f0a072688346b4514e7c5c5",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:35:05.037Z",
+    "reviewedAt": "2026-12-25T15:25:25.298Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/acceptance-repairs/decisions/DOC-CONCEPT-BACKGROUND.json",
-    "evidenceSha256": "453ec0522c6f78e58f887dd31948082cdeb7b73493ba49eb7110da1382310256"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-CONCEPT-BACKGROUND-dbafed6d41439f1730ed82d77a11ec8cfcc99fb16f0a072688346b4514e7c5c5-accepted.json",
+    "evidenceSha256": "2fed8d9d6c52088e408b636610424ee3bcfdd73bae70fcbb28d0ef65f0e97557"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "DOC-EXAMPLE-BRAIN",
-    "fingerprint": "79219e2066366f9c0a38396ce1c903e9b28c24cff69ab05d668fe4486f4f771a",
+    "fingerprint": "8af71f7dc0cc009da7263f1ae47854e81d920891f9428085365952c9faaad7dd",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:35:05.037Z",
+    "reviewedAt": "2026-12-25T15:25:25.605Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/acceptance-repairs/decisions/DOC-EXAMPLE-BRAIN.json",
-    "evidenceSha256": "035e0011bef263a3c6eb71a97a5ffdd939f380435865a3a3563ee03733a5a002"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-EXAMPLE-BRAIN-8af71f7dc0cc009da7263f1ae47854e81d920891f9428085365952c9faaad7dd-accepted.json",
+    "evidenceSha256": "e57128e07cfbca3e83c65655dbe4dd7c631367577c7aa46980df556196183a99"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "DOC-EXAMPLE-CARBON-ARRANGEMENT",
-    "fingerprint": "a988d534d2cb3d6c8aad7603268ab64a1253dfabaa246d09390905507decc587",
+    "fingerprint": "04c1ba9b84e017e2803be9b84edfd79e73a60b1622b31c49a21494dccf05ec5f",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:35:05.037Z",
+    "reviewedAt": "2026-12-25T15:25:25.618Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/acceptance-repairs/decisions/DOC-EXAMPLE-CARBON-ARRANGEMENT.json",
-    "evidenceSha256": "2c47cdd3dd9b420b155a04f76b03cf82a074b3f5c21f559fb3612ffd7e2a3273"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-EXAMPLE-CARBON-ARRANGEMENT-04c1ba9b84e017e2803be9b84edfd79e73a60b1622b31c49a21494dccf05ec5f-accepted.json",
+    "evidenceSha256": "9d6968807c8ae781d04ce958f6c7b148f8344e8fb267e5025290ae5b551c2379"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "DOC-EXAMPLE-FIRST-STRUCTURES",
-    "fingerprint": "bd33d6904afb5febd8a40b6df782b1d2c5ddb0b23870b20a09cc9e7a7e1963ef",
+    "fingerprint": "6b4410ab822289e80cba7ccb9cf5eeff3f025e1a3d397ee575f874e81c016c39",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:35:05.037Z",
+    "reviewedAt": "2026-12-25T15:25:25.682Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/acceptance-repairs/decisions/DOC-EXAMPLE-FIRST-STRUCTURES.json",
-    "evidenceSha256": "d0dba7bd4b78e3570bf6309503229b45f30148e40f52fc3e5ac47c7ce8f73a8d"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-EXAMPLE-FIRST-STRUCTURES-6b4410ab822289e80cba7ccb9cf5eeff3f025e1a3d397ee575f874e81c016c39-accepted.json",
+    "evidenceSha256": "dcb64c913ead68601c76aacccd99a2f2ff9479850ec63427d1ed1429954922d5"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "DOC-GLOSSARY",
-    "fingerprint": "ecd1b2422f671f017ced60d08c33770d4f5eea13f89f99e354a2d5fc71ca3019",
+    "fingerprint": "f790ef5e26dc34a0c2e5f9467514aa6e379ec01a4fbf45d429e33988513cb174",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:35:05.037Z",
+    "reviewedAt": "2026-12-25T15:25:25.892Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/acceptance-repairs/decisions/DOC-GLOSSARY.json",
-    "evidenceSha256": "b1d90b2956c230f7079f06487aab9996314455360385e4dd2eede50c60f5747e"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-GLOSSARY-f790ef5e26dc34a0c2e5f9467514aa6e379ec01a4fbf45d429e33988513cb174-accepted.json",
+    "evidenceSha256": "c723bfae8a79539b116d4841582a42b592fbd6c807edb5c5cac840f54696c133"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "DOC-CRITICS",
-    "fingerprint": "4c215dffa8fe715cc7a08c5291c513db7ff87612beebb982afdd0742ce629417",
+    "fingerprint": "bb2d3359ca74291abad25c9b41720631f7caf0dce872ac34b0f1fc8df7c03797",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:35:05.037Z",
+    "reviewedAt": "2026-12-25T15:25:25.481Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/acceptance-repairs/decisions/DOC-CRITICS.json",
-    "evidenceSha256": "f602af2cc55ffe7fbb6aca8a27c2ddb333dd0b29106c764f67ff0e2a85245a61"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-CRITICS-bb2d3359ca74291abad25c9b41720631f7caf0dce872ac34b0f1fc8df7c03797-accepted.json",
+    "evidenceSha256": "3158b847c251f8bede4700ddc5a94308ff1433d0be15cbc6fb6fd7cd19012fba"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "DOC-EXPERIMENTS",
-    "fingerprint": "e33247c40e2f67afd127ab1f397f64e314d37d63916b4f82a02683eaea7287a8",
+    "fingerprint": "6ab108e90c0f4fff2d266d5f7d408cc928e123e346229d4d68278c6c8dd94079",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:17:28.087Z",
+    "reviewedAt": "2026-12-25T15:25:25.880Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/decisions/DOC-EXPERIMENTS.json",
-    "evidenceSha256": "d95e2d38eb80b9839aa6c80df605f094e5be51302186a0f2622715dd7e0a745d"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-EXPERIMENTS-6ab108e90c0f4fff2d266d5f7d408cc928e123e346229d4d68278c6c8dd94079-accepted.json",
+    "evidenceSha256": "f7adab2441d45b29987d98a1e2895fd5c4264c4c1ed3f63257cbc71c05cb9414"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "DOC-RELATED-WORK",
-    "fingerprint": "de01c5f676098b73e4f7d3d00442e69f151e04407843ec8163304ad5e7a07b26",
+    "fingerprint": "ce1993befa116ce01402259c5ad7d922df92d7b824cdb060bbaa7270b829c2aa",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:35:05.037Z",
+    "reviewedAt": "2026-12-25T15:25:26.090Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/acceptance-repairs/decisions/DOC-RELATED-WORK.json",
-    "evidenceSha256": "0d994ac154cdf85f6733e03e35210b80763956c91bc6df6d7491bc1721bd4c19"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-RELATED-WORK-ce1993befa116ce01402259c5ad7d922df92d7b824cdb060bbaa7270b829c2aa-accepted.json",
+    "evidenceSha256": "f62e9c430fe49d1c63c7e60624361e9c3580ef3c0f21ebfd992f70b463923363"
   },
   {
     "purpose": "website-source-fidelity/1",
     "entryId": "DOC-USES",
-    "fingerprint": "23c6e2f2be19fcd614989c51c30ec7b1fefa69ad0c646c525545edad9a691c60",
+    "fingerprint": "10a1d66579f3a72ce99439b2dd25a1d97a832dd36dfed92493ee2dbe92d26106",
     "reviewerKind": "agent",
-    "reviewedAt": "2026-10-07T09:35:05.037Z",
+    "reviewedAt": "2026-12-25T15:25:26.486Z",
     "outcome": "accepted",
-    "evidenceRef": "docs/evidence/fidelity-v033/acceptance-repairs/decisions/DOC-USES.json",
-    "evidenceSha256": "61e5c198f2d65e7052ae2d0ebbe3dcc130917f6c93fe138bd9c17ea9e0facac4"
+    "evidenceRef": "docs/evidence/edition-2026-12-25-v0.4.0/decisions/DOC-USES-10a1d66579f3a72ce99439b2dd25a1d97a832dd36dfed92493ee2dbe92d26106-accepted.json",
+    "evidenceSha256": "aa1313c1c9b66236655c76d60c2812d5aff9c90bdb8eed60ea9dfea5085dff76"
   }
 ]

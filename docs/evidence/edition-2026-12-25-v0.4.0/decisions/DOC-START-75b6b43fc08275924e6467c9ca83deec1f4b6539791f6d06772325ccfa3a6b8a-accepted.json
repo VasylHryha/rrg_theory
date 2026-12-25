@@ -1,0 +1,471 @@
+{
+  "schema": "unity-website-fidelity-decision/1",
+  "purpose": "website-source-fidelity/1",
+  "entryId": "DOC-START",
+  "fingerprint": "75b6b43fc08275924e6467c9ca83deec1f4b6539791f6d06772325ccfa3a6b8a",
+  "reviewerKind": "agent",
+  "reviewedAt": "2026-12-25T15:25:26.381Z",
+  "outcome": "accepted",
+  "scientificCertification": false,
+  "rationale": "Explicit reviewed-content decision by Claude Opus 5.6 (AI agent): AI agent comparison of the changes since v0.3.3, not a human or scientific review. Read the changed text of the website pages, technical readings and sources 01, 02, 03, 04, README, manifest and authority. Unchanged text was not reread. Edition-label changes in the evidence and source-link tables and version-only metadata were compared by script. Locked core and 01 section 1.1 unchanged.",
+  "inputs": {
+    "fingerprint": "75b6b43fc08275924e6467c9ca83deec1f4b6539791f6d06772325ccfa3a6b8a",
+    "ownRead": {
+      "id": "DOC-START",
+      "route": "/start/",
+      "title": "How can one structure make another possible?",
+      "description": "Follow RRG from motion and lasting shapes to building blocks, changed surroundings, life and reachable tests.",
+      "revision": 22,
+      "kind": "intro",
+      "lang": "en",
+      "audience": "general",
+      "researchEdition": "RRG v0.4.0 — plain wording and corrections, 2026-12-25",
+      "publicationState": "published",
+      "publishedAt": "2026-10-05",
+      "updatedAt": "2026-12-25",
+      "sourceRefs": [
+        "R-CURRENT-BACKGROUND",
+        "R-CURRENT-CLAIMS",
+        "R-CURRENT-CORE",
+        "R-CURRENT-WORLD",
+        "R-CURRENT-GUIDE",
+        "R-CURRENT-CATALOGUE"
+      ],
+      "dependsOn": [
+        "DOC-BACKGROUND",
+        "DOC-CATALOGUE",
+        "DOC-CLAIM-COVERAGE",
+        "DOC-CONCEPT-RECURSION",
+        "DOC-CONCEPTS",
+        "DOC-EVIDENCE",
+        "DOC-EXAMPLE-CELL",
+        "DOC-EXAMPLE-MOLECULE",
+        "DOC-EXAMPLE-STAR",
+        "DOC-EXAMPLE-STRING",
+        "DOC-GLOSSARY",
+        "DOC-SOURCE-LINKS",
+        "DOC-STATUS",
+        "DOC-WORLD"
+      ],
+      "related": [
+        "DOC-EXAMPLE-FIRST-STRUCTURES",
+        "DOC-EXAMPLE-CARBON-ARRANGEMENT",
+        "DOC-EXAMPLE-BRAIN",
+        "DOC-CONCEPT-BACKGROUND"
+      ],
+      "bibRefs": [
+        "BIB-0026",
+        "BIB-0089"
+      ],
+      "contentOrigin": "authored",
+      "sourceBinding": null,
+      "statement": null,
+      "plainLanguage": "",
+      "scope": "Full general-reader story: noise and chance, mutual shape–activity support, separate outward roles, conditional spreading, forces/fit, repeated scales, life and reachable tests. The common pattern and speculative extremes retain their source-reported status.",
+      "evidenceState": "not-applicable",
+      "body": "**RRG's idea:** RRG proposes that one cycle runs through physics, chemistry, life and mind. What keeps an arrangement together, and what does it make possible next?\n\n## Resonant: everything moves, some rhythms last\n\n**RRG's idea:** A [ripple](/examples/water/) fades. What lets some shapes last? RRG begins with a restless [background](/glossary/#background) like noise, with many rhythms mixed together.\n\nShapes and rhythms appear by chance. Most vanish. Sometimes the activity supports a shape and the shape supports that activity. The two last together.\n\nRRG calls motion that has fallen into rhythm [resonance](/glossary/#resonance). Neither shape nor rhythm comes first. [Read the source explanation](/documents/world-explanation/#11-motion-starts-as-noise-order-appears-by-chance) or [follow the first lasting structures](/examples/first-structures/).\n\n## Geometry: when shape and activity hold each other\n\n**Known science:** Pluck a [string](/examples/string/). Its ends stay fixed while the string moves between them. Its length, tension and mass help determine which waves fit.\n\n**RRG's idea:** [Geometry](/glossary/#geometry-shape) includes the parts, [their arrangement](/examples/carbon-arrangement/), connections and constraints. A [mode](/glossary/#mode) describes organized activity: its rhythm, timing, strength, spatial pattern and coupling (how the parts affect one another). One frequency number is not enough, and a visible beat is not required.\n\nTogether, resonance and shape can form a [resonator](/glossary/#resonator): a lasting whole whose organization and activity support each other.\n\n**Known science:** A laboratory study of tiny artificial membrane sacs makes the feedback concrete. Protein patterns changed the membrane’s shape, and that changed shape affected the protein patterns. Persistent motion depended on a supply of lipids, proteins and chemical energy in the form of ATP. [Read the liposome study](/references/#BIB-0026).\n\n**RRG's idea:** Everything moves, and nothing moves without energy: vibrating, rotating, resonating. It needs a constant supply of energy to keep going only when something resists. Every resonator lasts for a time. Some hold on their own for billions of years; others last only while energy keeps flowing through them. [Stability](/glossary/#stability) means lasting over a measured interval. [Read about energy and time](/documents/world-explanation/#31-energy-and-time).\n\n## Two ways a lasting thing opens the next step\n\n**Known science:** Atoms join into a [molecule](/examples/molecule/). They retain internal activity, while bonds constrain their distances and angles and the whole has collective motion. In further chemical combinations, that intact molecule can act as one [building block](/glossary/#building-block): a lasting whole becomes a part.\n\nA [star](/examples/star/) shows the second role: [changed surroundings](/glossary/#changed-surroundings). Gravity gathers gas; the star’s internal heat and pressure allow nuclear reactions that make new nuclei. Later dispersal makes heavier elements available for richer chemistry.\n\nThe same role appears much later in life. In controlled cultures, bacteria change acidity, which can help another population grow or make its conditions worse. [Read the acidity study](/references/#BIB-0089).\n\n**RRG's idea:** A lasting thing can become part of a larger whole, change the conditions around it, or do both. Changed conditions can make similar things more likely, open new possibilities or close them. [Read about the two roles](/documents/world-explanation/#71-two-separate-roles-building-blocks-and-changed-surroundings).\n\n## Spreading depends on the setting\n\n**Known science:** Coupled rhythms can synchronize. Driven chemical spots, suspension holes and granular bands can multiply without life. The [evidence catalogue](/evidence/catalogue/) reports these different mechanisms and their supplied conditions.\n\n**RRG's idea:** What lasts or keeps forming tends to become common. Stars form again and again, and life copies itself. RRG sees one pattern in both: the world we see is mostly what holds or repeats.\n\n[Spreading](/glossary/#spreading) needs a connection. A resonator’s activity tends to help related patterns form when it can influence its surroundings and has energy. Seeing the same pattern twice does not tell us whether one caused the other. [Read about spreading](/documents/world-explanation/#9-spreading-a-strong-tendency-not-a-required-step).\n\n## What holds things together?\n\n**Known science:** Forces can overpower each other. A small magnet lifts a paperclip against the pull of the whole Earth. But squeeze enough mass into a small enough space and gravity wins: it collapses into a black hole, and nothing we know can stop the collapse. The strong force holds nuclei together. Electromagnetism holds atoms and molecules together. Gravity gathers planets, stars and galaxies. The weak force changes particles, such as a neutron into a proton.\n\n**RRG's idea:** Resonance decides which arrangements fit and last. Here “decides” means physical compatibility. Inner and outer resonance can be two views of one thing. When two atoms fit together, that fit is outer for each atom, and inner for the molecule they make. See [inner resonance](/glossary/#inner-resonance) and [outer resonance](/glossary/#outer-resonance).\n\n**Speculation:** All four forces may be forms of one deeper resonance. [Read about forces and fit](/documents/world-explanation/#61-forces-gather-and-hold-resonance-decides-what-fits-and-lasts) and [new interactions](/documents/world-explanation/#73-new-levels-bring-new-ways-to-interact).\n\n## Recursive: the same rules at a new scale\n\n**Known science:** Parts combine into larger things: particles into atoms, atoms into molecules, gas into stars, cells into bodies. The new whole can act as one unit while its parts stay active inside.\n\nEarlier stars forged and scattered heavy elements. Our Sun and planets formed from this enriched material. The Sun supplies energy for life on Earth. [Follow the stellar chain](/documents/world-explanation/#72-each-level-needs-the-ones-before-it).\n\n**RRG's idea:** A new scale appears when parts hold together as one lasting unit. RRG proposes that what fits and lasts there can become a building block, change its surroundings, or both, and so open the next scale. This is [recursion](/glossary/#recursion--recursive). [See how the parts become one unit](/documents/world-explanation/#4-the-key-recursion-parts-become-one-unit-at-the-next-scale).\n\n## Life, evolution and humans\n\n**Known science:** A [cell](/examples/cell/) maintains itself through exchanges and ongoing processes. Cells can also join together. In a [brain](/examples/brain/), connected cells coordinate their activity.\n\n**RRG's idea:** The pattern is older than life. Evolution is its living form. Long before life, what held and repeated was already becoming common. In living things, copying passes traits to the next generation.\n\nTo test this reading of evolution, measure how long a population persists, how it changes its surroundings and how far it spreads. [Read about evolution in RRG](/documents/world-explanation/#101-evolution-follows-the-same-rules-survive-shape-spread-and-join).\n\nHow chemistry became the first cell is unsolved. RRG asks whether the same cycle leads there.\n\n**Known science:** [Humans](/documents/world-explanation/#121-humans-are-a-striking-recent-cycle) reshape the world with tools and cities and have spread across the planet.\n\n**Speculation:** Could [AI begin another cycle](/documents/world-explanation/#13-ai-may-be-using-an-indirect-route)?\n\n## What RRG adds, and where it can be checked\n\n**Speculation:** RRG starts from a pair: shape and activity, each shaping and supporting the other. Physics has deep pairs too: electricity and magnetism, space and time, matter and the shape of spacetime. Could one principle explain them all? Nobody knows yet.\n\n**RRG's idea:** The earliest steps may never be seen directly, only through the traces they left. RRG must be judged on the levels we can test, and success there supports only those levels.\n\nThe strongest test would show the full step twice in one system. One structure changes its surroundings so a different structure forms. That second structure must do the same for a third. The catalogue has yet to show both steps. [Read where RRG can be checked](/documents/world-explanation/#151-where-rrg-can-be-checked).\n\n[Compare RRG with related work](/related-work/), [read the questions critics ask](/questions/) or [see what remains open](/documents/world-explanation/#15-what-this-explanation-is-not-saying).\n\n## The question to take with you\n\nLook again at a molecule, a star or a cell: **what shape and activity keep it organized, and what does its existence make possible next?**\n\n[Explore the examples](/examples/) or [check the evidence](/evidence/).\n\nQuestions or ideas? [Contact the author](/contact/).\n",
+      "sourceMapping": "01 §0 and README name-rules; 01 §§1–1.1: cycle, noise, chance, resonance and mutual support; §2: string; §§3–3.1: interval stability and energy; §4: parts forming a new unit; §§6–6.1: molecular constraints, forces and inner/outer resonance; §§7–7.3: separate outward roles, corrected stellar ancestry and open force origins; §9: recurrence and conditional spreading; §§10–10.1, 11, 12.1, 13: life, evolution, brain activity, humans and speculative AI; §§14–15.1: repeated cycle, speculative pairs, boundaries and reachable repeated-construction test. Unchanged core §§1–9, 11–12 supplies geometry, full modes, stability, active units, recursion and optional reproduction. Current 04 §§2–4, 11, 13, 34–35 supplies background feedback and testing detail; 08 H24–H28/O9 preserves hypothesis status. BIB-0026: supplied lipid/protein/ATP shape–activity feedback, not a complete cell or experimental loop ablation. BIB-0089: controlled-culture acidity/growth, not origin-of-life evidence. Current 06 E10/E11/E20: supplied chemical spots, suspension holes and vibrated granular bands are bounded nonliving multiplication examples already referenced by 01 §9, not a shared microscopic resonance mechanism.",
+      "adapter": "markdown/1",
+      "assumptions": [],
+      "testRefs": [],
+      "evidenceRefs": [],
+      "limits": "",
+      "rightsRef": "RIGHTS-RESEARCH-FIRST-EDITION-2033"
+    },
+    "materialUpdatedAt": "2026-12-25",
+    "dependencies": [
+      {
+        "entryId": "DOC-BACKGROUND",
+        "semanticDigest": "e514f9eedf7f72ccc656b8586a7757a934b73ed89560ef32636e719034036076"
+      },
+      {
+        "entryId": "DOC-CATALOGUE",
+        "semanticDigest": "acd4ec1eb7ecc2aa0f314d41938f875790202a5f6bcbaa87ea27ac9c1d03105d"
+      },
+      {
+        "entryId": "DOC-CLAIM-COVERAGE",
+        "semanticDigest": "6ebc63d33330be10cd2df35231c795ca5501bc750031cfe218fe473900b1528d"
+      },
+      {
+        "entryId": "DOC-CONCEPT-GEOMETRY",
+        "semanticDigest": "58394fde4b6b6fb93b60eb2ce438291bd2303a6b386a83d04f67f0ca48d7fa51"
+      },
+      {
+        "entryId": "DOC-CONCEPT-INTERACTIONS",
+        "semanticDigest": "7c421d9cd0880e914e9382fa89c3fc1d0e6c0d0ef344b2c6223a90171978f945"
+      },
+      {
+        "entryId": "DOC-CONCEPT-RECURSION",
+        "semanticDigest": "50fab6d0971186ab3f9b9a80d8364307f053a288ef295a55b9d64bf9d49eef10"
+      },
+      {
+        "entryId": "DOC-CONCEPT-STABILITY",
+        "semanticDigest": "0c6dff1f061b1dece56abf2f5a2c9444be73de2edd1c34b458d30ef97f6be6db"
+      },
+      {
+        "entryId": "DOC-CONCEPTS",
+        "semanticDigest": "5e8a51c11c0876a157f6d3e8b82f5bd765b2eb18a3feec49ed823df9a7d4f598"
+      },
+      {
+        "entryId": "DOC-CONTROL",
+        "semanticDigest": "7b05d78459961a9572e8b72a75ee6928791d29a60b0c819c007d408c761d9b34"
+      },
+      {
+        "entryId": "DOC-CORE",
+        "semanticDigest": "5cb1c9ec61d131ed2579e14a2e48199d453eb2b29e8e849edb012406d82152ad"
+      },
+      {
+        "entryId": "DOC-EVIDENCE",
+        "semanticDigest": "959d6dce29704717eec31b8a3403283365fb3f850477928c0c727855c60cbc09"
+      },
+      {
+        "entryId": "DOC-EXAMPLE-CELL",
+        "semanticDigest": "fec0bc2dfc93ad92f356cbfb93c8aaea80c8fb40a4cc48fa694bcfeef589f884"
+      },
+      {
+        "entryId": "DOC-EXAMPLE-LIFE",
+        "semanticDigest": "bb40db2bea1b59ce6d5ed3265be10cd6879aa08548e20946ace6b8056db4b19e"
+      },
+      {
+        "entryId": "DOC-EXAMPLE-MOLECULE",
+        "semanticDigest": "b7d5dc3b236abd7e145a53d746fdd960220798500223a78bd5260bc6d0ca8544"
+      },
+      {
+        "entryId": "DOC-EXAMPLE-STAR",
+        "semanticDigest": "cf6964bf041881fefaaaf3d5a542c6e5e2c1ec9ab46214b6d04a282d14e2d15a"
+      },
+      {
+        "entryId": "DOC-EXAMPLE-STRING",
+        "semanticDigest": "6683e6a82cc7f120b38bdb496ec37291691efb5ea60a8741082a07226df2c961"
+      },
+      {
+        "entryId": "DOC-FOUNDATION-ERRATA",
+        "semanticDigest": "a54906c03403720cf9c1d22fa811ba18a4ee41059e6fa293d77905545155606a"
+      },
+      {
+        "entryId": "DOC-GLOSSARY",
+        "semanticDigest": "f411d9641fd51e644988c9fbddf3ab1c50d1be2dc8a39ea61bb8e527703cf2c9"
+      },
+      {
+        "entryId": "DOC-ILLUSTRATIONS",
+        "semanticDigest": "a485b911776644ddf82e099dea02b06eeb380300ef02888a05a11f175af9e247"
+      },
+      {
+        "entryId": "DOC-MATH",
+        "semanticDigest": "337d795696792ab881e1aae658b40bcf40e37e0c6335f1368ec308e40e9983d5"
+      },
+      {
+        "entryId": "DOC-SOURCE-LINKS",
+        "semanticDigest": "7cd4d7906c25b80322f3c806bdb60df3536bacdd8140214593e042729db09ad3"
+      },
+      {
+        "entryId": "DOC-STATUS",
+        "semanticDigest": "90930df128077df344dd13b8a636085b3060d863b58285c195451a4179de4332"
+      },
+      {
+        "entryId": "DOC-WORLD",
+        "semanticDigest": "914059ea5b030dc20967beca718d26d9cc6ff32ce861da2807db387bfdebb75d"
+      },
+      {
+        "entryId": "UT-C01",
+        "semanticDigest": "49591274912dc03c5b3fc6693a3bc2306df69767d7eae9ddd850cf3b17f8bf8b"
+      },
+      {
+        "entryId": "UT-C02",
+        "semanticDigest": "e44a0969dd3ce8581c41c86c522f0ec2c99b01101efc280755414402bceb4c23"
+      },
+      {
+        "entryId": "UT-D01",
+        "semanticDigest": "4cfe6bee48e2eac4a5e54a004723ce3435adf0bcae8e77c1b3749a96747ace7a"
+      },
+      {
+        "entryId": "UT-D02",
+        "semanticDigest": "8236cf9744f8b13dc433303cf0069c43b349ce2235eee2aa3c6f2aa802e0ee59"
+      },
+      {
+        "entryId": "UT-D03",
+        "semanticDigest": "3b04daaf67db74459e41db8071fa6323e6412667cb115b80f5e4682a3cdccf7e"
+      },
+      {
+        "entryId": "UT-D04",
+        "semanticDigest": "3b8f099a357072d1f468690a2e6a6365d4438b53e4a0ee2f894cd3e7a0367d9a"
+      },
+      {
+        "entryId": "UT-D05",
+        "semanticDigest": "de9a90e3d7480ad176ed930bb6f770600604242dd8bf7474764b941d687b61cb"
+      },
+      {
+        "entryId": "UT-D06",
+        "semanticDigest": "9617693c16896bdbf85e5153a008810a2b1332f63b4fafb0d2d5fe6a75f61cf5"
+      },
+      {
+        "entryId": "UT-D07",
+        "semanticDigest": "f194cc2b0ceda06f63041dd6cf14e2516d8804e6bf20dd3dfba6792ab5299f23"
+      },
+      {
+        "entryId": "UT-D08",
+        "semanticDigest": "3e14574482dc3770f1e2252f3a1cd00d965eb50a06de0870ff4f723c0721d900"
+      },
+      {
+        "entryId": "UT-D09",
+        "semanticDigest": "5dfc6c4f3f743a31c693e58b90360ffe9519142f512955bc840c85d912788549"
+      },
+      {
+        "entryId": "UT-E101",
+        "semanticDigest": "261a1994f59da141541ccf7c4dab17bbd0c010d1eefec00d5e4a638493d293fd"
+      },
+      {
+        "entryId": "UT-E102",
+        "semanticDigest": "4907ac7d996d112bddac4ce412e919de46e197ef7ac5f9f1c853f19cbc39c37c"
+      },
+      {
+        "entryId": "UT-E103",
+        "semanticDigest": "af18b8122261b54dbc98ed64cda75594dbfe0961cbf5881043f12fbee403b556"
+      },
+      {
+        "entryId": "UT-E104",
+        "semanticDigest": "e97b6b22dd5e19174533d06fdf59b41aca2f419ea02fa0f45678d4197436dd33"
+      },
+      {
+        "entryId": "UT-E105",
+        "semanticDigest": "84428260aedd4fcb2e9ab5d21e91e205fde3e6d77e5d671540b5621efb811115"
+      },
+      {
+        "entryId": "UT-E106",
+        "semanticDigest": "fb81f92b59879739198c6df498d01755529fe2b7d9f93a4a47347d838a8053dd"
+      },
+      {
+        "entryId": "UT-E107",
+        "semanticDigest": "5298996567f443c432377995b78bc4a2e801900d4190ff0eacc3b8b85410a321"
+      },
+      {
+        "entryId": "UT-E108",
+        "semanticDigest": "79237d5dd52291bc753094ebfdc31fdaf4010e6614a8304509918f69c91a47f5"
+      },
+      {
+        "entryId": "UT-E109",
+        "semanticDigest": "ab4626e717f0f3863f5a60f2a8a24705fc9e64e16a4796521d9c0010419e57d3"
+      },
+      {
+        "entryId": "UT-E110",
+        "semanticDigest": "b540e8d4857bcd769a6572524458e4cc8f7ea47dbe4399beba0a944911552e54"
+      },
+      {
+        "entryId": "UT-E111",
+        "semanticDigest": "8ef2d9e3335822fcea6e3792f0c9f4b74b9b4eb37733d67e2c12127355da738c"
+      },
+      {
+        "entryId": "UT-E112",
+        "semanticDigest": "d32243d35263f4b3ba5c5cfded3043562971eecb285f6505e04315677db94c0e"
+      },
+      {
+        "entryId": "UT-E113",
+        "semanticDigest": "69440fa9fcea968de5ade98edcc2142f66fe0b83f876cbc0dbf5764ede307a3b"
+      },
+      {
+        "entryId": "UT-E114",
+        "semanticDigest": "f567f3854b79bb8643a0580a70c613fe04fecfa4c29cf27a3999b6b4dbcb4055"
+      },
+      {
+        "entryId": "UT-E115",
+        "semanticDigest": "d0d647332eda2b23c157c6bd287d1931e565d45d737cbb3a86e0ebb5a2e2daca"
+      },
+      {
+        "entryId": "UT-E116",
+        "semanticDigest": "5bc44ec96179338fe10ed30f0042cc7e948730132d0711ed6988b2aa3ccd1334"
+      },
+      {
+        "entryId": "UT-E117",
+        "semanticDigest": "4aab0b2fd1ed36bc2f56f1a45f672321c17892e5af93b545ee9b45ea1f008a91"
+      },
+      {
+        "entryId": "UT-E118",
+        "semanticDigest": "13a533b3f8b40dc5236273f80f80d27481af02f7c9a86878ae639ebd48a2f3c3"
+      },
+      {
+        "entryId": "UT-E119",
+        "semanticDigest": "d35cd71058fc0bed10613b63afc21214c77aabb5769b3fab175f18039c02b038"
+      },
+      {
+        "entryId": "UT-E120",
+        "semanticDigest": "c4e0bc3abe12ba3d2fa1f4032d7f276fbf5238de4c7d49339306aad93d94c64d"
+      },
+      {
+        "entryId": "UT-E121",
+        "semanticDigest": "18ca7d780696006e4762b8270ddafddcf63c1fb99cb43cce2ab309b33ef2f3e7"
+      },
+      {
+        "entryId": "UT-E122",
+        "semanticDigest": "22978876883788ffb5288e8137b2d6c285a5d1eb411cde64f93742cba3ee4cf3"
+      },
+      {
+        "entryId": "UT-O101",
+        "semanticDigest": "290dce9b92854024a4554fb4873f4e6add0e941edb57959dea0d6ca6f087a1ca"
+      },
+      {
+        "entryId": "UT-O102",
+        "semanticDigest": "deecc63e309b8ba46d0be6ec7fe45805edfa8f61c9540b29dbf602c8eb9c5fd9"
+      },
+      {
+        "entryId": "UT-O103",
+        "semanticDigest": "786c83d636b03e1b9ed119b1190ecda620106f6a2978a4c98a75d89c412154ea"
+      },
+      {
+        "entryId": "UT-O104",
+        "semanticDigest": "178ee67b453b0021d08cd1d7b9596ca5f1d24589094c25fdf41d7df26c6f2c13"
+      },
+      {
+        "entryId": "UT-O105",
+        "semanticDigest": "9d1e75b305f04c68eaa94a3178bc2d48a84749549dbdd3479bb22f4948323034"
+      },
+      {
+        "entryId": "UT-O106",
+        "semanticDigest": "ceb3e479bfcb2dd954004689b770e6435ec93932f61f244c2a5275bc726f1ca5"
+      },
+      {
+        "entryId": "UT-O107",
+        "semanticDigest": "638495c0647c81e05d4b4176ba4cca7d27eaf54a95c9cd4c467eb841d7da06fb"
+      },
+      {
+        "entryId": "UT-O108",
+        "semanticDigest": "651d7d250bd026083087cdc2430e71c48048fd35bf3bc4f7b2ddfe54ad1473f1"
+      }
+    ],
+    "sourceReads": [
+      {
+        "sourceKey": "R-AUDIT-SOURCES",
+        "path": "research/history/v0.2-audit/SOURCES.md",
+        "sha256": "f9b6fc00e62f2e76d92a77f51849d126ddc37fa8f0e3c4781dd36e03e2e7c7dc"
+      },
+      {
+        "sourceKey": "R-CURRENT-AUDIT",
+        "path": "research/RRG_CURRENT/07_audit_report.md",
+        "sha256": "222487df50faa457b85d5748a846f728f2c4fd9845b4a33ffac181d6e45ebfa7"
+      },
+      {
+        "sourceKey": "R-CURRENT-BACKGROUND",
+        "path": "research/RRG_CURRENT/04_recursive_background_generation.md",
+        "sha256": "6d38f5f54fb5df931775eb1e8062dae2d8e75dd4c5d19d9e752d38fb1d35b7d5"
+      },
+      {
+        "sourceKey": "R-CURRENT-CATALOGUE",
+        "path": "research/RRG_CURRENT/06_evidence_catalog.md",
+        "sha256": "1306d8e0f86c3c25a09037dadbde0f140f9df30199b89e684f9bc71a6c96a5dc"
+      },
+      {
+        "sourceKey": "R-CURRENT-CHECKS-PACKAGE-VALIDATION-JSON",
+        "path": "research/RRG_CURRENT/checks/package_validation.json",
+        "sha256": "08119204887af30f804c7b8a6a7031a90f5be43ce8ba03f68601b72f75136353"
+      },
+      {
+        "sourceKey": "R-CURRENT-CHECKS-VERIFICATION-RESULTS-JSON",
+        "path": "research/RRG_CURRENT/checks/verification_results.json",
+        "sha256": "5586ec3ebf23e4df60afff048f1714c086ae36329f167af2ada69a4634d68133"
+      },
+      {
+        "sourceKey": "R-CURRENT-CHECKS-VERIFY-SMALL-RESULTS-PY",
+        "path": "research/RRG_CURRENT/checks/verify_small_results.py",
+        "sha256": "45b0ff7be762f2dc0ce66dd3acde6341d62e12df21f1325ed5b8b6014f8e6248"
+      },
+      {
+        "sourceKey": "R-CURRENT-CLAIMS",
+        "path": "research/RRG_CURRENT/08_claim_coverage.md",
+        "sha256": "2572f91aedc372b15881d34835ddd46de485baf496aa5539532f6e9daec44861"
+      },
+      {
+        "sourceKey": "R-CURRENT-CONTROL",
+        "path": "research/RRG_CURRENT/05_CHANGE_CONTROL.md",
+        "sha256": "b6a23af03483a25052b01308ea07c04d7be474575c52aeda942c2847d00cbb7a"
+      },
+      {
+        "sourceKey": "R-CURRENT-CORE",
+        "path": "research/RRG_CURRENT/00_LOCKED_CORE.md",
+        "sha256": "b6d3e7c75285889afe94cabf083ba5fb80f401c656613ba6a80d2f0149b655e1"
+      },
+      {
+        "sourceKey": "R-CURRENT-FOUNDATIONS-01-WORLD-EXPLANATION-MD",
+        "path": "research/RRG_CURRENT/foundations/01_world_explanation.md",
+        "sha256": "a3c4f376d4a81bf8fc158d3c786c92e5c88b454aeead88173c4139420f4bbddb"
+      },
+      {
+        "sourceKey": "R-CURRENT-FOUNDATIONS-02-SCIENTIFIC-FRAMEWORK-MD",
+        "path": "research/RRG_CURRENT/foundations/02_scientific_framework.md",
+        "sha256": "269b6e4bd7c76e15f19f4c0ff752276ba2a1de76e0b84294516d2d3ef8c998c5"
+      },
+      {
+        "sourceKey": "R-CURRENT-FOUNDATIONS-03-MATHEMATICAL-CORE-MD",
+        "path": "research/RRG_CURRENT/foundations/03_mathematical_core.md",
+        "sha256": "57d1aaa129d7edb780b83886b8b8ede40f7b30cf77a2d6b1f400c651ad1f92e4"
+      },
+      {
+        "sourceKey": "R-CURRENT-FOUNDATIONS-ERRATA-MD",
+        "path": "research/RRG_CURRENT/foundations/ERRATA.md",
+        "sha256": "d01091bbc9fec01e1cb7ad16763b344849747b27b32b6e378d5f04d02e65b58f"
+      },
+      {
+        "sourceKey": "R-CURRENT-GUIDE",
+        "path": "research/RRG_CURRENT/README.md",
+        "sha256": "a0f10bc444695e0cdb80576aea42296357e6aba373fbd9643a1c6408918cee7a"
+      },
+      {
+        "sourceKey": "R-CURRENT-ILLUSTRATIONS",
+        "path": "research/RRG_CURRENT/05_mathematical_source_model.md",
+        "sha256": "659e8640c91cb21815f32c45fb6cef9ddda302205cf20027607303721ee9bfab"
+      },
+      {
+        "sourceKey": "R-CURRENT-MATH",
+        "path": "research/RRG_CURRENT/03_mathematical_core.md",
+        "sha256": "7f227e0a0e25eb5121dc027798e4f071f64ce9283db5c21386583964e6a2c9c8"
+      },
+      {
+        "sourceKey": "R-CURRENT-REGISTER",
+        "path": "research/RRG_CURRENT/sources.json",
+        "sha256": "ecb705c8c3d57af1ebdfd76b38ccb8d36916a2f40e63c852463dc63e21b5f7f4"
+      },
+      {
+        "sourceKey": "R-CURRENT-SCIENCE",
+        "path": "research/RRG_CURRENT/02_scientific_framework.md",
+        "sha256": "c696745648aab5a7393d70f307f94b63b193dac6b355224ee0bc9c61f4459a37"
+      },
+      {
+        "sourceKey": "R-CURRENT-WORLD",
+        "path": "research/RRG_CURRENT/01_world_explanation.md",
+        "sha256": "1dca3d0c998351db2fecbdf7f285f20b70c8e3fe9be791898f15607611163c46"
+      },
+      {
+        "sourceKey": "R-HISTORY-REPO-ADDITIONAL",
+        "path": "research/history/repository-current-2026-10-01/08_ADDITIONAL_PRIMARY_EVIDENCE.md",
+        "sha256": "fb321094813ee82880537b5671ae242a7bd97b2638af5d2cb406d3ca9db67fa6"
+      },
+      {
+        "sourceKey": "R-HISTORY-REPO-INTERACTIONS",
+        "path": "research/history/repository-current-2026-10-01/07_EMERGENT_INTERACTION_EVIDENCE.md",
+        "sha256": "92c24d25ac234cd15e36902b81c389502af8080ac240d21171108eb93b4a7670"
+      }
+    ],
+    "renderedBodies": [
+      {
+        "base": "/",
+        "sha256": "787dc6b3e2ab200d525ddf0ed94dd555dce56782301b3d1f845322474bf50886",
+        "plainLanguageSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sourceProjectionSha256": null
+      },
+      {
+        "base": "/unity-theory/",
+        "sha256": "d5c91127e0d7351e8d45cc6914cb95b1ba2ba55d20bdda5cf0f184029dc71f57",
+        "plainLanguageSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sourceProjectionSha256": null
+      }
+    ]
+  },
+  "checks": {
+    "terminology": "terminology: Explicit reviewed-content decision by Claude Opus 5.6 (AI agent): AI agent comparison of the changes since v0.3.3, not a human or scientific review. Read the changed text of the website pages, technical readings and sources 01, 02, 03, 04, README, manifest and authority. Unchanged text was not reread. Edition-label changes in the evidence and source-link tables and version-only metadata were compared by script. Locked core and 01 section 1.1 unchanged.",
+    "meaning": "meaning: Explicit reviewed-content decision by Claude Opus 5.6 (AI agent): AI agent comparison of the changes since v0.3.3, not a human or scientific review. Read the changed text of the website pages, technical readings and sources 01, 02, 03, 04, README, manifest and authority. Unchanged text was not reread. Edition-label changes in the evidence and source-link tables and version-only metadata were compared by script. Locked core and 01 section 1.1 unchanged.",
+    "assumptions": "assumptions: Explicit reviewed-content decision by Claude Opus 5.6 (AI agent): AI agent comparison of the changes since v0.3.3, not a human or scientific review. Read the changed text of the website pages, technical readings and sources 01, 02, 03, 04, README, manifest and authority. Unchanged text was not reread. Edition-label changes in the evidence and source-link tables and version-only metadata were compared by script. Locked core and 01 section 1.1 unchanged.",
+    "hypotheses": "hypotheses: Explicit reviewed-content decision by Claude Opus 5.6 (AI agent): AI agent comparison of the changes since v0.3.3, not a human or scientific review. Read the changed text of the website pages, technical readings and sources 01, 02, 03, 04, README, manifest and authority. Unchanged text was not reread. Edition-label changes in the evidence and source-link tables and version-only metadata were compared by script. Locked core and 01 section 1.1 unchanged.",
+    "evidenceDescriptions": "evidenceDescriptions: Explicit reviewed-content decision by Claude Opus 5.6 (AI agent): AI agent comparison of the changes since v0.3.3, not a human or scientific review. Read the changed text of the website pages, technical readings and sources 01, 02, 03, 04, README, manifest and authority. Unchanged text was not reread. Edition-label changes in the evidence and source-link tables and version-only metadata were compared by script. Locked core and 01 section 1.1 unchanged.",
+    "openQuestions": "openQuestions: Explicit reviewed-content decision by Claude Opus 5.6 (AI agent): AI agent comparison of the changes since v0.3.3, not a human or scientific review. Read the changed text of the website pages, technical readings and sources 01, 02, 03, 04, README, manifest and authority. Unchanged text was not reread. Edition-label changes in the evidence and source-link tables and version-only metadata were compared by script. Locked core and 01 section 1.1 unchanged.",
+    "attribution": "attribution: Explicit reviewed-content decision by Claude Opus 5.6 (AI agent): AI agent comparison of the changes since v0.3.3, not a human or scientific review. Read the changed text of the website pages, technical readings and sources 01, 02, 03, 04, README, manifest and authority. Unchanged text was not reread. Edition-label changes in the evidence and source-link tables and version-only metadata were compared by script. Locked core and 01 section 1.1 unchanged.",
+    "sourceMappings": "sourceMappings: Explicit reviewed-content decision by Claude Opus 5.6 (AI agent): AI agent comparison of the changes since v0.3.3, not a human or scientific review. Read the changed text of the website pages, technical readings and sources 01, 02, 03, 04, README, manifest and authority. Unchanged text was not reread. Edition-label changes in the evidence and source-link tables and version-only metadata were compared by script. Locked core and 01 section 1.1 unchanged."
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "schema": "unity-website-fidelity-decision/1",
+  "purpose": "website-source-fidelity/1",
+  "entryId": "UT-D09",
+  "fingerprint": "129f831fb98b971e177f78a5251e29efad3244c4c788be55b9be4ed69242f6b8",
+  "reviewerKind": "agent",
+  "reviewedAt": "2026-12-25T15:09:18.851Z",
+  "outcome": "accepted",
+  "scientificCertification": false,
+  "rationale": "Automatic metadata-only delta; reused prior comparisons from docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root/docs/evidence/fidelity-v033/decisions/UT-D09.json, SHA-256 3c8fa22b7e8ffe059664004dea4228a10aecfa7681e1901423bb12eda2e7f66d. Edition, revision and generated provenance changed; content, relevant dependency content, bibliography, renderer and execution evidence did not.",
+  "inputs": {
+    "fingerprint": "129f831fb98b971e177f78a5251e29efad3244c4c788be55b9be4ed69242f6b8",
+    "ownRead": {
+      "id": "UT-D09",
+      "route": "/claims/UT-D09/",
+      "title": "Replication and recurrence",
+      "description": "A locked RRG meaning; a definition is not an experimental finding.",
+      "revision": 3,
+      "kind": "definition",
+      "lang": "en",
+      "audience": "technical",
+      "researchEdition": "RRG v0.4.0 — plain wording and corrections, 2026-12-25",
+      "publicationState": "published",
+      "publishedAt": "2026-10-05",
+      "updatedAt": "2026-10-05",
+      "sourceRefs": [
+        "R-CURRENT-CORE"
+      ],
+      "dependsOn": [
+        "UT-D06",
+        "UT-D08"
+      ],
+      "related": [],
+      "bibRefs": [],
+      "contentOrigin": "source-bound",
+      "sourceBinding": {
+        "sourceKey": "R-CURRENT-CORE",
+        "sourceSha256": "b6d3e7c75285889afe94cabf083ba5fb80f401c656613ba6a80d2f0149b655e1",
+        "startLine": 114,
+        "endLine": 126,
+        "excerptSha256": "6a0b719f6b5236c68fc8f6c9663e9c5d69f01a9621e54d8e9ade00ee9ad639e2"
+      },
+      "statement": "## 9. Replication / recurrence\n\nReplication, duplication, autocatalysis, reproduction, aggregation, differentiation, self-assembly, and symmetry breaking are **possible mechanisms of higher-level formation or propagation**, not mandatory steps in the core recursion.\n\nRRG never requires:\n\n\\[\nA\\rightarrow A+A\\rightarrow B\n\\]\n\nat every level.\n\nBiological replication is therefore an example, not the definition of recursion.\n",
+      "plainLanguage": "Replication is one possible way to form or propagate organization; it is not required at every level.",
+      "scope": "A locked RRG meaning; a definition is not an experimental finding.",
+      "evidenceState": "not-applicable",
+      "body": "",
+      "sourceMapping": "00_LOCKED_CORE.md §9; new navigation ID, source has no UT ID.",
+      "adapter": "markdown/1",
+      "assumptions": [],
+      "testRefs": [],
+      "evidenceRefs": [],
+      "limits": "",
+      "rightsRef": "RIGHTS-RESEARCH-FIRST-EDITION-2033"
+    },
+    "materialUpdatedAt": "2026-10-05",
+    "dependencies": [
+      {
+        "entryId": "UT-D01",
+        "semanticDigest": "4cfe6bee48e2eac4a5e54a004723ce3435adf0bcae8e77c1b3749a96747ace7a"
+      },
+      {
+        "entryId": "UT-D02",
+        "semanticDigest": "8236cf9744f8b13dc433303cf0069c43b349ce2235eee2aa3c6f2aa802e0ee59"
+      },
+      {
+        "entryId": "UT-D03",
+        "semanticDigest": "3b04daaf67db74459e41db8071fa6323e6412667cb115b80f5e4682a3cdccf7e"
+      },
+      {
+        "entryId": "UT-D05",
+        "semanticDigest": "de9a90e3d7480ad176ed930bb6f770600604242dd8bf7474764b941d687b61cb"
+      },
+      {
+        "entryId": "UT-D06",
+        "semanticDigest": "9617693c16896bdbf85e5153a008810a2b1332f63b4fafb0d2d5fe6a75f61cf5"
+      },
+      {
+        "entryId": "UT-D08",
+        "semanticDigest": "3e14574482dc3770f1e2252f3a1cd00d965eb50a06de0870ff4f723c0721d900"
+      }
+    ],
+    "sourceReads": [
+      {
+        "sourceKey": "R-CURRENT-CORE",
+        "path": "research/RRG_CURRENT/00_LOCKED_CORE.md",
+        "sha256": "b6d3e7c75285889afe94cabf083ba5fb80f401c656613ba6a80d2f0149b655e1"
+      }
+    ],
+    "renderedBodies": [
+      {
+        "base": "/",
+        "sha256": "1b123b9f36a0fc13f8395c26238ad9b4fc7bd3c3e0d96cab4fbc61d689da2255",
+        "plainLanguageSha256": "714e8089403fe8d565914e8fa98f6afd5a55c94affe8a74a6ce3b06cff247df0",
+        "sourceProjectionSha256": null
+      },
+      {
+        "base": "/unity-theory/",
+        "sha256": "1b123b9f36a0fc13f8395c26238ad9b4fc7bd3c3e0d96cab4fbc61d689da2255",
+        "plainLanguageSha256": "714e8089403fe8d565914e8fa98f6afd5a55c94affe8a74a6ce3b06cff247df0",
+        "sourceProjectionSha256": null
+      }
+    ]
+  },
+  "checks": {
+    "terminology": "terminology: Automatic metadata-only delta; reused prior comparisons from docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root/docs/evidence/fidelity-v033/decisions/UT-D09.json, SHA-256 3c8fa22b7e8ffe059664004dea4228a10aecfa7681e1901423bb12eda2e7f66d. Edition, revision and generated provenance changed; content, relevant dependency content, bibliography, renderer and execution evidence did not. Prior comparison: Prior individual v0.3.2 comparison: docs/evidence/fidelity-v032/decisions/UT-D09.json, SHA-256 eb9b59ab0af8d32a7a912ab856c3c7d1cb28c592c2f1d860e4ab01c5b72042be. Reused only for unchanged scientific material; current edition/provenance and the one scientific paragraph delta were inspected here. Compared all changed own fields: only edition labels, revision counters, source-binding identity or corrected edition/provenance wording differ. The prior v0.3.2 scientific comparison is reused for unchanged material. Inspected v0.3.3 fields: researchEdition; changed source identities: none. Dependency membership is unchanged; changed dependency digests are accounted for by this same 84-reading edition transaction. Comparison axis: terminology; terminology and meaning retain the core/extension distinction, assumptions and hypotheses retain conditional status, evidence descriptions and open questions are not upgraded, and attribution/source mappings bind the exact current sources.",
+    "meaning": "meaning: Automatic metadata-only delta; reused prior comparisons from docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root/docs/evidence/fidelity-v033/decisions/UT-D09.json, SHA-256 3c8fa22b7e8ffe059664004dea4228a10aecfa7681e1901423bb12eda2e7f66d. Edition, revision and generated provenance changed; content, relevant dependency content, bibliography, renderer and execution evidence did not. Prior comparison: Prior individual v0.3.2 comparison: docs/evidence/fidelity-v032/decisions/UT-D09.json, SHA-256 eb9b59ab0af8d32a7a912ab856c3c7d1cb28c592c2f1d860e4ab01c5b72042be. Reused only for unchanged scientific material; current edition/provenance and the one scientific paragraph delta were inspected here. Compared all changed own fields: only edition labels, revision counters, source-binding identity or corrected edition/provenance wording differ. The prior v0.3.2 scientific comparison is reused for unchanged material. Inspected v0.3.3 fields: researchEdition; changed source identities: none. Dependency membership is unchanged; changed dependency digests are accounted for by this same 84-reading edition transaction. Comparison axis: meaning; terminology and meaning retain the core/extension distinction, assumptions and hypotheses retain conditional status, evidence descriptions and open questions are not upgraded, and attribution/source mappings bind the exact current sources.",
+    "assumptions": "assumptions: Automatic metadata-only delta; reused prior comparisons from docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root/docs/evidence/fidelity-v033/decisions/UT-D09.json, SHA-256 3c8fa22b7e8ffe059664004dea4228a10aecfa7681e1901423bb12eda2e7f66d. Edition, revision and generated provenance changed; content, relevant dependency content, bibliography, renderer and execution evidence did not. Prior comparison: Prior individual v0.3.2 comparison: docs/evidence/fidelity-v032/decisions/UT-D09.json, SHA-256 eb9b59ab0af8d32a7a912ab856c3c7d1cb28c592c2f1d860e4ab01c5b72042be. Reused only for unchanged scientific material; current edition/provenance and the one scientific paragraph delta were inspected here. Compared all changed own fields: only edition labels, revision counters, source-binding identity or corrected edition/provenance wording differ. The prior v0.3.2 scientific comparison is reused for unchanged material. Inspected v0.3.3 fields: researchEdition; changed source identities: none. Dependency membership is unchanged; changed dependency digests are accounted for by this same 84-reading edition transaction. Comparison axis: assumptions; terminology and meaning retain the core/extension distinction, assumptions and hypotheses retain conditional status, evidence descriptions and open questions are not upgraded, and attribution/source mappings bind the exact current sources.",
+    "hypotheses": "hypotheses: Automatic metadata-only delta; reused prior comparisons from docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root/docs/evidence/fidelity-v033/decisions/UT-D09.json, SHA-256 3c8fa22b7e8ffe059664004dea4228a10aecfa7681e1901423bb12eda2e7f66d. Edition, revision and generated provenance changed; content, relevant dependency content, bibliography, renderer and execution evidence did not. Prior comparison: Prior individual v0.3.2 comparison: docs/evidence/fidelity-v032/decisions/UT-D09.json, SHA-256 eb9b59ab0af8d32a7a912ab856c3c7d1cb28c592c2f1d860e4ab01c5b72042be. Reused only for unchanged scientific material; current edition/provenance and the one scientific paragraph delta were inspected here. Compared all changed own fields: only edition labels, revision counters, source-binding identity or corrected edition/provenance wording differ. The prior v0.3.2 scientific comparison is reused for unchanged material. Inspected v0.3.3 fields: researchEdition; changed source identities: none. Dependency membership is unchanged; changed dependency digests are accounted for by this same 84-reading edition transaction. Comparison axis: hypotheses; terminology and meaning retain the core/extension distinction, assumptions and hypotheses retain conditional status, evidence descriptions and open questions are not upgraded, and attribution/source mappings bind the exact current sources.",
+    "evidenceDescriptions": "evidenceDescriptions: Automatic metadata-only delta; reused prior comparisons from docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root/docs/evidence/fidelity-v033/decisions/UT-D09.json, SHA-256 3c8fa22b7e8ffe059664004dea4228a10aecfa7681e1901423bb12eda2e7f66d. Edition, revision and generated provenance changed; content, relevant dependency content, bibliography, renderer and execution evidence did not. Prior comparison: Prior individual v0.3.2 comparison: docs/evidence/fidelity-v032/decisions/UT-D09.json, SHA-256 eb9b59ab0af8d32a7a912ab856c3c7d1cb28c592c2f1d860e4ab01c5b72042be. Reused only for unchanged scientific material; current edition/provenance and the one scientific paragraph delta were inspected here. Compared all changed own fields: only edition labels, revision counters, source-binding identity or corrected edition/provenance wording differ. The prior v0.3.2 scientific comparison is reused for unchanged material. Inspected v0.3.3 fields: researchEdition; changed source identities: none. Dependency membership is unchanged; changed dependency digests are accounted for by this same 84-reading edition transaction. Comparison axis: evidenceDescriptions; terminology and meaning retain the core/extension distinction, assumptions and hypotheses retain conditional status, evidence descriptions and open questions are not upgraded, and attribution/source mappings bind the exact current sources.",
+    "openQuestions": "openQuestions: Automatic metadata-only delta; reused prior comparisons from docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root/docs/evidence/fidelity-v033/decisions/UT-D09.json, SHA-256 3c8fa22b7e8ffe059664004dea4228a10aecfa7681e1901423bb12eda2e7f66d. Edition, revision and generated provenance changed; content, relevant dependency content, bibliography, renderer and execution evidence did not. Prior comparison: Prior individual v0.3.2 comparison: docs/evidence/fidelity-v032/decisions/UT-D09.json, SHA-256 eb9b59ab0af8d32a7a912ab856c3c7d1cb28c592c2f1d860e4ab01c5b72042be. Reused only for unchanged scientific material; current edition/provenance and the one scientific paragraph delta were inspected here. Compared all changed own fields: only edition labels, revision counters, source-binding identity or corrected edition/provenance wording differ. The prior v0.3.2 scientific comparison is reused for unchanged material. Inspected v0.3.3 fields: researchEdition; changed source identities: none. Dependency membership is unchanged; changed dependency digests are accounted for by this same 84-reading edition transaction. Comparison axis: openQuestions; terminology and meaning retain the core/extension distinction, assumptions and hypotheses retain conditional status, evidence descriptions and open questions are not upgraded, and attribution/source mappings bind the exact current sources.",
+    "attribution": "attribution: Automatic metadata-only delta; reused prior comparisons from docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root/docs/evidence/fidelity-v033/decisions/UT-D09.json, SHA-256 3c8fa22b7e8ffe059664004dea4228a10aecfa7681e1901423bb12eda2e7f66d. Edition, revision and generated provenance changed; content, relevant dependency content, bibliography, renderer and execution evidence did not. Prior comparison: Prior individual v0.3.2 comparison: docs/evidence/fidelity-v032/decisions/UT-D09.json, SHA-256 eb9b59ab0af8d32a7a912ab856c3c7d1cb28c592c2f1d860e4ab01c5b72042be. Reused only for unchanged scientific material; current edition/provenance and the one scientific paragraph delta were inspected here. Compared all changed own fields: only edition labels, revision counters, source-binding identity or corrected edition/provenance wording differ. The prior v0.3.2 scientific comparison is reused for unchanged material. Inspected v0.3.3 fields: researchEdition; changed source identities: none. Dependency membership is unchanged; changed dependency digests are accounted for by this same 84-reading edition transaction. Comparison axis: attribution; terminology and meaning retain the core/extension distinction, assumptions and hypotheses retain conditional status, evidence descriptions and open questions are not upgraded, and attribution/source mappings bind the exact current sources.",
+    "sourceMappings": "sourceMappings: Automatic metadata-only delta; reused prior comparisons from docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root/docs/evidence/fidelity-v033/decisions/UT-D09.json, SHA-256 3c8fa22b7e8ffe059664004dea4228a10aecfa7681e1901423bb12eda2e7f66d. Edition, revision and generated provenance changed; content, relevant dependency content, bibliography, renderer and execution evidence did not. Prior comparison: Prior individual v0.3.2 comparison: docs/evidence/fidelity-v032/decisions/UT-D09.json, SHA-256 eb9b59ab0af8d32a7a912ab856c3c7d1cb28c592c2f1d860e4ab01c5b72042be. Reused only for unchanged scientific material; current edition/provenance and the one scientific paragraph delta were inspected here. Compared all changed own fields: only edition labels, revision counters, source-binding identity or corrected edition/provenance wording differ. The prior v0.3.2 scientific comparison is reused for unchanged material. Inspected v0.3.3 fields: researchEdition; changed source identities: none. Dependency membership is unchanged; changed dependency digests are accounted for by this same 84-reading edition transaction. Comparison axis: sourceMappings; terminology and meaning retain the core/extension distinction, assumptions and hypotheses retain conditional status, evidence descriptions and open questions are not upgraded, and attribution/source mappings bind the exact current sources."
+  }
+}

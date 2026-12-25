@@ -1,0 +1,264 @@
+{
+  "schema": "rrg-edition-run/1",
+  "category": "factual-mathematical correction",
+  "version": "0.4.0",
+  "edition": "RRG v0.4.0 — plain wording and corrections, 2026-12-25",
+  "date": "2026-12-25",
+  "label": "plain wording and corrections",
+  "approval": "Owner go-ahead of 25 December 2026, docs/handoffs/RRG_OWNER_FEEDBACK_2026-10-06.md section 32",
+  "head": "e4183fadbc0108dcb0583a8c7a64bb3d4a38ac2e",
+  "prior": "docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root",
+  "snapshot": "research/history/repository-current-v0.3.3-2026-12-25",
+  "changePath": "research/publication/source-revision-v0.4.0.json",
+  "realSources": [
+    "research/RRG_CURRENT/01_world_explanation.md",
+    "research/RRG_CURRENT/02_scientific_framework.md",
+    "research/RRG_CURRENT/03_mathematical_core.md",
+    "research/RRG_CURRENT/04_recursive_background_generation.md",
+    "research/RRG_CURRENT/CURRENT_MANIFEST.md",
+    "research/RRG_CURRENT/README.md",
+    "research/RRG_CURRENT/SOURCE_AUTHORITY.md"
+  ],
+  "sourceFiles": [
+    {
+      "path": "00_LOCKED_CORE.md",
+      "bytes": 5871,
+      "sha256": "b6d3e7c75285889afe94cabf083ba5fb80f401c656613ba6a80d2f0149b655e1",
+      "role": "normative-core"
+    },
+    {
+      "path": "01_world_explanation.md",
+      "bytes": 38768,
+      "sha256": "1dca3d0c998351db2fecbdf7f285f20b70c8e3fe9be791898f15607611163c46",
+      "role": "current-research-document"
+    },
+    {
+      "path": "02_scientific_framework.md",
+      "bytes": 40428,
+      "sha256": "c696745648aab5a7393d70f307f94b63b193dac6b355224ee0bc9c61f4459a37",
+      "role": "current-research-document"
+    },
+    {
+      "path": "03_mathematical_core.md",
+      "bytes": 28389,
+      "sha256": "7f227e0a0e25eb5121dc027798e4f071f64ce9283db5c21386583964e6a2c9c8",
+      "role": "current-research-document"
+    },
+    {
+      "path": "04_recursive_background_generation.md",
+      "bytes": 58830,
+      "sha256": "6d38f5f54fb5df931775eb1e8062dae2d8e75dd4c5d19d9e752d38fb1d35b7d5",
+      "role": "current-publication-companion"
+    },
+    {
+      "path": "05_CHANGE_CONTROL.md",
+      "bytes": 2971,
+      "sha256": "b6a23af03483a25052b01308ea07c04d7be474575c52aeda942c2847d00cbb7a",
+      "role": "change-control"
+    },
+    {
+      "path": "05_mathematical_source_model.md",
+      "bytes": 13116,
+      "sha256": "659e8640c91cb21815f32c45fb6cef9ddda302205cf20027607303721ee9bfab",
+      "role": "current-publication-companion"
+    },
+    {
+      "path": "06_evidence_catalog.md",
+      "bytes": 28412,
+      "sha256": "1306d8e0f86c3c25a09037dadbde0f140f9df30199b89e684f9bc71a6c96a5dc",
+      "role": "evidence-catalog"
+    },
+    {
+      "path": "07_audit_report.md",
+      "bytes": 13785,
+      "sha256": "222487df50faa457b85d5748a846f728f2c4fd9845b4a33ffac181d6e45ebfa7",
+      "role": "audit-report"
+    },
+    {
+      "path": "08_claim_coverage.md",
+      "bytes": 11694,
+      "sha256": "2572f91aedc372b15881d34835ddd46de485baf496aa5539532f6e9daec44861",
+      "role": "claim-registry"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 21077,
+      "sha256": "c8687b9e4c9f610b3f5e57bba48736d8b47f3d12189cbaba5f62352ec388b1f6",
+      "role": "edition-history"
+    },
+    {
+      "path": "CURRENT_MANIFEST.md",
+      "bytes": 4205,
+      "sha256": "b7597fbf4c380af2615576e28ccf44184a8546de626ed8e5d3fac0bf3a5a45a4",
+      "role": "edition-manifest"
+    },
+    {
+      "path": "README.md",
+      "bytes": 11525,
+      "sha256": "a0f10bc444695e0cdb80576aea42296357e6aba373fbd9643a1c6408918cee7a",
+      "role": "package-guide"
+    },
+    {
+      "path": "SOURCE_AUTHORITY.md",
+      "bytes": 5240,
+      "sha256": "71668a266f3b6cb65123df17ecc54e68340d82cf6ae807142a76cf370e96515b",
+      "role": "source-authority"
+    },
+    {
+      "path": "sources.json",
+      "bytes": 29476,
+      "sha256": "ecb705c8c3d57af1ebdfd76b38ccb8d36916a2f40e63c852463dc63e21b5f7f4",
+      "role": "source-register"
+    },
+    {
+      "path": "foundations/01_world_explanation.md",
+      "bytes": 17580,
+      "sha256": "a3c4f376d4a81bf8fc158d3c786c92e5c88b454aeead88173c4139420f4bbddb",
+      "role": "audited-foundation-snapshot"
+    },
+    {
+      "path": "foundations/02_scientific_framework.md",
+      "bytes": 29586,
+      "sha256": "269b6e4bd7c76e15f19f4c0ff752276ba2a1de76e0b84294516d2d3ef8c998c5",
+      "role": "audited-foundation-snapshot"
+    },
+    {
+      "path": "foundations/03_mathematical_core.md",
+      "bytes": 24450,
+      "sha256": "57d1aaa129d7edb780b83886b8b8ede40f7b30cf77a2d6b1f400c651ad1f92e4",
+      "role": "audited-foundation-snapshot"
+    },
+    {
+      "path": "foundations/ERRATA.md",
+      "bytes": 2504,
+      "sha256": "d01091bbc9fec01e1cb7ad16763b344849747b27b32b6e378d5f04d02e65b58f",
+      "role": "foundation-errata"
+    },
+    {
+      "path": "checks/baseline_hashes.json",
+      "bytes": 988,
+      "sha256": "a12e129e5dabf397e94dad7394c0e7acb4833b2f1f4174e6eb0bab61d5faea3a",
+      "role": "audit-check"
+    },
+    {
+      "path": "checks/package_validation.json",
+      "bytes": 1738,
+      "sha256": "08119204887af30f804c7b8a6a7031a90f5be43ce8ba03f68601b72f75136353",
+      "role": "audit-check"
+    },
+    {
+      "path": "checks/validate_package.py",
+      "bytes": 5044,
+      "sha256": "6cc75c079176b3ec0a90527beba0159f454fe25519ed9efb205cf91e7057ea23",
+      "role": "audit-check"
+    },
+    {
+      "path": "checks/verification_results.json",
+      "bytes": 2181,
+      "sha256": "5586ec3ebf23e4df60afff048f1714c086ae36329f167af2ada69a4634d68133",
+      "role": "audit-check"
+    },
+    {
+      "path": "checks/verify_small_results.py",
+      "bytes": 4848,
+      "sha256": "45b0ff7be762f2dc0ce66dd3acde6341d62e12df21f1325ed5b8b6014f8e6248",
+      "role": "audit-check"
+    }
+  ],
+  "phase": "checked",
+  "checks": [
+    {
+      "name": "source-revision",
+      "argv": [
+        "scripts/check-source-revision.ts",
+        "--prior-root",
+        "docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root",
+        "--change",
+        "research/publication/source-revision-v0.4.0.json",
+        "--evidence-dir",
+        "docs/evidence/edition-2026-12-25-v0.4.0/checks"
+      ],
+      "exitCode": 0,
+      "at": "2026-12-25T15:09:11.529Z"
+    },
+    {
+      "name": "fidelity",
+      "argv": [
+        "scripts/check-content.ts",
+        "--evidence-dir",
+        "docs/evidence/edition-2026-12-25-v0.4.0/checks"
+      ],
+      "exitCode": 0,
+      "at": "2026-12-25T15:26:06.195Z"
+    },
+    {
+      "name": "diagnostics",
+      "argv": [
+        "node_modules/astro/bin/astro.mjs",
+        "check"
+      ],
+      "exitCode": 0,
+      "at": "2026-12-25T15:26:34.862Z"
+    },
+    {
+      "name": "target-build",
+      "argv": [
+        "scripts/build.ts",
+        "--mode",
+        "preview",
+        "--config",
+        "config/site.json",
+        "--output",
+        "dist/edition-v0.4.0-target"
+      ],
+      "exitCode": 0,
+      "at": "2026-12-25T15:27:41.302Z"
+    },
+    {
+      "name": "target-output-audit",
+      "argv": [
+        "scripts/audit-output.ts",
+        "--dir",
+        "dist/edition-v0.4.0-target"
+      ],
+      "exitCode": 0,
+      "at": "2026-12-25T15:28:30.798Z"
+    }
+  ],
+  "registrationPins": {
+    "research/publication/records.yaml": "4cfb17e803015ec9b675f3ec01b3da705b7a132a429e4f768afb17b84faa2c65",
+    "research/publication/canonical-documents.yaml": "989c9e41a233a63335aecc53cba9e9cc3b82c60f440fcbe8a7a5e4aec54d4db4",
+    "research/publication/pages/article-how-existing-structures-make-new-organization-possible.md": "ab9e04e5d688d3c94c42a024dcc446941299784693fffd650f0347c6aa037d0b",
+    "research/publication/pages/article-when-can-a-whole-be-treated-as-one-useful-unit.md": "bf52b91170d8e0ae43e7c092dfda3816940c4ade4a3666d58905ae4870e00914",
+    "research/publication/pages/concept-background.md": "b0958505cb4e70fcba8bb60a53b2b26e1aec037621b6d0df630a67841d5fb29a",
+    "research/publication/pages/concept-interactions.md": "3d2c5be7d3520030e24e814e6361c5b91db0bcb69eec7300ab482be9b0d0cf1c",
+    "research/publication/pages/concept-recursion.md": "e43137b3b34bd641e64df8a8b23da3067bfa189400a49d70462713fa31c91a21",
+    "research/publication/pages/concept-stability.md": "108e50b3e7a869c3af65dc4e5e619e1531cfd0539bed79a6c784ca0f931cf21b",
+    "research/publication/pages/concepts.md": "c1ad65783da478b820dddb0e008249e5067320866b1d40a2e62059fdd68ca3aa",
+    "research/publication/pages/critics.md": "55751fc35e4745126ca23836ea8f16dc7929719786bd66077f63dcd50e635e5a",
+    "research/publication/pages/evidence.md": "a963fb5fe7e65e1d78df8d3c07ec54f23eff82f5014b1345eb30edc8dd5929d3",
+    "research/publication/pages/example-brain.md": "856e409295a8084a95166b41cf58b566f38c2e48eda96722165526bbd39c927e",
+    "research/publication/pages/example-carbon-arrangement.md": "3d1e9f5d6dd0d2e8b177f9d225ec8c42f1482879ac34c1d359b998e8bd216688",
+    "research/publication/pages/example-cell.md": "bb2fb51e072cc0c5fe4e9319f555df177d17878ce1926eb90c19c1a3caaff8fb",
+    "research/publication/pages/example-first-structures.md": "e1297a8602e1c42128288521e8bc40213ab9532cbdceea02f70a51a0842a61f9",
+    "research/publication/pages/example-life-environment.md": "9921e3d98dd385176c0538c627f7371738678b190381af60094b7a275a0f9672",
+    "research/publication/pages/example-molecule.md": "2c2b9a5422301fb00f812245a384b38b387d7f9e5cdfa67afeaa7f20e81b72ae",
+    "research/publication/pages/example-star.md": "26861804c204b8c92556ad9ed17605eb0e9961a432818b9d94a63c3e6f1aeaed",
+    "research/publication/pages/example-string.md": "425aedaafcaa852789959b9d7ae9f7a96bc3055854a97ddf330c1a940abaea6d",
+    "research/publication/pages/example-water.md": "1867d8935aefa6050ab99e3b012b95f61925342b6793ad59a8c6a9de30b1e22e",
+    "research/publication/pages/examples.md": "da16973629897f9f28c1d373f101ffe0d1732f953b7461f11fe3ace4ec226ea3",
+    "research/publication/pages/experiments.md": "98de4f3d350072adade1a8fc437c72914cf78d76c410574009292c42759a3e28",
+    "research/publication/pages/glossary.md": "5fbbca190d6d57b0e4d05d2e0575d24baf8c41b222ca5d710634fcb9eea41f74",
+    "research/publication/pages/home.md": "3e04ff94be2bd3f03c39ad37c06f1fe6aaac90bac49f7f12d31fe9c1fe764982",
+    "research/publication/pages/related-work.md": "7704f82bf6e00f20edb95edf4ab4f48d72e721f9a617ffd6a7dae6d1b9746f2c",
+    "research/publication/pages/source-links.md": "5ebf415bfc82867704e0ead71376b9bc5c86add90061dc37f1bd67b6648a7493",
+    "research/publication/pages/start.md": "9a5e1c201925ec71228dc198d8684e9e7092c3367031e2dba7dc904e05184af5",
+    "research/publication/pages/technical-documents.md": "16ce45ea8cf39c2c82f12cce5207865625e8ad0996f317d16d7d5706ef2a6af0",
+    "research/publication/pages/uses.md": "5a8f460215a8dde68d1a4a174fd5d8e43bdd85a72df3e9b70a58df7833af3fd8",
+    "config/research-source.json": "55eb9ae70bd2af3cd30c1cb699563ed6f30fd6105ca161d9ca2abb1b7457508e",
+    "research/publication/source-index.yaml": "69b214e482943b88d3dd76b210c6e3d09fdbd0ddb0b4c6082047f3737a47e8bb",
+    "research/source-manifest.json": "150f43911aa96e1be51fb91e3e3272e7520ad9f3fbf228526a92b57f2d7befce",
+    "research/publication/source-link-map.json": "2e54800042e8e94869f28aad3a8bf9cdc7259ff0e6eb5df64caf5fe8e6c0ac09",
+    "research/publication/source-revision-v0.4.0.json": "21229d051a2a89d2ec753df629e2d1606ad6151b80437b919ff65aba51e6f0be"
+  }
+}

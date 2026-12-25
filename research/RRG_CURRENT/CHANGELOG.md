@@ -1,5 +1,18 @@
 # Changelog
 
+## v0.4.0 — 2026-12-25: plain wording and corrections
+
+**changeId:** `RRG-2026-12-25-V040-PLAIN-WORDING-AND-CORRECTIONS`
+**category:** factual-mathematical correction; source changes require explicit fidelity review.
+**Prior edition/hash:** RRG v0.3.3 — forces by scale, 2026-10-07; inventory seal `1cd26e7a8d7a7815fbf7bf2b18ebd1d9960b2400ab93cbd53b879031aa966a48`.
+**Preserved edition:** `research/history/repository-current-v0.3.3-2026-12-25/`; loadable predecessor: `docs/evidence/edition-2026-12-25-v0.4.0/predecessor-root/`.
+**Affected author-edited files (HEAD diff):** 01_world_explanation.md, 02_scientific_framework.md, 03_mathematical_core.md, 04_recursive_background_generation.md, CURRENT_MANIFEST.md, README.md, SOURCE_AUTHORITY.md. Exact generated membership and derivative IDs are in `research/publication/source-revision-v0.4.0.json`.
+**Problem:** plain wording and corrections.
+**Before/after meaning:** prior committed text → author-edited text; this skeleton does not assert semantic equivalence or scientific support.
+**Rationale/support:** Owner go-ahead of 25 December 2026, docs/handoffs/RRG_OWNER_FEEDBACK_2026-10-06.md section 32; no new evidence audit is asserted.
+**Permission basis:** Owner go-ahead of 25 December 2026, docs/handoffs/RRG_OWNER_FEEDBACK_2026-10-06.md section 32. No commit, push, deployment or licence grant.
+**Dependents/checks:** machine transaction and `docs/evidence/edition-2026-12-25-v0.4.0/receipt.md`; content decisions remain pending until explicitly reviewed.
+
 ## v0.3.3 — 2026-10-07: Forces by scale
 
 **changeId:** `RRG-2026-10-07-V033-FORCES-BY-SCALE`

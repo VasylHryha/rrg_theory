@@ -4,11 +4,11 @@
   "route": "/concepts/background/",
   "title": "Background and new possibilities",
   "description": "Lasting structures change the conditions in which other structures can form, opening some possibilities and closing others.",
-  "revision": 8,
+  "revision": 9,
   "kind": "concept",
   "lang": "en",
   "audience": "general",
-  "researchEdition": "RRG v0.3.3 — forces by scale, 2026-10-07",
+  "researchEdition": "RRG v0.4.0 — plain wording and corrections, 2026-12-25",
   "publicationState": "published",
   "sourceRefs": [
     "R-CURRENT-GUIDE",

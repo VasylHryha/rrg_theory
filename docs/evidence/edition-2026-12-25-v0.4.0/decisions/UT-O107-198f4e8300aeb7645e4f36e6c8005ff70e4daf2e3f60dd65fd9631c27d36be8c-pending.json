@@ -1,0 +1,100 @@
+{
+  "schema": "unity-website-fidelity-decision/1",
+  "purpose": "website-source-fidelity/1",
+  "entryId": "UT-O107",
+  "fingerprint": "198f4e8300aeb7645e4f36e6c8005ff70e4daf2e3f60dd65fd9631c27d36be8c",
+  "reviewerKind": "agent",
+  "reviewedAt": "2026-12-25T15:09:19.341Z",
+  "outcome": "pending",
+  "scientificCertification": false,
+  "rationale": "Actual content/source/dependency delta or unavailable prior acceptance; awaiting reading. Changed content sources: see detached own/dependency inputs.",
+  "inputs": {
+    "fingerprint": "198f4e8300aeb7645e4f36e6c8005ff70e4daf2e3f60dd65fd9631c27d36be8c",
+    "ownRead": {
+      "id": "UT-O107",
+      "route": "/claims/UT-O107/",
+      "title": "Life and evolution",
+      "description": "An open claim from the current companion document.",
+      "revision": 5,
+      "kind": "open-problem",
+      "lang": "en",
+      "audience": "technical",
+      "researchEdition": "RRG v0.4.0 — plain wording and corrections, 2026-12-25",
+      "publicationState": "published",
+      "publishedAt": "2026-10-05",
+      "updatedAt": "2026-12-25",
+      "sourceRefs": [
+        "R-CURRENT-CLAIMS"
+      ],
+      "dependsOn": [
+        "UT-E113",
+        "UT-E120"
+      ],
+      "related": [],
+      "bibRefs": [],
+      "contentOrigin": "source-bound",
+      "sourceBinding": {
+        "sourceKey": "R-CURRENT-CLAIMS",
+        "sourceSha256": "2572f91aedc372b15881d34835ddd46de485baf496aa5539532f6e9daec44861",
+        "startLine": 56,
+        "endLine": 56,
+        "excerptSha256": "3f28db3e4d86cf8c4b22a20c85596e5620c2fdba764defea35cdc2d59e1ae45c"
+      },
+      "statement": "**O7 — Life and evolution.** H27 makes success explicit as survival plus favourable environmental change, spread and possible joining (01 §10.1). These are separate observables, not a universal ranking or a claim that life intends domination. Chemical cooperative organization and nonliving pattern duplication supply informative analogies. Biological heredity, evolutionary dynamics and planetary environmental change are not reduced to one measured resonant mechanism here. The universal relation is a hypothesis about organizational form, not an assertion that all systems are living or intentional.\n",
+      "plainLanguage": "",
+      "scope": "Source-reported open claim, not a demonstrated result or a required proof before publication.",
+      "evidenceState": "proposed",
+      "body": "## Investigate one part\n\nSeparate chemical persistence, multiplication and cooperation from heredity and open-ended biological evolution. The selected catalytic-network and driven granular cases report particular mechanisms; they do not establish the transition between all these roles. A contribution could investigate one missing transition in a specified chemical model or experiment.\n\nBring a source passage, model, result or objection to [the contribution route](/about/#contribute). You can address this question without accepting the entire proposal. Read [all open questions](/open-problems/) for the surrounding programme.\n",
+      "sourceMapping": "v0.2.1 open claim O7; predecessor UT-O IDs remain historical.",
+      "adapter": "markdown/1",
+      "assumptions": [],
+      "testRefs": [],
+      "evidenceRefs": [],
+      "limits": "",
+      "rightsRef": "RIGHTS-RESEARCH-FIRST-EDITION-2033"
+    },
+    "materialUpdatedAt": "2026-12-25",
+    "dependencies": [
+      {
+        "entryId": "UT-E113",
+        "semanticDigest": "69440fa9fcea968de5ade98edcc2142f66fe0b83f876cbc0dbf5764ede307a3b"
+      },
+      {
+        "entryId": "UT-E120",
+        "semanticDigest": "c4e0bc3abe12ba3d2fa1f4032d7f276fbf5238de4c7d49339306aad93d94c64d"
+      }
+    ],
+    "sourceReads": [
+      {
+        "sourceKey": "R-CURRENT-CATALOGUE",
+        "path": "research/RRG_CURRENT/06_evidence_catalog.md",
+        "sha256": "1306d8e0f86c3c25a09037dadbde0f140f9df30199b89e684f9bc71a6c96a5dc"
+      },
+      {
+        "sourceKey": "R-CURRENT-CLAIMS",
+        "path": "research/RRG_CURRENT/08_claim_coverage.md",
+        "sha256": "2572f91aedc372b15881d34835ddd46de485baf496aa5539532f6e9daec44861"
+      },
+      {
+        "sourceKey": "R-CURRENT-REGISTER",
+        "path": "research/RRG_CURRENT/sources.json",
+        "sha256": "ecb705c8c3d57af1ebdfd76b38ccb8d36916a2f40e63c852463dc63e21b5f7f4"
+      }
+    ],
+    "renderedBodies": [
+      {
+        "base": "/",
+        "sha256": "5bf62bac5848c161bdc56a2ad377bfb061a984085e08b8837fabb5c2d8913bca",
+        "plainLanguageSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sourceProjectionSha256": null
+      },
+      {
+        "base": "/unity-theory/",
+        "sha256": "16c1ed80012b12ac1328939f14077e3e89f074ef835bb189c9ac960f2c285a20",
+        "plainLanguageSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sourceProjectionSha256": null
+      }
+    ]
+  },
+  "checks": {}
+}

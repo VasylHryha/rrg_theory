@@ -1,0 +1,175 @@
+{
+  "schema": "unity-website-fidelity-decision/1",
+  "purpose": "website-source-fidelity/1",
+  "entryId": "DOC-EXAMPLE-STAR",
+  "fingerprint": "0743950fe3f8753248c65c80536161890c875bf0c37f74f329a32b3f00a8ac6c",
+  "reviewerKind": "agent",
+  "reviewedAt": "2026-12-25T15:09:19.905Z",
+  "outcome": "pending",
+  "scientificCertification": false,
+  "rationale": "Actual content/source/dependency delta or unavailable prior acceptance; awaiting reading. Changed content sources: research/RRG_CURRENT/04_recursive_background_generation.md, research/RRG_CURRENT/02_scientific_framework.md, research/RRG_CURRENT/01_world_explanation.md.",
+  "inputs": {
+    "fingerprint": "0743950fe3f8753248c65c80536161890c875bf0c37f74f329a32b3f00a8ac6c",
+    "ownRead": {
+      "id": "DOC-EXAMPLE-STAR",
+      "route": "/examples/star/",
+      "title": "Star: new reaction conditions",
+      "description": "A star’s heat and pressure allow new nuclei; dispersed elements make richer chemistry possible.",
+      "revision": 17,
+      "kind": "example",
+      "lang": "en",
+      "audience": "general",
+      "researchEdition": "RRG v0.4.0 — plain wording and corrections, 2026-12-25",
+      "publicationState": "published",
+      "publishedAt": "2026-10-05",
+      "updatedAt": "2026-12-25",
+      "sourceRefs": [
+        "R-CURRENT-CORE",
+        "R-CURRENT-SCIENCE",
+        "R-CURRENT-WORLD"
+      ],
+      "dependsOn": [
+        "DOC-GLOSSARY",
+        "DOC-WORLD",
+        "UT-C01",
+        "UT-C02",
+        "UT-D05"
+      ],
+      "related": [
+        "DOC-CONCEPT-BACKGROUND"
+      ],
+      "bibRefs": [
+        "BIB-0014",
+        "BIB-0099",
+        "BIB-0100"
+      ],
+      "contentOrigin": "authored",
+      "sourceBinding": null,
+      "statement": null,
+      "plainLanguage": "",
+      "scope": "An illustrative beginner explanation mapped to the original supplied RRG documents.",
+      "evidenceState": "not-applicable",
+      "body": "## What happens\n\n**Known science:** Gravity gathers gas into a star. Heat and pressure in the core allow nuclei to fuse.\n\nIn stars like the Sun, the main fusion chain starts with a very rare step: two protons join, and the weak force turns one of them into a neutron. That slow start helps the Sun shine for billions of years.\n\nMaking carbon is a separate step. The early universe made mostly hydrogen and helium. Later, the hot, dense cores of stars made carbon from helium, helped by a nuclear resonance: an energy level in carbon at just the right place.\n\n## How RRG reads it\n\n**RRG's idea:** A star’s [geometry](/glossary/#geometry-shape) sets the conditions for the activity inside it. RRG calls the lasting combination of shape and activity a [resonator](/glossary/#resonator). The star can change throughout its [lifetime](/glossary/#stability).\n\n## What you can see here\n\n**Known science:** Earlier generations of stars scattered carbon into space. The Sun and planets formed from material that already contained carbon.\n\n**RRG's idea:** Follow one carbon atom into a molecule. The atom becomes a [building block](/glossary/#building-block). The star played a different role. It [changed the surroundings](/glossary/#changed-surroundings) by making carbon available for later chemistry.\n\n## Where the interpretation stops\n\nThe fit with stellar history is not evidence for RRG. RRG has not derived gravity from resonance. The origin of forces and the broader [question of which structures become possible](/claims/UT-C02/) remain open.\n\n## Evidence and sources\n\nFor the resonance in carbon, see [Hoyle (1954)](/references/#BIB-0099) and [Cook and colleagues (1957)](/references/#BIB-0100). [NASA’s first-stars explanation](/references/#BIB-0014) provides supplementary background. The [world explanation’s stellar chain](/documents/world-explanation/#72-each-level-needs-the-ones-before-it) connects this step to the inherited material and conditions used later in the ladder.\n\nQuestions or ideas? [Contact the author](/contact/).\n",
+      "sourceMapping": "01 §§7–7.3: the Sun’s fusion chain, carbon formation (BIB-0099 and BIB-0100), changed surroundings, corrected ancestry and open force origins; §§3–3.1: evolving maintained organization; §6.1: gravity and the limits of force-fit; cosmic/background addenda: enriched material and later chemistry. Retained framework §7; unchanged core §§4–5, 10–11. BIB-0014 remains supplementary first-star background, not evidence that RRG derives gravity. Established stellar history is separate from the proposed common cycle.",
+      "adapter": "markdown/1",
+      "assumptions": [],
+      "testRefs": [],
+      "evidenceRefs": [],
+      "limits": "",
+      "rightsRef": "RIGHTS-RESEARCH-FIRST-EDITION-2033"
+    },
+    "materialUpdatedAt": "2026-12-25",
+    "dependencies": [
+      {
+        "entryId": "DOC-BACKGROUND",
+        "semanticDigest": "e514f9eedf7f72ccc656b8586a7757a934b73ed89560ef32636e719034036076"
+      },
+      {
+        "entryId": "DOC-CORE",
+        "semanticDigest": "5cb1c9ec61d131ed2579e14a2e48199d453eb2b29e8e849edb012406d82152ad"
+      },
+      {
+        "entryId": "DOC-GLOSSARY",
+        "semanticDigest": "f411d9641fd51e644988c9fbddf3ab1c50d1be2dc8a39ea61bb8e527703cf2c9"
+      },
+      {
+        "entryId": "DOC-WORLD",
+        "semanticDigest": "914059ea5b030dc20967beca718d26d9cc6ff32ce861da2807db387bfdebb75d"
+      },
+      {
+        "entryId": "UT-C01",
+        "semanticDigest": "49591274912dc03c5b3fc6693a3bc2306df69767d7eae9ddd850cf3b17f8bf8b"
+      },
+      {
+        "entryId": "UT-C02",
+        "semanticDigest": "e44a0969dd3ce8581c41c86c522f0ec2c99b01101efc280755414402bceb4c23"
+      },
+      {
+        "entryId": "UT-D01",
+        "semanticDigest": "4cfe6bee48e2eac4a5e54a004723ce3435adf0bcae8e77c1b3749a96747ace7a"
+      },
+      {
+        "entryId": "UT-D02",
+        "semanticDigest": "8236cf9744f8b13dc433303cf0069c43b349ce2235eee2aa3c6f2aa802e0ee59"
+      },
+      {
+        "entryId": "UT-D03",
+        "semanticDigest": "3b04daaf67db74459e41db8071fa6323e6412667cb115b80f5e4682a3cdccf7e"
+      },
+      {
+        "entryId": "UT-D05",
+        "semanticDigest": "de9a90e3d7480ad176ed930bb6f770600604242dd8bf7474764b941d687b61cb"
+      },
+      {
+        "entryId": "UT-D06",
+        "semanticDigest": "9617693c16896bdbf85e5153a008810a2b1332f63b4fafb0d2d5fe6a75f61cf5"
+      },
+      {
+        "entryId": "UT-D07",
+        "semanticDigest": "f194cc2b0ceda06f63041dd6cf14e2516d8804e6bf20dd3dfba6792ab5299f23"
+      }
+    ],
+    "sourceReads": [
+      {
+        "sourceKey": "R-CURRENT-BACKGROUND",
+        "path": "research/RRG_CURRENT/04_recursive_background_generation.md",
+        "sha256": "6d38f5f54fb5df931775eb1e8062dae2d8e75dd4c5d19d9e752d38fb1d35b7d5"
+      },
+      {
+        "sourceKey": "R-CURRENT-CATALOGUE",
+        "path": "research/RRG_CURRENT/06_evidence_catalog.md",
+        "sha256": "1306d8e0f86c3c25a09037dadbde0f140f9df30199b89e684f9bc71a6c96a5dc"
+      },
+      {
+        "sourceKey": "R-CURRENT-CLAIMS",
+        "path": "research/RRG_CURRENT/08_claim_coverage.md",
+        "sha256": "2572f91aedc372b15881d34835ddd46de485baf496aa5539532f6e9daec44861"
+      },
+      {
+        "sourceKey": "R-CURRENT-CONTROL",
+        "path": "research/RRG_CURRENT/05_CHANGE_CONTROL.md",
+        "sha256": "b6a23af03483a25052b01308ea07c04d7be474575c52aeda942c2847d00cbb7a"
+      },
+      {
+        "sourceKey": "R-CURRENT-CORE",
+        "path": "research/RRG_CURRENT/00_LOCKED_CORE.md",
+        "sha256": "b6d3e7c75285889afe94cabf083ba5fb80f401c656613ba6a80d2f0149b655e1"
+      },
+      {
+        "sourceKey": "R-CURRENT-ILLUSTRATIONS",
+        "path": "research/RRG_CURRENT/05_mathematical_source_model.md",
+        "sha256": "659e8640c91cb21815f32c45fb6cef9ddda302205cf20027607303721ee9bfab"
+      },
+      {
+        "sourceKey": "R-CURRENT-REGISTER",
+        "path": "research/RRG_CURRENT/sources.json",
+        "sha256": "ecb705c8c3d57af1ebdfd76b38ccb8d36916a2f40e63c852463dc63e21b5f7f4"
+      },
+      {
+        "sourceKey": "R-CURRENT-SCIENCE",
+        "path": "research/RRG_CURRENT/02_scientific_framework.md",
+        "sha256": "c696745648aab5a7393d70f307f94b63b193dac6b355224ee0bc9c61f4459a37"
+      },
+      {
+        "sourceKey": "R-CURRENT-WORLD",
+        "path": "research/RRG_CURRENT/01_world_explanation.md",
+        "sha256": "1dca3d0c998351db2fecbdf7f285f20b70c8e3fe9be791898f15607611163c46"
+      }
+    ],
+    "renderedBodies": [
+      {
+        "base": "/",
+        "sha256": "064a2af1d2552f81b7ae2816e4d572eb7c85fefe71d806400aa6195be4c3cb7e",
+        "plainLanguageSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sourceProjectionSha256": null
+      },
+      {
+        "base": "/unity-theory/",
+        "sha256": "a4f3e705c32da155d8ba0802efdd13faa27a3aaf5bbecddf78c33d5dae540a22",
+        "plainLanguageSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sourceProjectionSha256": null
+      }
+    ]
+  },
+  "checks": {}
+}
