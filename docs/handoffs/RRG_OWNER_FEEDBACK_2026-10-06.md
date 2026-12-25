@@ -1385,3 +1385,4 @@ the generated list sits above. Reworded.
   for faithfulness to the sources, which is not a scientific review.
 - **Owner's go (25 Dec 2026):** "do it", in answer to: commit v0.4.0 with this log
   and the publishing review, push to `main`, and publish to the live website.
+- **Published (25 Dec 2026):** v0.4.0 is live; see plan §0.92.

@@ -47,7 +47,7 @@ This is the sole execution plan for the website, research-document publication, 
 | Website/browser/a11y/live evidence | §0.91: routine browser journeys pass at both bases and on the qualification output |
 | Current validation / decisions | §0.91: 84 current accepted / 21 archived stale / 0 pending / 0 rejected; source, fidelity, diagnostics, content, built-page and edition-tool checks and output audits PASS. AI fidelity reading only, no scientific certification |
 | External publication state | Recorded deployment §0.89: main `184ed5d`, release `site-2026.10.07-v033`, routine CI 37603495441, publish 37603981451. Target `https://vasylhryha.github.io/rrg_theory/`; no public action in automation work |
-| Next action | Publish `site-2026.12.25-v040` and record the live checks |
+| Next action | v0.4.0 is live (§0.92). No further work is authorized; the owner chooses what comes next |
 
 | Milestone | Accepted outcome | Requires | State |
 |---|---|---|---|
@@ -2184,3 +2184,7 @@ Main `184ed5d`, release `site-2026.10.07-v033`; routine CI 37603495441 and publi
 **ACCEPTED (Claude, AI agent).** Codex implemented and rechecked once; Claude compared the changed text with the sources. Three labels (Known science / RRG's idea / Speculation) on the website; plain wording in 01; corrections in 02, 03 and 04 (first-molecule order, escape barrier, stability conditions, broken arrows, §25 formatting); "Where is RRG weakest?" and "What to read first" added. Locked core and evidence cases unchanged. This is website fidelity, not scientific review.
 
 **Checks PASS:** source revision, fidelity, zero Astro diagnostics, content, built-page and edition-tool tests, output audits, qualification build and routine browser journeys. The sign-off was recorded before the last part of the changed text was read; the rest was then read and needed no change. Release `site-2026.12.25-v040` under the unchanged rights decision. The registered predecessor commit `e4183fa` is the parent of the edition commit. Receipt: `docs/evidence/edition-2026-12-25-v0.4.0/receipt.md`.
+
+### 0.92 RRG v0.4.0 deployed — 25 December 2026
+
+Main `46ad7fc`, release `site-2026.12.25-v040`; routine CI 51820491360 and publish 51821111128 passed. Live: home, Start, Questions, Library, World explanation, Framework, Math, Background, Star and Experiments 200; v0.4.0 text served; unknown route 404.
