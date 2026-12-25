@@ -12,8 +12,10 @@ import { loadSiteConfig } from '../src/lib/site-config.js';
 // This authoring command records byte registration and explicitly scoped fidelity
 // decisions. It never commits, publishes, grants rights or accepts engineering work.
 type Row = Record<string, any>;
+type RevisionCategory = 'wording' | 'factual-mathematical correction';
 type State = {
   schema: 'rrg-edition-run/1'; version: string; edition: string; date: string;
+  category?: RevisionCategory; // Runs started before --category used wording.
   label: string; approval: string; head: string; prior: string; snapshot: string;
   changePath: string; realSources: string[]; sourceFiles: Row[];
   phase: 'prepared' | 'registered' | 'pending' | 'checked'; select?: string;
@@ -22,12 +24,16 @@ type State = {
 const options: Record<string, string> = {};
 for (let i = 2; i < process.argv.length; i++) {
   const key = process.argv[i].replace(/^--/, '');
-  if (!process.argv[i].startsWith('--') || !['version','label','approval','accept-reviewed','reviewer','note','select','dry-run'].includes(key) || key in options) throw Error('Unknown or duplicate option: ' + process.argv[i]);
+  if (!process.argv[i].startsWith('--') || !['version','label','approval','category','accept-reviewed','reviewer','note','select','dry-run'].includes(key) || key in options) throw Error('Unknown or duplicate option: ' + process.argv[i]);
   const value = key === 'dry-run' ? 'true' : process.argv[++i];
   if (!value?.trim() || value.startsWith('--')) throw Error('Missing value for --' + key);
   options[key] = value;
 }
 if (!/^\d+\.\d+\.\d+$/.test(options.version ?? '')) throw Error('--version requires a three-part version, e.g. 0.3.4');
+const category = options.category ?? 'wording';
+if (category !== 'wording' && category !== 'factual-mathematical correction') {
+  throw Error('--category must be wording or factual-mathematical correction');
+}
 if (options.select && !/^[\w.-]+$/.test(options.select)) throw Error('Unsafe release ID');
 if (options['accept-reviewed'] && (!options.reviewer || !options.note)) throw Error('--accept-reviewed requires --reviewer and --note describing the actual comparison');
 const dry = options['dry-run'] === 'true';
@@ -106,10 +112,11 @@ function planSources() {
   const actual = filesIn(sourceDir);
   if (stableJSON(actual) !== stableJSON(old.files.map(f => f.path).sort())) throw Error('Source membership changed; register additions/removals through the existing explicit source-intake procedure');
   const edited = old.files.filter(f => sha256(readFileSync(join(sourceDir, f.path))) !== f.sha256).map(f => f.path);
-  if (edited.includes(old.corePath)) throw Error('Core edits require the existing seven-part proof gate; this wording-edition command cannot register them');
+  if (edited.includes(old.corePath)) throw Error('Core edits require the existing seven-part proof gate; this edition command cannot register them');
   state.realSources = edited.map(p => sourceDir + '/' + p);
   const changeId = `RRG-${state.date}-V${state.version.replaceAll('.', '')}-${state.label.toUpperCase().replace(/[^A-Z0-9]+/g,'-').replace(/^-|-$/g,'')}`;
-  const record = `## v${state.version} — ${state.date}: ${state.label}\n\n**changeId:** \`${changeId}\`\n**category:** wording; source changes require explicit fidelity review.\n**Prior edition/hash:** ${old.edition}; inventory seal \`${old.inventorySeal}\`.\n**Preserved edition:** \`${state.snapshot}/\`; loadable predecessor: \`${state.prior}/\`.\n**Affected author-edited files (HEAD diff):** ${edited.join(', ') || 'none (metadata-only edition)'}. Exact generated membership and derivative IDs are in \`${state.changePath}\`.\n**Problem:** ${state.label}.\n**Before/after meaning:** prior committed text → author-edited text; this skeleton does not assert semantic equivalence or scientific support.\n**Rationale/support:** ${state.approval}; no new evidence audit is asserted.\n**Permission basis:** ${state.approval}. No commit, push, deployment or licence grant.\n**Dependents/checks:** machine transaction and \`${ev}/receipt.md\`; content decisions remain pending until explicitly reviewed.\n\n`;
+  const changeCategory = state.category ?? 'wording';
+  const record = `## v${state.version} — ${state.date}: ${state.label}\n\n**changeId:** \`${changeId}\`\n**category:** ${changeCategory}; source changes require explicit fidelity review.\n**Prior edition/hash:** ${old.edition}; inventory seal \`${old.inventorySeal}\`.\n**Preserved edition:** \`${state.snapshot}/\`; loadable predecessor: \`${state.prior}/\`.\n**Affected author-edited files (HEAD diff):** ${edited.join(', ') || 'none (metadata-only edition)'}. Exact generated membership and derivative IDs are in \`${state.changePath}\`.\n**Problem:** ${state.label}.\n**Before/after meaning:** prior committed text → author-edited text; this skeleton does not assert semantic equivalence or scientific support.\n**Rationale/support:** ${state.approval}; no new evidence audit is asserted.\n**Permission basis:** ${state.approval}. No commit, push, deployment or licence grant.\n**Dependents/checks:** machine transaction and \`${ev}/receipt.md\`; content decisions remain pending until explicitly reviewed.\n\n`;
   const put = (p: string, text: string) => changes.set(join(sourceDir, p), text);
   for (const p of edited.filter(p => p.endsWith('.md') && !['CHANGELOG.md','CURRENT_MANIFEST.md','SOURCE_AUTHORITY.md','README.md'].includes(p))) put(p, documentHeader(raw(join(sourceDir, p))));
   put('CHANGELOG.md', replaceRequired(raw(sourceDir + '/CHANGELOG.md'), /^# Changelog\r?\n\r?\n/, '# Changelog\n\n' + record, 'CHANGELOG.md'));
@@ -188,7 +195,7 @@ function register(changeId: string) {
   }
   record.bindings = bindings; record.priorCoreSha256 = old.coreSha256;
   record.sourceReference = `${state.edition}; author revision reference: ${state.approval}; exact committed predecessor ${head}`;
-  record.revision = { category: 'wording', predecessor: old.edition + '; seal ' + old.inventorySeal, problem: state.label, before: 'Committed predecessor text and metadata.', after: 'Author-edited text and registered edition metadata; real content changes await fidelity review.', rationale: `Edition registration under R4 sections 0.3/4.5; authorization reference: ${state.approval}.`, permissionBasis: state.approval, dependentReviewHashes: [] };
+  record.revision = { category: state.category ?? 'wording', predecessor: old.edition + '; seal ' + old.inventorySeal, problem: state.label, before: 'Committed predecessor text and metadata.', after: 'Author-edited text and registered edition metadata; real content changes await fidelity review.', rationale: `Edition registration under R4 sections 0.3/4.5; authorization reference: ${state.approval}.`, permissionBasis: state.approval, dependentReviewHashes: [] };
   record.inspection = { outcome: 'accepted', inspectedFiles: record.files.map((f: Row) => f.path), evidenceRef: ev + '/receipt.md' }; record.contentReview = 'pending';
   writes.set('config/research-source.json', record);
   writes.set('research/publication/source-index.yaml', sources);
@@ -196,7 +203,7 @@ function register(changeId: string) {
   const links = json('research/publication/source-link-map.json');
   for (const link of [...links.labels, ...links.caseEdges]) if (sources.find(s => s.key === link.sourceKey)?.path.startsWith(sourceDir + '/')) link.edition = state.edition;
   writes.set('research/publication/source-link-map.json', links);
-  const revision = { changeId, category: 'wording', predecessorEdition: old.edition, predecessorSeal: old.inventorySeal, sourceChangeRef: sourceDir + '/CHANGELOG.md', affectedFiles: [...changed].sort(), affectedClaimIds: advanced.sort(), ...Object.fromEntries(['problem','before','after','rationale','permissionBasis'].map(k => [k, record.revision[k]])), resultEdition: state.edition, resultSeal: record.inventorySeal, priorSnapshot: old.files.filter(f => changed.has(sourceDir + '/' + f.path)).map(f => ({ path: sourceDir + '/' + f.path, sha256: f.sha256 })) };
+  const revision = { changeId, category: record.revision.category, predecessorEdition: old.edition, predecessorSeal: old.inventorySeal, sourceChangeRef: sourceDir + '/CHANGELOG.md', affectedFiles: [...changed].sort(), affectedClaimIds: advanced.sort(), ...Object.fromEntries(['problem','before','after','rationale','permissionBasis'].map(k => [k, record.revision[k]])), resultEdition: state.edition, resultSeal: record.inventorySeal, priorSnapshot: old.files.filter(f => changed.has(sourceDir + '/' + f.path)).map(f => ({ path: sourceDir + '/' + f.path, sha256: f.sha256 })) };
   writes.set(state.changePath, revision);
   for (const [path, value] of changes) write(path, value);
   for (const [path, value] of writes) write(path, value);
@@ -295,13 +302,14 @@ function receipt(status: string, pending: string[] = []) {
 try {
   if (existsSync(statePath)) {
     state = json(statePath);
+    if (options.category && category !== (state.category ?? 'wording')) throw Error('Resume category differs from the preserved edition');
     if (state.head !== head) throw Error('HEAD changed since preparation; preserve this run and start a new edition');
     if ((options.label && options.label !== state.label) || (options.approval && options.approval !== state.approval)) throw Error('Resume arguments differ from the preserved edition');
     if (state.phase === 'prepared') throw Error('Preparation interrupted; inspect preserved evidence before recovery');
     for (const f of state.sourceFiles) if (sha256(readFileSync(join(sourceDir, f.path))) !== f.sha256) throw Error('Source changed after registration: ' + f.path + '; do not approve a stale run');
     for (const [path, digest] of Object.entries(state.registrationPins ?? {})) if (sha256(readFileSync(path)) !== digest) throw Error('Registered sidecar changed after preparation: ' + path + '; read/register the changed material before resuming');
     if (options.select) state.select = options.select;
-    if (dry) { console.log(JSON.stringify({ dryRun: true, writes: 0, run: ev, phase: state.phase, pending: existsSync(ev + '/pending.json') ? json(ev + '/pending.json').entryIds : [], acceptReviewed: options['accept-reviewed']?.split(',') ?? [], select: state.select ?? null, checks: 'source-revision + fidelity + Astro diagnostics + ONE target build/output audit' }, null, 2)); process.exit(0); }
+    if (dry) { console.log(JSON.stringify({ dryRun: true, writes: 0, run: ev, phase: state.phase, category: state.category ?? 'wording', pending: existsSync(ev + '/pending.json') ? json(ev + '/pending.json').entryIds : [], acceptReviewed: options['accept-reviewed']?.split(',') ?? [], select: state.select ?? null, checks: 'source-revision + fidelity + Astro diagnostics + ONE target build/output audit' }, null, 2)); process.exit(0); }
   } else {
     if (!options.label || !options.approval) throw Error('New edition requires --label and --approval');
     if (options['accept-reviewed']) throw Error('Prepare first, read the printed pending list, then resume with --accept-reviewed');
@@ -309,7 +317,7 @@ try {
     const [a,b] = [versionParts(options.version), versionParts(previousVersion)];
     const different = a.findIndex((v,i) => v !== (b[i] ?? 0));
     if (different < 0 || a[different] <= (b[different] ?? 0)) throw Error('New version must advance the committed edition');
-    state = { schema: 'rrg-edition-run/1', version: options.version, edition: `RRG v${options.version} — ${options.label}, ${date}`, date, label: options.label, approval: options.approval, head, prior: ev + '/predecessor-root', snapshot: `research/history/repository-current-v${previousVersion}-${date}`, changePath: `research/publication/source-revision-v${options.version}.json`, realSources: [], sourceFiles: [], phase: 'prepared', select: options.select, checks: [] };
+    state = { schema: 'rrg-edition-run/1', category, version: options.version, edition: `RRG v${options.version} — ${options.label}, ${date}`, date, label: options.label, approval: options.approval, head, prior: ev + '/predecessor-root', snapshot: `research/history/repository-current-v${previousVersion}-${date}`, changePath: `research/publication/source-revision-v${options.version}.json`, realSources: [], sourceFiles: [], phase: 'prepared', select: options.select, checks: [] };
     if (existsSync(state.snapshot) || existsSync(state.changePath)) throw Error('Snapshot/transaction destination exists; refusing to overwrite history');
     // Managed sidecars must start from HEAD; preserve unrelated edits elsewhere.
     for (const p of ['config/research-source.json','research/source-manifest.json',...git(['ls-tree','-r','--name-only',head,'research/publication']).trim().split('\n')]) if (!readFileSync(p).equals(git(['show', `${head}:${p}`], true))) throw Error('Uncommitted managed sidecar: ' + p);
@@ -317,7 +325,7 @@ try {
     if (dry) {
       const reviews: Row[] = parse(git(['show', `${head}:research/publication/website-reviews.yaml`]));
       const expectedPending = reviews.filter(r => { const decision = json(r.evidenceRef); return state.realSources.some(p => decision.inputs.sourceReads.some((s: Row) => s.path === p)); }).map(r => r.entryId);
-      console.log(JSON.stringify({ dryRun: true, writes: 0, predecessor: head, edition: state.edition, snapshot: state.snapshot, predecessorRoot: state.prior, authorEditedFiles: plan.edited, generatedSourceWrites: [...changes.keys()], transaction: state.changePath, sidecars: 'config, source/history/link registries, current page edition/revision/bindings, fidelity requests and metadata-only decisions', expectedContentReview: expectedPending, select: state.select ?? null, evidence: ev, checks: 'source-revision + fidelity + Astro diagnostics + ONE target build/output audit' }, null, 2)); process.exit(0);
+      console.log(JSON.stringify({ dryRun: true, writes: 0, predecessor: head, edition: state.edition, category: state.category, snapshot: state.snapshot, predecessorRoot: state.prior, authorEditedFiles: plan.edited, generatedSourceWrites: [...changes.keys()], transaction: state.changePath, sidecars: 'config, source/history/link registries, current page edition/revision/bindings, fidelity requests and metadata-only decisions', expectedContentReview: expectedPending, select: state.select ?? null, evidence: ev, checks: 'source-revision + fidelity + Astro diagnostics + ONE target build/output audit' }, null, 2)); process.exit(0);
     }
     preserve(); write(statePath, state);
     register(plan.changeId);

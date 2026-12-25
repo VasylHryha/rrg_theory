@@ -4,14 +4,14 @@
   "route": "/questions/",
   "title": "Questions critics ask",
   "description": "Direct answers about novelty, falsifiability, gravity, predictions and why an unfinished framework is being shared.",
-  "revision": 6,
+  "revision": 7,
   "kind": "article",
   "lang": "en",
   "audience": "general",
   "researchEdition": "RRG v0.3.3 — forces by scale, 2026-10-07",
   "publicationState": "published",
   "publishedAt": "2026-10-07",
-  "updatedAt": "2026-10-07",
+  "updatedAt": "2026-12-25",
   "sourceRefs": [
     "R-CURRENT-BACKGROUND",
     "R-CURRENT-CLAIMS",
@@ -30,7 +30,7 @@
   "contentOrigin": "authored",
   "sourceBinding": null,
   "statement": null,
-  "sourceMapping": "04 §§35–37: evidential strength, unproved universal claims, scope of counterexamples and too-broad risk; 08 O1–O9 and How evidence changes a claim, especially O9 gravity; README A clear public evidence format and publication purpose; 01 §§15–16 including new question 18; 02 §§12/17/23.E–F.",
+  "sourceMapping": "04 §§34–37: evidential strength, unproved universal claims, scope of counterexamples and too-broad risk; 08 O1–O9 and How evidence changes a claim, especially O9 gravity; README A clear public evidence format and publication purpose; 01 §§1.1, 6.1, 15–16 on resonance, measuring fit and the limits of the proposal; 02 §§12/17/23.E–F.",
   "plainLanguage": "Six source-grounded answers that keep local tests, broad hypotheses and the limits of present evidence distinct.",
   "scope": "Source-grounded explanation; no demonstrated RRG-specific result or technology.",
   "evidenceState": "not-applicable",
@@ -51,15 +51,21 @@
 
 If a vibrating plate makes a pattern, what does that tell us about a cell, a star or gravity? The jump between those examples is exactly where careful questions help. Familiar effects can support individual connections without establishing a common explanation.
 
-**RRG is a hypothesis:** shape and activity can support a lasting organization, which may spread and change what can form next. The questions below separate that proposal from the things already demonstrated. A useful objection identifies a claim and the observation that would challenge it.
+**RRG's idea:** Shape and activity can support a lasting organization, which may spread and change what can form next. The questions below separate that proposal from the things already demonstrated. A useful objection identifies a claim and the observation that would challenge it.
+
+## Where is RRG weakest?
+
+- Fit must be measured before the result is known. Calling every survivor a good fit explains nothing.
+- The core can describe almost anything. Specific models can fail because they rule out particular outcomes.
+- “Resonance” has a narrower meaning in physics. A lasting pattern alone does not show physical resonance.
 
 ## Isn't this just self-organization or emergence?
 
-Much of the starting ground is shared. Existing theories already explain many effects in the catalogue. RRG proposes to join formation, spreading and change of the [background](/glossary/#background)—the surrounding material, activity and conditions—into one repeated cycle. Its proposed rule for what connects and lasts is [resonance-fit](/glossary/#resonance-fit): forces gather and hold, while the fit of shape and activity is proposed to explain which arrangements connect and last. There is no distinguishing evidence for that addition yet. The [comparison with existing work](/framework/#17-relation-to-existing-work) explains the overlap and proposed differences; calling a known effect “RRG” does not give it a new explanation.
+Existing theories already explain many effects in the catalogue. RRG joins formation, spreading and changes to the [surroundings](/glossary/#background) in one cycle. It proposes [resonance-fit](/glossary/#resonance-fit) as the rule for which arrangements connect and last. No result yet distinguishes that proposal from [existing explanations](/framework/#17-relation-to-existing-work).
 
 ## Can anything disprove it?
 
-The risk is that words such as “organization” and “resonance” become broad enough to fit every outcome. A testable version needs a defined system, measurable conditions and an outcome it excludes. If it predicts that a formed structure changes the background to enable a new kind of lasting arrangement, a controlled result showing no such change challenges that version. A counterexample within the stated domain of a precise universal claim challenges that claim. Failure of one toy model addresses that model. Conditional claims do not promise every system will spread. See [how failures should change the project](/framework/recursive-background/#37-how-objections-and-failures-should-change-the-project).
+A model must say what would count against it. Suppose it predicts that a structure changes its surroundings so a new kind of structure can form. If the new kind forms just as readily without that change, the result challenges the model. A counterexample to a precise universal claim challenges that claim across its stated scope. [How should failures change the project?](/framework/recursive-background/#37-how-objections-and-failures-should-change-the-project)
 
 ## What about gravity?
 
@@ -67,7 +73,7 @@ Gravity is the hardest open case. RRG has not derived it, and does not equate a 
 
 ## Does it predict anything new?
 
-No distinctive quantitative prediction is established by the current evidence. The reachable direction is to show a persistent organization changing its background so another kind of lasting arrangement can form, then repeat the operation in one system. A stronger test would compare a numerical prediction with other explanations, without inserting the answer while building the model. Familiar successes alone cannot decide between explanations. Read [what would count as strong evidence](/framework/recursive-background/#35-what-would-count-as-strong-evidence-for-rrg).
+RRG has yet to make a verified prediction that sets it apart. The [two-step experiment](/experiments/) would test whether the proposed cycle repeats. To distinguish RRG from another explanation, the two would need to predict different results in advance. [Read what would count as strong evidence](/framework/recursive-background/#35-what-would-count-as-strong-evidence-for-rrg).
 
 ## Why publish before proof?
 

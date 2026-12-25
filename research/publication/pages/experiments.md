@@ -4,14 +4,14 @@
   "route": "/experiments/",
   "title": "Try it yourself: experiments",
   "description": "Start with familiar demonstrations, then follow the steps toward a repeated change of background in one system.",
-  "revision": 3,
+  "revision": 4,
   "kind": "article",
   "lang": "en",
   "audience": "general",
   "researchEdition": "RRG v0.3.3 — forces by scale, 2026-10-07",
   "publicationState": "published",
   "publishedAt": "2026-10-07",
-  "updatedAt": "2026-10-07",
+  "updatedAt": "2026-12-25",
   "sourceRefs": [
     "R-CURRENT-BACKGROUND",
     "R-CURRENT-CATALOGUE",
@@ -48,9 +48,9 @@
 ---
 ## Start with something you can see
 
-Watch coupled metronomes settle into a shared rhythm, or sand form a pattern on a vibrating plate. Then ask how a lasting pattern changes what can happen around it.
+**Known science:** Watch coupled metronomes settle into a shared rhythm, or sand form a pattern on a vibrating plate. Then ask how a lasting pattern changes what can happen around it.
 
-RRG proposes that formation, spreading and changed surroundings can join into a repeating cycle. Forces gather and hold; [resonance-fit](/glossary/#resonance-fit) is the proposed rule for which arrangements fit together and last. A [resonator](/glossary/#resonator) is a lasting pair of shape and activity; its [background](/glossary/#background) is the material, activity and conditions around it.
+**RRG's idea:** RRG proposes that formation, spreading and changed surroundings can join into a repeating cycle. Forces gather and hold; [resonance-fit](/glossary/#resonance-fit) is the proposed rule for which arrangements fit together and last. A [resonator](/glossary/#resonator) is a lasting pair of shape and activity; its [background](/glossary/#background) is the material, activity and conditions around it.
 
 ## At home or in a classroom
 
@@ -66,7 +66,7 @@ The [metronome study](/evidence/catalogue/#e01--experimental-study-of-the-triple
 
 **Do:** observe sand on a vibrating plate; vary frequency, vibration strength or boundaries and record the pattern. **Shows:** driven activity can rearrange suitable material. **Rule:** the activity-to-shape side of Geometry. **What would count against it:** a predicted pattern change is absent under the stated conditions.
 
-The [Chladni study](/evidence/catalogue/#e02--controlling-the-motion-of-multiple-objects-on-a-chladni-plate) moved particles through controlled vibration sequences. Sand patterns are a simpler observation, without the study's camera and control program. Neither demonstrates independent self-maintenance or reproduction.
+The [Chladni study](/evidence/catalogue/#e02--controlling-the-motion-of-multiple-objects-on-a-chladni-plate) moved particles through controlled vibration sequences. You can observe sand patterns without the study's camera and control program. Neither demonstrates independent self-maintenance or reproduction.
 
 ## In a research lab
 
@@ -86,10 +86,16 @@ Steps 2–6 need suitable apparatus, a defined system and a measurement plan; th
 
 ### Steps 5–6 — the key test: the full step twice
 
-**Step 5 — Do:** compare which lasting arrangements can form in the original and changed backgrounds. **Shows:** whether a new kind becomes possible or much easier to form. **Rule:** changed background enabling further organization. **What would count against it:** no new kind appears, or it was equally possible before.
+**RRG's idea:** A structure changes its surroundings. Those conditions let a different structure form. Can that happen twice in the same system?
 
-**Step 6 — Do:** repeat formation and background change in the same system, keeping the same kind of governing equations. **Shows:** whether the operation repeats. **Rule:** the stronger mathematical version of Recursive. **What would count against it:** a second step needs manually added rules or fails where predicted.
+**Step 5.** Compare the original surroundings ($B_0$) with the new conditions ($B_1$) created by the first structure ($R_0$). Identify a new lasting structure ($R_1$) that forms in $B_1$ but could not form in $B_0$ or was strongly suppressed there.
 
-Keeping the same kind of equations is stronger than observing the cycle repeat; the broad proposal allows different microscopic mechanisms. Spreading needs a separate observation before claiming the full cycle.
+**Step 6.** Keep the same system and the same family of equations. Show that $R_1$ changes its surroundings, producing $B_2$. Then show that a distinct lasting structure $R_2$ forms in $B_2$ and was impossible or strongly suppressed in $B_1$.
+
+$$
+R_0 \rightarrow B_1 \rightarrow R_1 \rightarrow B_2 \rightarrow R_2
+$$
+
+**What would count against it?** The test fails if either new structure fails to form where predicted or forms just as readily before the change. The stronger model in Experiment 6 also fails if the second step needs a new family of equations.
 
 Read the [full staircase and evidence criteria](/framework/recursive-background/#34-optional-experimental-staircase-for-contributors). **[Tried it? Send your results](/contact/)**

@@ -14,19 +14,18 @@ This repository contains the website and versioned research sources.
 
 ## Current scientific source
 
-**Repository CURRENT:** RRG v0.2.1 repository current  
-**Audited companion:** 2 October 2026  
-**Promoted to this repository:** 5 October 2026
+The [source authority](research/RRG_CURRENT/SOURCE_AUTHORITY.md) names the
+current edition and its predecessor, the [manifest](research/RRG_CURRENT/CURRENT_MANIFEST.md)
+lists its files, and the [changelog](research/RRG_CURRENT/CHANGELOG.md) shows
+what changed.
 
-The owner explicitly selected the audited v0.2.1 documents to replace the prior active publication/research companion.
+- The [minimal core](research/RRG_CURRENT/00_LOCKED_CORE.md) defines RRG.
+- The [world explanation](research/RRG_CURRENT/01_world_explanation.md) explains the proposal.
+- The [evidence audit](research/RRG_CURRENT/07_audit_report.md) is dated
+  2 October 2026 and covers the material reviewed then.
 
-- `research/RRG_CURRENT/00_LOCKED_CORE.md` remains the minimal normative core and is unchanged.
-- Repository `01_world_explanation.md`, `02_scientific_framework.md`, `03_mathematical_core.md`, and `05_CHANGE_CONTROL.md` are carried forward unchanged.
-- Audited v0.2.1 `04_recursive_background_generation.md`, `05_mathematical_source_model.md`, `06_evidence_catalog.md`, `07_audit_report.md`, `08_claim_coverage.md`, and `sources.json` are now current.
-- The complete predecessor repository-current set is preserved under `research/history/repository-current-2026-10-01/`.
-- `research/RRG_CURRENT/SOURCE_AUTHORITY.md` and `CURRENT_MANIFEST.md` define the current authority boundary.
-
-The original owner-supplied `RRG_CURRENT.zip` remains preserved as provenance. It is no longer the complete description of the promoted current source tree.
+[Earlier editions](research/history/) and the original supplied
+`RRG_CURRENT.zip` are preserved as history.
 
 ## Website status
 

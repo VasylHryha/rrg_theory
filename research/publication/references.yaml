@@ -173,14 +173,14 @@
   {
     "id": "BIB-0010",
     "identity": "https://doi.org/10.3390/life8040062",
-    "title": "Hordijk, Steel & Kauffman-related review, “Autocatalytic Networks at the Basis of Life’s Origin and Organization”, Life 8, 62 (2018).",
+    "title": "Wim Hordijk and Mike Steel, “Autocatalytic Networks at the Basis of Life’s Origin and Organization”, Life 8, 62 (2018).",
     "url": "https://doi.org/10.3390/life8040062",
     "sourceRefs": [
       "R-CURRENT-SCIENCE"
     ],
     "supportScope": "Reading role: Keep theory/review orientation. Autocatalytic graph structure and reviews are not additional experimental demonstrations of sustained kinetics. This is related-work/background scope from the supplied reading disposition, not new experimental verification or support for an entire RRG hypothesis.",
     "verificationScope": "Source-transcribed citation/link; bibliographic metadata has not been independently checked. Supplementary reference reported by the supplied documents.",
-    "sourceCitation": "Hordijk, Steel & Kauffman-related review, “Autocatalytic Networks at the Basis of Life’s Origin and Organization”, Life 8, 62 (2018)."
+    "sourceCitation": "Wim Hordijk and Mike Steel, “Autocatalytic Networks at the Basis of Life’s Origin and Organization”, Life 8, 62 (2018)."
   },
   {
     "id": "BIB-0011",
@@ -1515,5 +1515,46 @@
     "verificationScope": "Bibliographic record verified 7 October 2026 (Claude).",
     "checkedAt": "2026-10-07",
     "doi": "10.1038/s41586-023-06600-9"
+  },
+  {
+    "id": "BIB-0099",
+    "identity": "https://doi.org/10.1086/190005",
+    "title": "On Nuclear Reactions Occurring in Very Hot Stars. I",
+    "url": "https://doi.org/10.1086/190005",
+    "sourceRefs": [
+      "R-CURRENT-WORLD"
+    ],
+    "authors": [
+      "F. Hoyle"
+    ],
+    "year": 1954,
+    "publication": "The Astrophysical Journal Supplement Series",
+    "sourceCitation": "F. Hoyle, “On Nuclear Reactions Occurring in Very Hot Stars. I”, ApJS 1, 121 (1954). doi:10.1086/190005.",
+    "supportScope": "Stellar synthesis of carbon from helium and the predicted resonance in carbon.",
+    "verificationScope": "Bibliographic metadata checked against Crossref. Full paper not reviewed.",
+    "checkedAt": "2026-12-25",
+    "doi": "10.1086/190005"
+  },
+  {
+    "id": "BIB-0100",
+    "identity": "https://doi.org/10.1103/PhysRev.107.508",
+    "title": "B12, C12, and the Red Giants",
+    "url": "https://doi.org/10.1103/PhysRev.107.508",
+    "sourceRefs": [
+      "R-CURRENT-WORLD"
+    ],
+    "authors": [
+      "C. W. Cook",
+      "W. A. Fowler",
+      "C. C. Lauritsen",
+      "T. Lauritsen"
+    ],
+    "year": 1957,
+    "publication": "Physical Review",
+    "sourceCitation": "C. W. Cook, W. A. Fowler, C. C. Lauritsen & T. Lauritsen, “B12, C12, and the Red Giants”, Phys. Rev. 107, 508 (1957). doi:10.1103/PhysRev.107.508.",
+    "supportScope": "The excited state of carbon-12 and its role in carbon formation in stars.",
+    "verificationScope": "Bibliographic metadata checked against Crossref. Full paper not reviewed.",
+    "checkedAt": "2026-12-25",
+    "doi": "10.1103/PhysRev.107.508"
   }
 ]

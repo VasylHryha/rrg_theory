@@ -1141,3 +1141,233 @@ the generated list sits above. Reworded.
 ## 28. Deployed (7 Oct 2026): main `184ed5d`, release `site-2026.10.07-v033`; CI 37603495441, publish 37603981451 passed; live 200s, 404 real, §6.1 paragraph served. Next: `npm run edition` automation (§27).
 
 ## 29. `npm run edition` delivered (7 Oct 2026) — usage `docs/handoffs/RRG_EDITION_COMMAND.md`. Claude dry-run: 4 s, zero writes; trial bumps headers/edition lines automatically. Accepted without a separate Codex recheck to save time.
+
+## 30. Over-careful wording hides the meaning (7 Oct 2026) — LOCKED 7 Oct; plan in §31
+
+- **Owner:** gather feedback now; decide what to do once enough is collected.
+  No edits yet.
+- **General:** hedged wording loses the theory's message. Say the main idea
+  directly; keep caveats short and only where the source requires them.
+- **Direction is upward (Start `start.md:115`):** RRG says directly that things
+  connect, and connecting makes them more complex: particles → atoms →
+  molecules → stars/planets → life. Current "increasing complexity is a
+  possibility, rather than a destination" buries this.
+- **Not "simpler":** a connected whole does not become simple; it becomes one
+  thing, a new unit at the next scale. It may look simple from outside, with
+  all the complexity inside (01 §4). Avoid "simple unit"/"simpler levels"
+  phrasing. RRG does not claim everything becomes complex, but do not pad this
+  with branch/stop/break-down caveats; stellar dispersal is already covered
+  in the line above.
+- **Spreading = success:** a successful unit is a resonator that spreads and
+  reproduces; what cannot spread is lost. We see what held and spread; those
+  units came to dominate and we see their results (01 §10.1 "what holds and
+  spreads becomes more common"). Edge cases are not the point.
+- **Four forces:** state simply as how things resonate at their own scale, and
+  label it a separate hypothesis (01 §6.1 open question; 01 §15 "downstream
+  hypotheses"). Current `start.md:105–107` is over-hedged.
+- **Draft wording shown (not approved):**
+  - Recursive: "Things connect to each other, and connecting makes them more
+    complex: particles → atoms → molecules → stars and planets → life. The
+    connected whole acts as one thing, a new unit at the next scale. From
+    outside it may look simple, but all the complexity is still inside it.
+    Then it can connect again." + "A successful unit is a resonator that
+    spreads and reproduces itself. What cannot spread gets lost. That is why
+    what we see around us is what held and spread: those units came to
+    dominate, and the world we see is their result."
+  - Forces: "The four forces may simply be how things resonate at their own
+    scale … This is a separate hypothesis. It is not proven, and RRG's core
+    does not depend on it."
+- **Later candidate:** sweep Start and overview pages for the same hedging.
+- **Inner/outer resonance is a matter of scale, not two kinds:** there are no
+  separate "inner" and "outer" resonators. Inner = what currently holds the
+  thing together at its own scale. Outer = what influences the unit as a
+  whole. Same resonance, seen from inside the unit or from the next scale.
+  (Source 01 §6.1 already says one system can have both; website wording
+  should present it as one idea seen at two scales, not two concepts.)
+  Affects Start `start.md:103` and glossary entries inner/outer resonance.
+- **Weak force has its own scale (Start `start.md:105`):** "The weak
+  interaction also matters in transformations and decay" reads as an
+  afterthought. Already agreed (§23, source v0.3.3 01 §6.1 "four forces, by
+  scale"): the weak interaction acts at the smallest known scale, transforming
+  the building blocks (neutron → proton). Start should list all four by
+  scale, smallest first: weak → strong → electromagnetism → gravity.
+  Website-only: the source already says this.
+- **Spreading applies to all levels as repetition:** elements, minerals, stars
+  and planets spread by forming again and again (kinds, not single objects).
+  A one-off that never repeats is lost and practically impossible to find, so
+  what we observe everywhere is what repeats. Earlier stars, not the Sun,
+  spread Earth's elements (01 §7.2). Needs source edit: the observation
+  argument is new.
+- **Repeating is what a resonator does:** repetition in time (the resonance
+  itself) and in space (forming again, making similar things more likely,
+  spreading). Ties resonance, spreading and success into one idea.
+  Core check: 00 §9 says replication/propagation are "possible mechanisms ...
+  not mandatory steps" for forming a higher level. Compatible if worded as
+  what persists and is observed, not as a formation requirement; otherwise
+  it is a LOCKED-core change and needs explicit owner decision.
+- **Forces: three holders, one transformer.** Strong, electromagnetism and
+  gravity hold; weak holds nothing, it changes particle identity at the
+  lower level (down quark → up quark turns neutron into proton). Strong works
+  at two scales: inner (quarks in a nucleon) and outer, residual (nucleons in
+  a nucleus), an example of inner/outer as scale. Stability is set by the
+  weak force plus energy; the larger unit decides whether change is allowed
+  (free neutron ~15 min; in a stable nucleus, never). Source v0.3.3 already
+  says "transformer rather than a holder".
+- **Candidate ideas from discussion (owner still thinking; all
+  interpretation/hypothesis, new to sources):**
+  - Slow = stable: the weak force's slowness keeps stars burning ~10 Gyr; it
+    is only weak since cooling (electroweak split ~10⁻¹² s, tested).
+    Line: cooling → weak becomes slow → stability → lasting units → time for
+    complexity.
+  - Equilibrium is the opposite of a resonator: instant identical change
+    everywhere, nothing persists; first lasting units appear at freeze-out.
+    Links 02 §7 "far from equilibrium".
+  - Early universe as one field in one shared resonance; only its few stable
+    modes formed (particles as field modes; hadron "resonances"; inflation
+    reheating via parametric resonance, itself hypothesis). "Resonated the
+    same everywhere", not "spread instantly". Horizon problem open.
+  - Forces split out as the universe cooled (only the electroweak step
+    tested); "synced from the start" as hypothesis.
+  - Heat alone was not enough: early universe made only H/He (too brief, too
+    thin, mass-5/8 gaps); stars, as lasting units, hold the conditions
+    (02 §354). Example candidate: Hoyle resonance in carbon-12.
+  - Known physics fits RRG but is a reading afterwards, not evidence.
+- **Honest limit, for the website (owner asked to add):** "RRG proposes that
+  everything follows one cycle from the smallest particles up. The earliest
+  steps can probably never be checked directly; the theory stands or falls on
+  the levels we can test." Universal claims are never closed; RRG can be
+  tested and broken at reachable levels (00 §12) and should aim for a new
+  prediction (01 §6.1 open question).
+- **Evolution follows RRG, not the reverse (owner correction):** RRG was not
+  built to follow evolution. Evolution is one visible, late case of RRG's
+  principle and served as side confirmation. Evolution documents what life
+  does; RRG states the law behind it. Source 01 §10.1 points this way only as
+  a question ("visible late version of an older pattern"); website may state
+  it directly as RRG's claim.
+  Notes: avoid "no one ever explained why evolution exists" (universal
+  Darwinism, thermodynamic accounts such as Schrödinger/Prigogine/England
+  exist); RRG's claim is wider (one cycle, particles to life). The match is a
+  fit noticed afterwards, not proof. Testable below life at the
+  chemistry–life border (self-copying RNA, autocatalytic sets): candidate
+  for the "levels we can test" line.
+- **RRG explains evolution's engine (owner):** evolution describes what is
+  observed; RRG names the engine: the urge to multiply/spread, seen in life
+  as main instinct and desire. Shared part of RRG, not borrowed.
+  Framing: biology treats the drive as a product of selection; RRG says
+  spreading/repeating comes first, the basic behaviour of every resonator,
+  older than life; life inherited it (below life: repetition, no intention
+  needed, 01 §10.1). Suggested wording instead of "evolution never explained
+  it": "Evolution explains the urge to multiply as a product of selection;
+  RRG says it is older than life, the basic behaviour of every resonator."
+  Likely needs source edit (01 §10.1 frames it only as a question).
+- **Evolution's gap and dead end (owner):** evolution starts only once a
+  self-copier exists; it never explains why the first cell appeared and
+  divided, where evolution itself comes from (origin of life, openly
+  unsolved; Darwin left it out). Its rules apply only to life and lead
+  nowhere else. RRG unifies everything before, the jump to the first cell,
+  and everything after, with evolution as the living form of the same
+  principle. Wording: "nothing in evolution contradicts it", not "no rule can
+  defy it" (avoid unfalsifiable framing; 00 §12 lists real contradictions).
+- **Say RRG's scope plainly (owner):** RRG tries to explain not only physics
+  but chemistry, life and other things usually treated as separate. Sources
+  cover the range (01 §0 chain, §11 brain, §12 humans/AI) but never state the
+  scope outright. Draft (not approved), Home/Start top: "Physics, chemistry,
+  biology and the study of the mind are usually treated as separate worlds,
+  each with its own rules. RRG proposes that one cycle runs through all of
+  them: things move, fall into resonance, hold a shape, repeat and spread,
+  and join into something new at the next scale. Particles, atoms, stars,
+  cells, brains and societies are steps of the same pattern."
+  Notes: "connects", not "replaces"; one line acknowledging the tradition
+  (Simon, already cited in 02; general systems theory; complexity science)
+  and what is new (the specific cycle).
+- **Same weak-force afterthought on Home** (`home.md:200`): fix together
+  with Start (by scale, weak first).
+
+## 31. Plan from locked §30 — one release v0.4.0 (proposed, awaiting go)
+
+- **Source (`01_world_explanation.md`, via `npm run edition`):**
+  1. §0/§1: scope line — one cycle connects physics, chemistry, life, mind;
+     "connects, not replaces"; tradition line (Simon etc.).
+  2. §4/§7.2: upward direction stated plainly; connected whole acts as one
+     unit, looks simple outside, complexity inside; drop padding caveats.
+  3. §6.1: inner/outer = one resonance at two scales; three holders + one
+     transformer; strong at two scales; slow = stable (weak, stars).
+  4. §7: early universe made only H/He; stars as lasting units hold the
+     conditions; Hoyle carbon resonance as established example (fit, not
+     evidence).
+  5. §7.1/§10.1: resonators repeat in time and space; spreading = forming
+     again at every level; one-offs stay rare/unfindable, so we observe what
+     repeats (worded as persistence/observation, core 00 §9 unchanged).
+  6. §10.1: evolution as visible late case; engine = urge to multiply,
+     inherited from resonator repetition; evolution's first-cell gap;
+     "nothing in evolution contradicts"; chemistry–life border as test.
+  7. New short "Limits" paragraph: earliest steps likely uncheckable; theory
+     stands on testable levels; aim for a new prediction.
+  8. Short labelled speculative paragraph: equilibrium vs resonator,
+     freeze-out, forces splitting as universe cooled (only electroweak step
+     tested).
+- **Website:** Start (scope top, :103 inner/outer, :105–107 forces by scale,
+  :113–115 recursive + spreading, limits line); Home :200 forces; glossary
+  inner/outer resonance; plain wording, layers visible in text (established /
+  RRG claim / speculation).
+- **Not changed:** locked core; technical 02–04 caveats; validators.
+- **Pipeline:** Codex implements (brief), one recheck, Claude acceptance,
+  minimal tests, then publish on owner go.
+
+## 32. v0.3.4 package and publishing review (25 Dec 2026) — awaiting owner decision
+
+- **Owner asked:** analyse the v0.3.4 package with Claude, Astra xhigh and Neon
+  xhigh; make sure all is clear and fits our needs; check we are ready to
+  publish; mark what is weak, speculation, good and worth reading so visitors
+  understand; deeper analysis.
+- **Result:** `docs/handoffs/RRG_PUBLISHING_REVIEW_2026-12-25.md`. Fit to stay
+  public as a speculative draft after listed fixes; not ready to announce to
+  scientists; fold v0.3.4 into one v0.4.0 with §31.
+- **Conflicts to decide:** the package edits the locked §11.1 passage; the locked
+  energy line (§11.7) is wrong as physics; several locked §30 ideas should be
+  reworded or dropped (review §7).
+- No site or source file changed.
+
+### 32.1 Owner's answers (25 Dec 2026)
+
+- **Energy line:** owner keeps it ("only energy keeps things moving"). Not changed.
+- **Four forces by scale:** owner disagrees with the review. Not changed.
+- **First molecule order:** owner said "maybe ok", lacked context. Explained;
+  awaiting a yes. Not changed.
+- **Broken formulas and old version labels:** owner said fix. Done locally, not
+  committed or published: display repair for both 04 arrows plus one small check;
+  stale labels removed from 22 pages, 8 status entries and the root README.
+  Mentions of preserved older editions stay, because they are history.
+- **Before publishing:** the display-code change outdates all page reviews, so
+  publish together with v0.4.0 and renew them once.
+- §30 items to drop or reword, the three labels and v0.4.0: still unanswered.
+
+### 32.2 Owner's idea: forces, scales and pairs (25 Dec 2026)
+
+- **Owner's words (typos cleaned):** any law can break or submit to another;
+  gravity can overcome any; but by default each dominates at a specific scale, or
+  in other words that scale exists because of them; and they all came in pairs:
+  space and time, electro and magnetic, "gravity and small influence".
+- **Unclear:** the last pair. It may mean gravity with the weak force.
+- **Status:** wording proposed to the owner for v0.4.0; no site or source file
+  changed.
+- **Owner's follow-up:** pairs are speculation for sure; keep them if the other
+  agents approve. They may or may not relate to RRG, but unifying them with RRG
+  would be great. Astra and Neon are reviewing the wording (read-only).
+- **Second review done:** both agents accept pairs as honest speculation when
+  worded as an open question. Final texts and the proof list are in the publishing
+  review §§10–11, awaiting the owner's yes.
+- **Energy, owner's clarification (typos cleaned):** nothing moves without energy.
+  It may not spend energy to move, but even falling uses potential energy. In most
+  cases change or motion comes from energy. Edge cases, such as space itself
+  moving, can be described separately. New wording proposed in review §10.
+- **Owner's follow-up (typos cleaned):** moving is a change, any change is caused by
+  energy, and something should trigger it. Proposed wording added to review §10.
+- **Owner's correction:** I was looking for contradictions where there were none;
+  the energy idea was right. Latest wording: "A thing keeps moving until something
+  takes its energy: a planet circles its star for billions of years, while a
+  rolling ball soon stops." Owner then asked how motion starts.
+- **Owner's rule (typos cleaned):** you need constant energy to move only if there is
+  resistance. Correct; now the main line of the energy text in review §10.
+- **Owner approved the short energy text** (review §10). The change-and-trigger and
+  how-motion-starts texts are dropped. Closed: do not reopen or raise it again.

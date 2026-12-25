@@ -4,14 +4,14 @@
   "route": "/concepts/recursion/",
   "title": "Recursion and scale",
   "description": "Lasting wholes become parts or change conditions, and the shape–activity cycle can repeat at a new scale.",
-  "revision": 15,
+  "revision": 16,
   "kind": "concept",
   "lang": "en",
   "audience": "general",
   "researchEdition": "RRG v0.3.3 — forces by scale, 2026-10-07",
   "publicationState": "published",
   "publishedAt": "2026-10-05",
-  "updatedAt": "2026-10-07",
+  "updatedAt": "2026-12-25",
   "sourceRefs": [
     "R-CURRENT-CORE",
     "R-CURRENT-SCIENCE",
@@ -39,7 +39,7 @@
   "plainLanguage": "",
   "scope": "An illustrative beginner explanation mapped to the original supplied RRG documents.",
   "evidenceState": "not-applicable",
-  "sourceMapping": "RRG v0.3.2 01 §0 and §§4–9, 14: both meanings of recursive, collective activity, active inherited parts, separate roles, corrected stellar chain, conditional spreading and branching/breakdown; §§15–15.1: common pattern versus identical-equation tests. Unchanged core §§5–9, 11; retained framework §§3, 15–16, 22–23; current 04 §§2–4, 11–12: background emergence and physical environmental change distinct from descriptive reduction. Predictive cross-domain criteria and spontaneous promotion remain open.",
+  "sourceMapping": "01 §0 and §§4–9, 14: both meanings of recursive, collective activity, active inherited parts, separate roles, corrected stellar chain, conditional spreading and stellar dispersal; §§15–15.1: common pattern versus identical-equation tests. Unchanged core §§5–9, 11; retained framework §§3, 15–16, 22–23; current 04 §§2–4, 11–12: background emergence and physical environmental change distinct from descriptive reduction. Predictive cross-domain criteria and spontaneous promotion remain open.",
   "adapter": "markdown/1",
   "limits": "",
   "rightsRef": "RIGHTS-RESEARCH-FIRST-EDITION-2033"
@@ -59,7 +59,7 @@ A scale is a level at which a collective organization functions as an effective 
 
 ## Active parts and the repeating cycle
 
-In a molecule, the atoms remain active while the whole develops collective motion and constraints. Lower-level parts can differ and take different roles; compatibility matters when they join. [Read the higher-level formation definition](/claims/UT-D06/).
+In a molecule, the atoms remain active while the [whole acts as one unit](/documents/world-explanation/#4-the-key-recursion-parts-become-one-unit-at-the-next-scale). Lower-level parts can differ and take different roles; compatibility matters when they join. [Read the higher-level formation definition](/claims/UT-D06/).
 
 **Resonant** names organized activity; **Geometry** names its mutually supporting arrangement; **Recursive** names the lasting whole and repetition of the relationship. The mechanisms can change at each scale, so repeating the pattern does not require identical microscopic equations. [Read the recursion definition](/claims/UT-D08/).
 
@@ -67,7 +67,7 @@ In a molecule, the atoms remain active while the whole develops collective motio
 
 A molecule can become a [building block](/glossary/#building-block). A bacterial population can change a culture’s acidity. [Changed surroundings](/glossary/#changed-surroundings) are a second role: an organization physically alters conditions for what follows. Treating something as one unit in our description is separate from such a physical change.
 
-Each level inherits relevant material and conditions. Earlier stars forged and scattered heavier elements; our Sun and planets formed from enriched material, and the Sun supplies later energy. [Read the corrected chain](/documents/world-explanation/#72-each-level-needs-the-ones-before-it). Steps can branch, stop or break down while simpler levels continue.
+Each level inherits relevant material and conditions. Earlier stars forged and scattered heavier elements; our Sun and planets formed from enriched material, and the Sun supplies later energy. [Read the corrected chain](/documents/world-explanation/#72-each-level-needs-the-ones-before-it). Even the breakup of a star can supply material for the next step.
 
 ## Spreading and copying
 

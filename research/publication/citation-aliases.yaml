@@ -658,5 +658,15 @@
     "sourceKey": "R-CURRENT-SCIENCE",
     "localCitationKey": "https://doi.org/10.1038/s41586-023-06600-9",
     "bibliographyId": "BIB-0098"
+  },
+  {
+    "sourceKey": "R-CURRENT-WORLD",
+    "localCitationKey": "https://doi.org/10.1086/190005",
+    "bibliographyId": "BIB-0099"
+  },
+  {
+    "sourceKey": "R-CURRENT-WORLD",
+    "localCitationKey": "https://doi.org/10.1103/PhysRev.107.508",
+    "bibliographyId": "BIB-0100"
   }
 ]

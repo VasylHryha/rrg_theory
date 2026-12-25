@@ -4,7 +4,7 @@
   "route": "/concepts/background/",
   "title": "Background and new possibilities",
   "description": "Lasting structures change the conditions in which other structures can form, opening some possibilities and closing others.",
-  "revision": 7,
+  "revision": 8,
   "kind": "concept",
   "lang": "en",
   "audience": "general",
@@ -29,9 +29,9 @@
     "BIB-0044"
   ],
   "contentOrigin": "authored",
-  "sourceMapping": "RRG v0.3.1 README §The name states the rules: inherited material, constraints and unresolved activity; 01 §§7–7.1: stellar conditions and environmental enabling separate from building blocks; v0.1b Addendum — The Universe Changes Which Possibilities Are Reachable: valleys, changed accessibility and local stellar conditions. 04 §2: B_n → R_n → B_{n+1}; §§3–4: fluctuating activity and persistent structures changing background; §11: physical change versus change of description; §§12–13: repetition and accessible possibilities gaining or losing organizations. Unchanged core §11: core-compatible extension, not minimal definition. BIB-0014 provides stellar background; BIB-0044 is related reaction-network theory only, with no new finding or independent verification claimed.",
+  "sourceMapping": "README §The name states the rules: inherited material, constraints and unresolved activity; 01 §§7–7.1: stellar conditions and environmental enabling separate from building blocks; v0.1b Addendum — The Universe Changes Which Possibilities Are Reachable: valleys, changed accessibility and local stellar conditions. 04 §2: B_n → R_n → B_{n+1}; §§3–4: fluctuating activity and persistent structures changing background; §11: physical change versus change of description; §§12–13: repetition and accessible possibilities gaining or losing organizations. Unchanged core §11: core-compatible extension, not minimal definition. BIB-0014 provides stellar background; BIB-0044 is related reaction-network theory only, with no new finding or independent verification claimed.",
   "publishedAt": "2026-10-06",
-  "updatedAt": "2026-10-07",
+  "updatedAt": "2026-12-25",
   "sourceBinding": null,
   "statement": null,
   "plainLanguage": "",
@@ -70,7 +70,7 @@ When conditions change, a previously unreachable valley may become accessible. A
 
 A star physically changes temperature, pressure and composition. Those effects occur whether anyone describes them.
 
-We can also describe a complicated system using fewer details, treating a lasting whole as one useful unit. That changes our description. It does not itself create a new physical structure. A proposed next-level object must actually form and persist; giving it a simpler description is insufficient.
+We can treat the star as one unit and leave out details of its interior. That changes our description. The star’s heat and pressure change what can form inside it.
 
 ## Status and further reading
 

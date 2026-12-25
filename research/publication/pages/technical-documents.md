@@ -4,14 +4,14 @@
   "route": "/documents/",
   "title": "Technical documents and exact sources",
   "description": "Inspect the current scientific edition, its authority and provenance, and clearly labelled original and explanatory downloads.",
-  "revision": 10,
+  "revision": 11,
   "kind": "library",
   "lang": "en",
   "audience": "technical",
   "researchEdition": "RRG v0.3.3 — forces by scale, 2026-10-07",
   "publicationState": "published",
   "publishedAt": "2026-10-05",
-  "updatedAt": "2026-10-07",
+  "updatedAt": "2026-12-25",
   "sourceRefs": [
     "R-CURRENT-CORE",
     "R-CURRENT-CONTROL",
@@ -33,19 +33,25 @@
   "sourceBinding": null,
   "statement": null,
   "plainLanguage": "",
-  "scope": "Read the current research edition and its definition and change-control authorities.",
+  "scope": "Reading paths for the website and current research documents, with source authority, change control and download guidance.",
   "evidenceState": "not-applicable",
-  "sourceMapping": "Accepted RRG v0.3.1 companion and claim coverage, retaining the predecessor evidence catalogue and its dated source-reported findings and limits.",
+  "sourceMapping": "Companion and claim coverage, retaining the predecessor evidence catalogue and its dated source-reported findings and limits.",
   "adapter": "markdown/1",
   "limits": "",
   "rightsRef": "RIGHTS-RESEARCH-FIRST-EDITION-2033"
 }
 ---
+## What to read first
+
+**Start here:** Get the idea on [Home](/) and [Start](/start/). Then compare [Questions critics ask](/questions/), [Evidence](/evidence/) and [Related work](/related-work/). The original texts are [00 · Locked core](/documents/locked-core/) and [01 · World explanation](/documents/world-explanation/).
+
+**Worth reading:** Follow [a molecule](/examples/molecule/) to see how parts act as one unit, or [life and its environment](/examples/life-environment/) to see how a unit changes its surroundings. The [two articles](/articles/) explore these questions in depth. For the technical argument, read [the framework](/framework/) §§11–17, then compare the [evidence catalogue](/evidence/catalogue/), [claim register](/research-status/claims/) and [mathematical examples](/math/illustrations/).
+
+**Reference:** Use the [glossary](/glossary/) for terms, the [examples index](/examples/) for particular systems and the library below for original documents and change records.
+
 ## Inspect the exact edition
 
-This library is for reading the original technical documents and checking their authority, conditions and provenance. For the conceptual journey, [start with the idea](/start/), [explore concepts](/concepts/) or [examine evidence](/evidence/).
-
-RRG v0.3.1 retains the accepted author clarifications and adds a comparison with existing work. It retains the unchanged minimal core, preserved foundations and evidence catalogue; the earlier evidence audit remains dated 2 October 2026. [Source authority](/documents/source-authority/) explains that boundary; the [reading guide](/documents/reading-guide/) describes the roles.
+[Source authority](/documents/source-authority/) names the current research edition and its predecessor. The [reading guide](/documents/reading-guide/) describes what each document is for. The evidence audit is dated 2 October 2026.
 
 **Original source** downloads preserve exact bytes. **Explanatory Markdown** is a generated reading export with disclosed adapters. The **publication ZIP** is the selected website bundle, not an assertion that it is the complete original RRG_CURRENT archive.
 

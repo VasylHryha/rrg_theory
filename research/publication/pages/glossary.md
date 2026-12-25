@@ -4,14 +4,14 @@
   "route": "/glossary/",
   "title": "Glossary",
   "description": "Plain meanings of the key RRG terms, with links to their explanations and exact source sections.",
-  "revision": 9,
+  "revision": 10,
   "kind": "concept",
   "lang": "en",
   "audience": "general",
   "researchEdition": "RRG v0.3.3 — forces by scale, 2026-10-07",
   "publicationState": "published",
   "publishedAt": "2026-10-06",
-  "updatedAt": "2026-10-07",
+  "updatedAt": "2026-12-25",
   "sourceRefs": [
     "R-CURRENT-CORE",
     "R-CURRENT-WORLD"
@@ -37,13 +37,13 @@
   "plainLanguage": "",
   "scope": "A plain-language glossary of source meanings, not additional normative definitions or scientific certification.",
   "evidenceState": "not-applicable",
-  "sourceMapping": "RRG v0.3.2 01 §§0, 1.1, 3.1, 6.1, 7.1, 9 and 16; unchanged locked core §§1–9. Background/resonance/resonator: 01 §1.1 and core §§2–4; building block/changed surroundings: 01 §7.1 and core §5; geometry/mode: core §§1–3; inner/outer resonance: 01 §6.1; recursion: 01 §0 and core §8; scale: core §7; spreading: 01 §9 and core §9; stability: core §4 and 01 §3.1. Explanatory meanings preserve the distinction between core definitions and labelled extensions.",
+  "sourceMapping": "01 §§0, 1.1, 3.1, 6.1, 7.1, 9 and 16; unchanged locked core §§1–9. Background/resonance/resonator: 01 §1.1 and core §§2–4; building block/changed surroundings: 01 §7.1 and core §5; geometry/mode: core §§1–3; inner/outer resonance: 01 §6.1; recursion: 01 §0 and core §8; scale: core §7; spreading: 01 §9 and core §9; stability: core §4 and 01 §3.1. Explanatory meanings preserve the distinction between core definitions and labelled extensions.",
   "adapter": "markdown/1",
   "limits": "",
   "rightsRef": "RIGHTS-RESEARCH-FIRST-EDITION-2033"
 }
 ---
-These are RRG’s meanings: the locked core defines the central terms, while the v0.3.1 world explanation describes the broader proposals.
+These are RRG’s meanings: the locked core defines the central terms, while the world explanation describes the broader proposals.
 
 [ B ](#b) · [ C ](#c) · [ G ](#g) · [ I ](#i) · [ M ](#m) · [ O ](#o) · [ R ](#r) · [ S ](#s)
 
@@ -73,7 +73,9 @@ Geometry is how a system’s parts are arranged, connected and constrained at a 
 
 ### Inner resonance
 
-Inner resonance names compatible activity within a thing that keeps it organized as itself, rather than an extra holding force — [world explanation §6.1](/documents/world-explanation/#61-forces-gather-and-hold-resonance-decides-what-fits-and-lasts). See the [brain example](/examples/brain/) for a related reading.
+**RRG's idea:** Inner resonance describes how the activity of the parts helps the whole hold together.
+
+Inner and outer resonance can be two views of one thing. When two atoms fit together, that fit is outer for each atom, and inner for the molecule they make. [See outer resonance](#outer-resonance) or [read §6.1](/documents/world-explanation/#61-forces-gather-and-hold-resonance-decides-what-fits-and-lasts).
 
 ## M
 
@@ -85,7 +87,7 @@ A mode describes a system’s organized activity and response, including rhythms
 
 ### Outer resonance
 
-Outer resonance names compatible coupling between things and their shared surroundings, without requiring identical frequencies or phases — [world explanation §6.1](/documents/world-explanation/#61-forces-gather-and-hold-resonance-decides-what-fits-and-lasts).
+**RRG's idea:** Outer resonance describes how a unit interacts with other things around it. For the same interaction seen from inside a larger whole, see [inner resonance](#inner-resonance).
 
 ## R
 

@@ -95,6 +95,11 @@ test('the repaired mathematical source section keeps separate display equations'
   const $ = load(renderEntrySync(corpus, { ...entry, statement: section, adapter: 'markdown/1' }));
   assert.equal($('.katex-display').length, 4);
 });
+test('the background companion displays its repaired arrows', () => {
+  corpus ??= loadCanonicalCorpus();
+  const entry = [...corpus.entries.values()].find(e => e.route === '/framework/recursive-background/')!;
+  assert.doesNotMatch(sourceDisplay(entry.statement!, entry.adapter), /^ightarrow/m);
+});
 test('withdrawal strips former content from metadata and rendered regions', () => {
   corpus ??= loadCanonicalCorpus();
   const entry = structuredClone(corpus.entries.get('UT-D01')!);

@@ -4,14 +4,14 @@
   "route": "/",
   "title": "What holds together opens the next step.",
   "description": "The name is the rules: follow RRG from quantum activity to life and us, with a top-down picture and one carbon atom’s journey.",
-  "revision": 22,
+  "revision": 23,
   "kind": "intro",
   "lang": "en",
   "audience": "general",
   "researchEdition": "RRG v0.3.3 — forces by scale, 2026-10-07",
   "publicationState": "published",
   "publishedAt": "2026-10-05",
-  "updatedAt": "2026-10-07",
+  "updatedAt": "2026-12-25",
   "sourceRefs": [
     "R-CURRENT-CORE",
     "R-CURRENT-WORLD",
@@ -49,9 +49,9 @@
   "sourceBinding": null,
   "statement": null,
   "plainLanguage": "",
-  "scope": "Short general-reader home bound to accepted RRG v0.3.1: README approved paragraph and rules; 01 §§0–16 and Observable Ladder addendum; 08 H24–H28/O9 interpretive boundaries. Top-down cosmic-to-life ladder, carbon journey and late-life/evolution/humans; explanations and honesty notes are in closed accordions.",
+  "scope": "Short general-reader home bound to the current sources: README approved paragraph and rules; 01 §§0–16 and Observable Ladder addendum; 08 H24–H28/O9 interpretive boundaries. Top-down cosmic-to-life ladder, carbon journey and late-life/evolution/humans; explanations and honesty notes are in closed accordions.",
   "evidenceState": "not-applicable",
-  "sourceMapping": "Accepted RRG v0.3.1, research/RRG_CURRENT/. README §The name states the rules (cards and approved paragraph), and 01 §0: verbatim approved opening and rule cards. 01 §1.1: chance/noise and resonance; §3.1: energy/time; §§5–7 and v0.1a Addendum — The Observable Ladder of Increasing Organization, sections A corrected cosmic-to-life sequence and The RRG interpretation of the ladder: carbon arrangements, cosmic-to-life sequence and possible carbon journey; §6.1: forces/fit and inner/outer resonance; §7.1: building blocks versus surroundings; §7.2: relevant earlier conditions and corrected Sun ancestry; §7.3: new interactions versus speculative force origins; §9: conditional spreading; §§10–10.1: cells/evolution/joining; §§11–13: nervous systems, humans and possible AI cycle; §14: repeated pattern; §§15–15.1: established history, hypotheses, limits and reachable tests; §16: common questions. 08 H24–H28/O9: force/fit, inner/outer, speculative force history, evolutionary and conditional propagation boundaries. Locked core §§1–11: geometry, full activity, mutual support, stability over an interval, active differing parts, building blocks, recursion and optional reproduction. 04 §§3–4, 8, 10–13, 16–18, 21, 29–31, 34: background proposal, persistence, life question and accessible tests. BIB-0089: bacterial acidity/growth in supplied cultures, not origin-of-life evidence. Drawings are schematic, not literal structures or measured scales.",
+  "sourceMapping": "Current sources in research/RRG_CURRENT/. README §The name states the rules (cards and approved paragraph), and 01 §0: verbatim approved opening and rule cards. 01 §1.1: chance/noise and resonance; §3.1: energy/time; §§5–7 and v0.1a Addendum — The Observable Ladder of Increasing Organization, sections A corrected cosmic-to-life sequence and The RRG interpretation of the ladder: carbon arrangements, cosmic-to-life sequence and possible carbon journey; §6.1: forces/fit and inner/outer resonance; §7.1: building blocks versus surroundings; §7.2: relevant earlier conditions and corrected Sun ancestry; §7.3: new interactions versus speculative force origins; §9: conditional spreading; §§10–10.1: cells/evolution/joining; §§11–13: nervous systems, humans and possible AI cycle; §14: repeated pattern; §§15–15.1: established history, hypotheses, limits and reachable tests; §16: common questions. 08 H24–H28/O9: force/fit, inner/outer, speculative force history, evolutionary and conditional propagation boundaries. Locked core §§1–11: geometry, full activity, mutual support, stability over an interval, active differing parts, building blocks, recursion and optional reproduction. 04 §§3–4, 8, 10–13, 16–18, 21, 29–31, 34: background proposal, persistence, life question and accessible tests. BIB-0089: bacterial acidity/growth in supplied cultures, not origin-of-life evidence. Drawings are schematic, not literal structures or measured scales.",
   "adapter": "markdown/1",
   "limits": "",
   "rightsRef": "RIGHTS-RESEARCH-FIRST-EDITION-2033"
@@ -85,15 +85,17 @@ Rhythm and shape hold each other; neither comes first.
 
 ### Becomes a building block
 
-Atoms join into [molecules](/examples/molecule/).
+A carbon atom can become part of a [molecule](/examples/molecule/). The atom remains inside the new whole.
 
 ### [Changes its surroundings](/concepts/background/)
 
-A [star](/examples/star/)’s heat and pressure allow new elements; changed surroundings can make similar things more likely, or new things impossible.
+An earlier [star](/examples/star/) can scatter carbon into space. That carbon can enter a new planetary system long after the star is gone. A change in surroundings can also close off possibilities.
 
 ## The ladder
 
-What science knows is the history; reading it as one repeating step is RRG's proposal.
+**Known science:** The ladder traces the history of matter and life. The route from chemistry to the first life remains unsolved.\
+**RRG's idea:** One cycle runs through these steps.\
+**Speculation:** AI may begin a new cycle.
 
 ### Matter and cosmos
 
@@ -117,7 +119,7 @@ Protons and neutrons form light nuclei.
 
 #### [Neutral atoms and the first molecule](/examples/first-structures/)
 
-Cooling allows atoms and helium hydride (HeH⁺).
+Neutral helium formed first. Some of it joined with protons to make helium hydride (HeH⁺), thought to be the first molecule. Most hydrogen became neutral later. These steps overlapped.
 
 **Building block**
 
@@ -129,9 +131,9 @@ Gas gathers into stars.
 
 #### Heavy elements
 
-Stars forge carbon and scatter heavier elements.
+Stars forge and scatter heavy elements, including carbon.
 
-**Changes surroundings**
+**Both ways**
 
 #### [Planets and rich chemistry](/examples/life-environment/)
 
@@ -181,35 +183,35 @@ The same carbon atoms, [arranged differently](/examples/carbon-arrangement/), ma
 
 **Forged in a star → molecules → cells → us.**
 
-Stars forge and scatter carbon. One atom can join molecules, cells and us.
+A carbon atom from an earlier star can become part of a molecule in one of your cells.
 
 ## Life is a late part of the same ladder
 
-[Cells](/examples/cell/) maintain themselves; [bacteria can change acidity](/references/#BIB-0089) around them.
+**Known science:** [Cells](/examples/cell/) maintain themselves. [Bacteria can change the acidity around them](/references/#BIB-0089). Cells join into bodies, and organisms form ecosystems.
 
-Life survives first; successful life then shapes its surroundings for itself and spreads. Joining also helps: cells form bodies and organisms participate in ecosystems, while simpler levels continue underneath. No intention is needed: what holds and spreads becomes more common.
+**RRG's idea:** The pattern is older than life. Evolution is its living form. Long before life, what held and repeated was already becoming common. In living things, copying passes traits to the next generation.
 
-Humans reshape the planet with tools and cities; AI may begin another cycle.
+How chemistry became the first cell is unsolved. RRG asks whether the same cycle leads there.
 
-Did life invent this logic, or is it older?
+**Known science:** Humans have spread across the planet and reshaped it with tools and cities.
 
 ## Look closer
 
 ### What holds things together?
 
-Forces gather and hold; resonance decides what fits and lasts. In RRG, “decides” means physical compatibility, not choice. The strong force dominates nuclear binding; electromagnetism supports atoms, chemistry and life; gravity gathers stars, planets and galaxies. These are dominant roles, not one force per scale; the weak force also matters in transformations and decay. [Read about forces and fit](/documents/world-explanation/#61-forces-gather-and-hold-resonance-decides-what-fits-and-lasts).
+**Known science:** Forces can overpower each other. A small magnet lifts a paperclip against the pull of the whole Earth. But squeeze enough mass into a small enough space and gravity wins: it collapses into a black hole, and nothing we know can stop the collapse. The strong force holds nuclei together. Electromagnetism holds atoms and molecules together. Gravity gathers planets, stars and galaxies. The weak force changes particles, such as a neutron into a proton.
 
-In RRG’s picture, inner resonance means compatible activity within a thing; outer resonance means compatible coupling to others. Neither adds a force or requires identical frequencies. New levels bring new ways to interact, such as chemical bonds between atoms. [Read about new interactions](/documents/world-explanation/#73-new-levels-bring-new-ways-to-interact) or [explore interactions](/concepts/effective-interactions/).
+**RRG's idea:** Resonance decides which arrangements fit and last. Here “decides” means physical compatibility. Inner and outer resonance can be two views of one thing. When two atoms fit together, that fit is outer for each atom, and inner for the molecule they make. [Read about forces and fit](/documents/world-explanation/#61-forces-gather-and-hold-resonance-decides-what-fits-and-lasts). [Explore interactions](/concepts/effective-interactions/).
 
-Could some forces be resonance, or emerge as new levels form? [See what remains open](#what-is-established-and-what-is-rrgs-proposal).
+**Speculation:** All four forces may be forms of one deeper resonance. [Read about new interactions](/documents/world-explanation/#73-new-levels-bring-new-ways-to-interact).
 
 ### Energy and time
 
-Everything moves, and energy is what keeps things moving: vibrating, rotating, resonating. Every resonator lasts for a time. Some hold on their own for billions of years; others last only while energy keeps flowing through them.
+**RRG's idea:** Everything moves, and nothing moves without energy: vibrating, rotating, resonating. It needs a constant supply of energy to keep going only when something resists. Every resonator lasts for a time. Some hold on their own for billions of years; others last only while energy keeps flowing through them.
 
-This is broad wording: energy is not just visible motion. Passive bound structures can persist without continuous outside power; actively maintained systems need energy flow. [Read about energy and time](/documents/world-explanation/#31-energy-and-time).
+[Read about energy and time](/documents/world-explanation/#31-energy-and-time).
 
-Each level needs relevant earlier material and conditions: hydrogen and helium → earlier stars forge and scatter elements → our Sun and planets form from that richer material → water and steady sunlight → conditions for life as we know it. This is not a compulsory path through every possible level. [Read about earlier conditions](/documents/world-explanation/#72-each-level-needs-the-ones-before-it) or [see the stellar step](/examples/star/).
+**Known science:** Earlier stars forged and scattered heavy elements. The Sun and planets formed from that richer material. Water and steady sunlight helped provide conditions for life on Earth. [Read about earlier conditions](/documents/world-explanation/#72-each-level-needs-the-ones-before-it) or [see the stellar step](/examples/star/).
 
 ### Key words
 
@@ -222,17 +224,17 @@ Each level needs relevant earlier material and conditions: hydrogen and helium �
 
 ### What is established, and what is RRG’s proposal
 
-The cosmic history is established; reading it as one repeating step is RRG’s proposal. The historical route from prebiotic chemistry to first life remains unresolved. The acidity experiment concerns already living bacteria. The drawings are schematics, not measured sizes or literal quantum shapes.
+**Known science:** The acidity experiment shows how living bacteria change their surroundings. The drawings on this page are sketches and do not show measured sizes.
 
-Spreading is a strong tendency, not guaranteed, in RRG’s proposal: it needs suitable interactions, surroundings and energy. Repeated appearances alone do not prove causal spreading. Reproduction is not required. Becoming a building block is the core idea; changing surroundings is a newer part of RRG. [Read the core](/documents/locked-core/) and [the background explanation](/framework/recursive-background/).
+**RRG's idea:** A resonator’s rhythm tends to spread when it can influence its surroundings and has energy. Repeated appearances alone do not prove spreading. Reproduction is optional. Becoming a building block is part of the core. Changing surroundings is an extension. [Read the core](/documents/locked-core/) and [the background explanation](/framework/recursive-background/).
 
-The forces themselves are established. RRG’s claim that resonance decides what fits, and whether some forces are themselves resonance, remain open. The suggestion that forces appeared over time through earlier levels is speculative and may never be directly confirmed. New ways to interact do not demonstrate new fundamental forces. The energy wording is RRG’s broad framing. Its account of evolution, and AI as a new cycle, are proposed readings. [Read the established/proposed boundary](/documents/world-explanation/#15-what-this-explanation-is-not-saying).
+**Speculation:** Fundamental forces may have appeared as earlier levels changed their surroundings. New ways to interact do not establish a new fundamental force. [Read the established/proposed boundary](/documents/world-explanation/#15-what-this-explanation-is-not-saying).
 
-RRG can be checked where we can reach: experiments show rhythms shaping matter, synchronizing and multiplying patterns. A stronger test would show the full step twice in one system: one lasting organization changes its surroundings so a different lasting organization can form, then that step happens again. The current catalogue has not shown that complete repeated construction. The very beginning and origin of forces may remain beyond direct evidence. [Read how RRG can be checked](/documents/world-explanation/#151-where-rrg-can-be-checked) or [check the evidence](/evidence/).
+**RRG's idea:** The key test is to show the full step twice in one system. One structure changes its surroundings so a different one forms. That second structure must do the same for a third. The evidence catalogue has yet to show both steps. [Read how RRG can be checked](/documents/world-explanation/#151-where-rrg-can-be-checked) or [check the evidence](/evidence/).
 
 ### What RRG does not claim
 
-RRG does not claim to explain fundamental forces, cosmology or the origin of life, replace current physics, or give every object one special frequency. [Read the limits](/documents/world-explanation/#15-what-this-explanation-is-not-saying) or [browse common questions](/documents/world-explanation/#16-common-questions).
+RRG has not explained fundamental forces, cosmology or the origin of life. It does not replace current physics or give every object one special frequency. [Read the limits](/documents/world-explanation/#15-what-this-explanation-is-not-saying) or [browse common questions](/documents/world-explanation/#16-common-questions).
 
 ## Choose your next step
 
